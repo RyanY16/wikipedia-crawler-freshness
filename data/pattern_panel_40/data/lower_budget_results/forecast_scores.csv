@@ -1,0 +1,961 @@
+article,page_id,pattern,source,model,log_likelihood_per_day
+List of Formula One Grand Prix winners,6732460,Weekly,Targeted calendar candidates,Homogeneous,-1.391904979060925
+Canadian Hot 100,11649034,Weekly,Targeted calendar candidates,Homogeneous,-0.8443097127529982
+UK Albums Chart,2465857,Weekly,Targeted calendar candidates,Homogeneous,-0.6713193006294181
+List of current UFC fighters,29487240,Weekly,Targeted calendar candidates,Homogeneous,-4.342617639217138
+Hot Country Songs,2867196,Weekly,Targeted calendar candidates,Homogeneous,-1.0178973245097538
+The EE Official Big Top 40 From Global,22911958,Weekly,Targeted calendar candidates,Homogeneous,-0.7597980778425466
+Billboard 200,730350,Weekly,Popular-page cache,Homogeneous,-1.1717011803157624
+UK singles chart,3349146,Weekly,Targeted calendar candidates,Homogeneous,-1.0536370463649583
+Billboard Global 200,65313270,Weekly,Targeted calendar candidates,Homogeneous,-1.0048563810023834
+Billboard Hot 100,423161,Weekly,Popular-page cache,Homogeneous,-0.5966115810678257
+List of Formula One Grands Prix,622129,Weekly,Targeted calendar candidates,Homogeneous,-0.8630272181543303
+List of ongoing armed conflicts,2346678,Weekly,Targeted calendar candidates,Homogeneous,-2.4192677648254897
+List of WWE pay-per-view and livestreaming supercards,47146440,Weekly,Targeted calendar candidates,Homogeneous,-2.1280460535199315
+Ultimate Fighting Championship,169660,Weekly,Popular-page cache,Homogeneous,-1.4788774873169235
+ATP rankings,13480983,Weekly,Targeted calendar candidates,Homogeneous,-1.2621192013575206
+AEW Dynamite,61309169,Weekly,Targeted calendar candidates,Homogeneous,-0.7118053353973574
+List of Formula One World Drivers' Champions,3437295,Weekly,Targeted calendar candidates,Homogeneous,-1.2323746749491418
+La Liga Player of the Month,41408120,Weekly,Targeted calendar candidates,Homogeneous,-0.7260162564521775
+WWE SmackDown,342825,Weekly,Targeted calendar candidates,Homogeneous,-0.8626069000346596
+The Lord of the Rings,29798,Weekly,Popular-page cache,Homogeneous,-1.0176025071716965
+FC Cincinnati,59038812,Weekly,Expansion candidates,Homogeneous,-0.9867499306221581
+United Kingdom,31717,Weekly,Popular-page cache,Homogeneous,-2.1837885175587446
+Minnesota United FC,9114759,Weekly,Expansion candidates,Homogeneous,-0.7795879144037635
+ARIA Charts,3002226,Weekly,Targeted calendar candidates,Homogeneous,-0.1524865949978736
+Goldbach's conjecture,44758,Weekly,Popular-page cache,Homogeneous,-0.468440807641856
+Firefox,210892,Weekly,Expansion candidates,Homogeneous,-1.3239934572659462
+WWE Raw,440467,Weekly,Targeted calendar candidates,Homogeneous,-0.7693568505268833
+The Simpsons,29838,Weekly,Popular-page cache,Homogeneous,-1.095661523042062
+Parliament of Montenegro,5264591,Weekly,Expansion candidates,Homogeneous,-0.2898328339797468
+Uranus,44475,Weekly,Expansion candidates,Homogeneous,-0.6057727606135183
+Go (programming language),25039021,Weekly,Expansion candidates,Homogeneous,-0.5859254597335041
+Kubernetes,43291963,Weekly,Expansion candidates,Homogeneous,-0.47925697097742537
+RNA,25758,Weekly,Expansion candidates,Homogeneous,-0.2365228121831263
+Mixed martial arts,228344,Weekly,Expansion candidates,Homogeneous,-1.1864309341832797
+Plymouth Argyle F.C.,23857,Weekly,Expansion candidates,Homogeneous,-1.18195466313551
+List of Formula One drivers,697369,Weekly,Targeted calendar candidates,Homogeneous,-0.6796980745998977
+Guatemala,17238567,Weekly,Expansion candidates,Homogeneous,-1.0544379338183016
+Pythagorean theorem,26513034,Weekly,Popular-page cache,Homogeneous,-0.5446755830268388
+Private equity,191280,Weekly,Popular-page cache,Homogeneous,-0.34586343174206885
+Arizona Coyotes,73138,Weekly,Expansion candidates,Homogeneous,-1.0578886621946677
+List of FIDE chess world number ones,25659037,Within-month,Targeted calendar candidates,Homogeneous,-0.6596010015734098
+Chemical element,5659,Within-month,Expansion candidates,Homogeneous,-0.3918201148947822
+Ecuador,9334,Within-month,Expansion candidates,Homogeneous,-1.0451388686069496
+Universe,31880,Within-month,Expansion candidates,Homogeneous,-1.388375045851689
+Fulham F.C.,11228,Within-month,Expansion candidates,Homogeneous,-1.1281885337633906
+Blackpool F.C.,245357,Within-month,Expansion candidates,Homogeneous,-1.0092607250977412
+Eigenvalues and eigenvectors,2161429,Within-month,Popular-page cache,Homogeneous,-0.5820272679160029
+United Nations Security Council,31956,Within-month,Popular-page cache,Homogeneous,-0.934297232470158
+Latin Airplay,42952476,Within-month,Expansion candidates,Homogeneous,-1.042040607000013
+MTV Video Music Awards,295217,Within-month,Expansion candidates,Homogeneous,-0.907211500941201
+Baseball,3850,Within-month,Expansion candidates,Homogeneous,-0.7321746299784526
+Dark energy,19604228,Within-month,Expansion candidates,Homogeneous,-1.0942858450007564
+UEFA European Championship,249510,Within-month,Popular-page cache,Homogeneous,-1.151909103983995
+Niger,21373,Within-month,Expansion candidates,Homogeneous,-0.7459565966796872
+Grenada,17238662,Within-month,Expansion candidates,Homogeneous,-0.8573402023084082
+Greece,12108,Within-month,Popular-page cache,Homogeneous,-1.1708502488530705
+Ivory Coast,57744,Within-month,Expansion candidates,Homogeneous,-1.0054161618091886
+El Salvador,9356,Within-month,Expansion candidates,Homogeneous,-1.0947205643438527
+Darlington F.C.,451159,Within-month,Expansion candidates,Homogeneous,-0.7406468393626956
+Human genome,42888,Within-month,Expansion candidates,Homogeneous,-0.4277259034545267
+United States Department of Health and Human Services,58250,Within-month,Expansion candidates,Homogeneous,-0.45034147954467746
+Toronto Maple Leafs,70155,Within-month,Expansion candidates,Homogeneous,-0.7669117243248533
+United States Congress,31756,Within-month,Popular-page cache,Homogeneous,-1.6956891899859723
+HBO,4765530,Within-month,Popular-page cache,Homogeneous,-0.8296293152526468
+Standard Model,47641,Within-month,Expansion candidates,Homogeneous,-0.7655263043033578
+Bank of Israel,736051,Within-month,Expansion candidates,Homogeneous,-0.24958815866803855
+Debian,8242,Within-month,Expansion candidates,Homogeneous,-1.3908411312803044
+Geometry,18973446,Within-month,Popular-page cache,Homogeneous,-0.2883059505175433
+Global Gender Gap Report,20299676,Within-month,Expansion candidates,Homogeneous,-0.2951725044214808
+Track and field,194904,Within-month,Expansion candidates,Homogeneous,-0.6004891486215144
+Belarus,3457,Within-month,Expansion candidates,Homogeneous,-0.6231305520045309
+Bradford City A.F.C.,431144,Within-month,Expansion candidates,Homogeneous,-1.114470391663619
+Malthusianism,1454728,Within-month,Expansion candidates,Homogeneous,-0.3484735243129961
+Milwaukee Brewers,20152,Within-month,Expansion candidates,Homogeneous,-1.6550797900322682
+National Assembly (France),299616,Within-month,Popular-page cache,Homogeneous,-0.5753927114396633
+Panama,22997,Within-month,Expansion candidates,Homogeneous,-0.561487843015845
+Internet Protocol,15323,Within-month,Expansion candidates,Homogeneous,-0.41088034870285955
+Set theory,27553,Within-month,Popular-page cache,Homogeneous,-0.5917893319877502
+Earthquake,10106,Within-month,Expansion candidates,Homogeneous,-0.4014990430531586
+NBA Rookie of the Month Award,24939794,Within-month,Targeted calendar candidates,Homogeneous,-0.21197047822715648
+Fiscal policy,132645,Annual,Popular-page cache,Homogeneous,-0.4493954722156757
+AP poll,2976437,Annual,Targeted calendar candidates,Homogeneous,-0.16889259065443984
+Political spectrum,23490,Annual,Popular-page cache,Homogeneous,-0.33505480952013894
+Stock exchange,28168,Annual,Popular-page cache,Homogeneous,-0.3655873969455173
+Prime number,23666,Annual,Popular-page cache,Homogeneous,-0.8270897342952188
+Xbox Game Pass,53337942,Annual,Targeted calendar candidates,Homogeneous,-0.5339716953723808
+National Diet,163847,Annual,Popular-page cache,Homogeneous,-0.6566291021229115
+Quantum mechanics,25202,Annual,Popular-page cache,Homogeneous,-0.6011584406094964
+Federalism,11542,Annual,Popular-page cache,Homogeneous,-0.31422025156499384
+Internet,14539,Annual,Popular-page cache,Homogeneous,-0.5738562538184387
+European Commission,9974,Annual,Popular-page cache,Homogeneous,-0.6186015200066484
+Water,33306,Annual,Popular-page cache,Homogeneous,-0.6504943244438087
+Prime Minister of Australia,24117,Annual,Popular-page cache,Homogeneous,-0.4055145077880707
+Parliamentary system,182113,Annual,Popular-page cache,Homogeneous,-0.6078235864621726
+0,34513,Annual,Popular-page cache,Homogeneous,-0.5913815326704771
+World Wide Web,33139,Annual,Popular-page cache,Homogeneous,-1.2673950316167562
+Presidential system,206578,Annual,Popular-page cache,Homogeneous,-0.7345972540942433
+Bayes' theorem,49569,Annual,Popular-page cache,Homogeneous,-0.8766477707891914
+WWE NXT,26143597,Annual,Targeted calendar candidates,Homogeneous,-0.7115297473024227
+FIDE rankings,13876896,Annual,Targeted calendar candidates,Homogeneous,-0.780180006655457
+Prime Minister of India,24452,Annual,Popular-page cache,Homogeneous,-0.6535928737739929
+Bundesliga,686142,Annual,Popular-page cache,Homogeneous,-0.8689380329590908
+Harry Potter,2387806,Annual,Popular-page cache,Homogeneous,-0.8266420966468616
+Grammy Awards,44635,Annual,Popular-page cache,Homogeneous,-1.3703742317034002
+National Football League,21211,Annual,Popular-page cache,Homogeneous,-1.1842834223963654
+Inflation,38286,Annual,Popular-page cache,Homogeneous,-0.8486550706549502
+United States Electoral College,85533,Annual,Popular-page cache,Homogeneous,-0.8469100103907
+Studio Ghibli,148415,Annual,Popular-page cache,Homogeneous,-0.7679588364573141
+College Football Playoff,38482619,Annual,Targeted calendar candidates,Homogeneous,-1.3863136386752675
+G7,1196634,Annual,Popular-page cache,Homogeneous,-0.9431083570982122
+Egypt,8087628,Annual,Popular-page cache,Homogeneous,-1.4654989923771704
+Linux,6097297,Annual,Popular-page cache,Homogeneous,-1.364461688745563
+The Crown (TV series),47048067,Annual,Popular-page cache,Homogeneous,-0.7934744016304114
+Periodic table,23053,Annual,Popular-page cache,Homogeneous,-0.7854319834878695
+The Godfather,2466773,Annual,Popular-page cache,Homogeneous,-1.0910269145901936
+Disney+,57014419,Annual,Popular-page cache,Homogeneous,-1.1893991073486416
+France,5843419,Annual,Popular-page cache,Homogeneous,-1.5135919142950651
+Ukraine,31750,Annual,Popular-page cache,Homogeneous,-1.23793227225305
+Portugal,23033,Annual,Popular-page cache,Homogeneous,-24.163123644790687
+New York City,645042,Annual,Popular-page cache,Homogeneous,-2.339661080733422
+Trigonometry,18717261,No supported seasonality,Popular-page cache,Homogeneous,-0.3521549432567307
+Bond (finance),60737,No supported seasonality,Popular-page cache,Homogeneous,-0.1950222126925663
+Mutual fund,226597,No supported seasonality,Popular-page cache,Homogeneous,-0.3213294353888565
+Standard deviation,27590,No supported seasonality,Popular-page cache,Homogeneous,-0.4496936766509867
+Gold standard,37412,No supported seasonality,Popular-page cache,Homogeneous,-0.503802960408318
+Exchange-traded fund,538170,No supported seasonality,Popular-page cache,Homogeneous,-1.512256603208005
+New York Stock Exchange,21560,No supported seasonality,Popular-page cache,Homogeneous,-0.41523802480940325
+PlayStation Network,4423254,No supported seasonality,Targeted calendar candidates,Homogeneous,-0.4337007660866591
+Dow Jones Industrial Average,47361,No supported seasonality,Popular-page cache,Homogeneous,-0.6068132078311922
+Cricket,25675557,No supported seasonality,Popular-page cache,Homogeneous,-0.4557500606983642
+Operating system,22194,No supported seasonality,Popular-page cache,Homogeneous,-0.40265226153762257
+Friends,11315,No supported seasonality,Popular-page cache,Homogeneous,-0.5928314338760862
+Real number,20646438,No supported seasonality,Popular-page cache,Homogeneous,-0.5973392209710153
+Computer,7878457,No supported seasonality,Popular-page cache,Homogeneous,-0.5203278027731724
+Copa América,250675,No supported seasonality,Popular-page cache,Homogeneous,-0.3907248993958605
+Complex number,5826,No supported seasonality,Popular-page cache,Homogeneous,-1.8193592355034796
+Nasdaq-100,479587,No supported seasonality,Popular-page cache,Homogeneous,-0.957583080420789
+National People's Congress,38878740,No supported seasonality,Popular-page cache,Homogeneous,-0.6929843454882862
+MacOS,20640,No supported seasonality,Popular-page cache,Homogeneous,-0.7545724953984436
+European Parliament,9581,No supported seasonality,Popular-page cache,Homogeneous,-0.6065502306429879
+Dinosaur,8311,No supported seasonality,Popular-page cache,Homogeneous,-0.7903880924096637
+Japanese yen,34392,No supported seasonality,Popular-page cache,Homogeneous,-0.5573440155576087
+The Sopranos,78242,No supported seasonality,Popular-page cache,Homogeneous,-0.9997690519581419
+United Nations,31769,No supported seasonality,Popular-page cache,Homogeneous,-0.8464152185856284
+President of the United States,24113,No supported seasonality,Popular-page cache,Homogeneous,-0.6895289159221523
+Recession,25382,No supported seasonality,Popular-page cache,Homogeneous,-0.5383126587652617
+IPhone,8841749,No supported seasonality,Popular-page cache,Homogeneous,-0.8906185400160052
+Fibonacci sequence,10918,No supported seasonality,Popular-page cache,Homogeneous,-0.9204971769619161
+Prime Minister of the United Kingdom,24150,No supported seasonality,Popular-page cache,Homogeneous,-1.3830429469687953
+UEFA Champions League,44220,No supported seasonality,Popular-page cache,Homogeneous,-0.8701632544955002
+FIFA World Cup,11370,No supported seasonality,Popular-page cache,Homogeneous,-3.235716712364623
+Saturday Night Live,763013,No supported seasonality,Popular-page cache,Homogeneous,-1.212991596745842
+Sweden,5058739,No supported seasonality,Popular-page cache,Homogeneous,-1.134291103209794
+New Zealand,4913064,No supported seasonality,Popular-page cache,Homogeneous,-1.1181605784849142
+Thailand,30128,No supported seasonality,Popular-page cache,Homogeneous,-1.5076376327262362
+C (programming language),6021,No supported seasonality,Popular-page cache,Homogeneous,-1.0948646966483735
+Indonesia,14579,No supported seasonality,Popular-page cache,Homogeneous,-2.803007900180057
+Poland,22936,No supported seasonality,Popular-page cache,Homogeneous,-1.8744555288674316
+Australia,4689264,No supported seasonality,Popular-page cache,Homogeneous,-1.6900943693321233
+Republican Party (United States),32070,No supported seasonality,Popular-page cache,Homogeneous,-5.389230759779677
+List of Formula One Grand Prix winners,6732460,Weekly,Targeted calendar candidates,Trend only,-1.3576873765840323
+Canadian Hot 100,11649034,Weekly,Targeted calendar candidates,Trend only,-0.848197233611217
+UK Albums Chart,2465857,Weekly,Targeted calendar candidates,Trend only,-0.6723205717699781
+List of current UFC fighters,29487240,Weekly,Targeted calendar candidates,Trend only,-3.735090697980487
+Hot Country Songs,2867196,Weekly,Targeted calendar candidates,Trend only,-0.9872149625109738
+The EE Official Big Top 40 From Global,22911958,Weekly,Targeted calendar candidates,Trend only,-0.7699969552528836
+Billboard 200,730350,Weekly,Popular-page cache,Trend only,-1.1765259322906803
+UK singles chart,3349146,Weekly,Targeted calendar candidates,Trend only,-1.0678055911700877
+Billboard Global 200,65313270,Weekly,Targeted calendar candidates,Trend only,-1.0122927285709196
+Billboard Hot 100,423161,Weekly,Popular-page cache,Trend only,-0.590007233371355
+List of Formula One Grands Prix,622129,Weekly,Targeted calendar candidates,Trend only,-0.8776534386751905
+List of ongoing armed conflicts,2346678,Weekly,Targeted calendar candidates,Trend only,-2.0675214725135698
+List of WWE pay-per-view and livestreaming supercards,47146440,Weekly,Targeted calendar candidates,Trend only,-2.8609067558591628
+Ultimate Fighting Championship,169660,Weekly,Popular-page cache,Trend only,-1.4257994650000683
+ATP rankings,13480983,Weekly,Targeted calendar candidates,Trend only,-1.2906177647822847
+AEW Dynamite,61309169,Weekly,Targeted calendar candidates,Trend only,-0.7095413652179449
+List of Formula One World Drivers' Champions,3437295,Weekly,Targeted calendar candidates,Trend only,-1.3798042360783398
+La Liga Player of the Month,41408120,Weekly,Targeted calendar candidates,Trend only,-0.7267056654060056
+WWE SmackDown,342825,Weekly,Targeted calendar candidates,Trend only,-0.9371374021590263
+The Lord of the Rings,29798,Weekly,Popular-page cache,Trend only,-1.0152229271822588
+FC Cincinnati,59038812,Weekly,Expansion candidates,Trend only,-1.0266523888136423
+United Kingdom,31717,Weekly,Popular-page cache,Trend only,-2.072292014422577
+Minnesota United FC,9114759,Weekly,Expansion candidates,Trend only,-0.7793673880799261
+ARIA Charts,3002226,Weekly,Targeted calendar candidates,Trend only,-0.24370540840997748
+Goldbach's conjecture,44758,Weekly,Popular-page cache,Trend only,-0.4594258421640617
+Firefox,210892,Weekly,Expansion candidates,Trend only,-1.3207649495475444
+WWE Raw,440467,Weekly,Targeted calendar candidates,Trend only,-0.7364188298624739
+The Simpsons,29838,Weekly,Popular-page cache,Trend only,-1.1100074517078846
+Parliament of Montenegro,5264591,Weekly,Expansion candidates,Trend only,-0.23876265695901924
+Uranus,44475,Weekly,Expansion candidates,Trend only,-0.6080143227965095
+Go (programming language),25039021,Weekly,Expansion candidates,Trend only,-0.5753861860911843
+Kubernetes,43291963,Weekly,Expansion candidates,Trend only,-0.44853100809779717
+RNA,25758,Weekly,Expansion candidates,Trend only,-0.22449313030663998
+Mixed martial arts,228344,Weekly,Expansion candidates,Trend only,-1.2174485553720351
+Plymouth Argyle F.C.,23857,Weekly,Expansion candidates,Trend only,-1.3353004640058044
+List of Formula One drivers,697369,Weekly,Targeted calendar candidates,Trend only,-0.7401756879752561
+Guatemala,17238567,Weekly,Expansion candidates,Trend only,-1.0633136441345
+Pythagorean theorem,26513034,Weekly,Popular-page cache,Trend only,-0.5411488649479936
+Private equity,191280,Weekly,Popular-page cache,Trend only,-0.3494849882541437
+Arizona Coyotes,73138,Weekly,Expansion candidates,Trend only,-1.081171614713604
+List of FIDE chess world number ones,25659037,Within-month,Targeted calendar candidates,Trend only,-0.6222646512458668
+Chemical element,5659,Within-month,Expansion candidates,Trend only,-1.5535609933022523
+Ecuador,9334,Within-month,Expansion candidates,Trend only,-1.0005143049621277
+Universe,31880,Within-month,Expansion candidates,Trend only,-1.3518041302404094
+Fulham F.C.,11228,Within-month,Expansion candidates,Trend only,-1.1598546505826866
+Blackpool F.C.,245357,Within-month,Expansion candidates,Trend only,-0.9426185239910834
+Eigenvalues and eigenvectors,2161429,Within-month,Popular-page cache,Trend only,-0.6216556849901834
+United Nations Security Council,31956,Within-month,Popular-page cache,Trend only,-0.9891577456473698
+Latin Airplay,42952476,Within-month,Expansion candidates,Trend only,-1.0661520563593518
+MTV Video Music Awards,295217,Within-month,Expansion candidates,Trend only,-0.9835957563131998
+Baseball,3850,Within-month,Expansion candidates,Trend only,-0.7340284197810998
+Dark energy,19604228,Within-month,Expansion candidates,Trend only,-1.1026757405648375
+UEFA European Championship,249510,Within-month,Popular-page cache,Trend only,-1.279359842483773
+Niger,21373,Within-month,Expansion candidates,Trend only,-0.7461149340526197
+Grenada,17238662,Within-month,Expansion candidates,Trend only,-0.8645288055007224
+Greece,12108,Within-month,Popular-page cache,Trend only,-1.1503132056734355
+Ivory Coast,57744,Within-month,Expansion candidates,Trend only,-1.0169021267885814
+El Salvador,9356,Within-month,Expansion candidates,Trend only,-1.0194857851203034
+Darlington F.C.,451159,Within-month,Expansion candidates,Trend only,-0.7232558318393661
+Human genome,42888,Within-month,Expansion candidates,Trend only,-0.4078526624476615
+United States Department of Health and Human Services,58250,Within-month,Expansion candidates,Trend only,-0.44753764227012255
+Toronto Maple Leafs,70155,Within-month,Expansion candidates,Trend only,-0.7621900474357464
+United States Congress,31756,Within-month,Popular-page cache,Trend only,-1.710373944733845
+HBO,4765530,Within-month,Popular-page cache,Trend only,-0.8250491025837332
+Standard Model,47641,Within-month,Expansion candidates,Trend only,-0.7447548328132791
+Bank of Israel,736051,Within-month,Expansion candidates,Trend only,-0.24498739190159471
+Debian,8242,Within-month,Expansion candidates,Trend only,-1.3118409599991947
+Geometry,18973446,Within-month,Popular-page cache,Trend only,-0.30164299432215785
+Global Gender Gap Report,20299676,Within-month,Expansion candidates,Trend only,-0.2857541663685456
+Track and field,194904,Within-month,Expansion candidates,Trend only,-0.5980395935696404
+Belarus,3457,Within-month,Expansion candidates,Trend only,-0.5867344536287519
+Bradford City A.F.C.,431144,Within-month,Expansion candidates,Trend only,-1.1102018190258194
+Malthusianism,1454728,Within-month,Expansion candidates,Trend only,-0.33657972133954644
+Milwaukee Brewers,20152,Within-month,Expansion candidates,Trend only,-1.5076183025356922
+National Assembly (France),299616,Within-month,Popular-page cache,Trend only,-0.46493053973422105
+Panama,22997,Within-month,Expansion candidates,Trend only,-0.6179949171940297
+Internet Protocol,15323,Within-month,Expansion candidates,Trend only,-0.4310629028040661
+Set theory,27553,Within-month,Popular-page cache,Trend only,-0.5871203648754253
+Earthquake,10106,Within-month,Expansion candidates,Trend only,-0.4090258916605125
+NBA Rookie of the Month Award,24939794,Within-month,Targeted calendar candidates,Trend only,-0.20964646925528796
+Fiscal policy,132645,Annual,Popular-page cache,Trend only,-0.41618285805291166
+AP poll,2976437,Annual,Targeted calendar candidates,Trend only,-0.16416819740904362
+Political spectrum,23490,Annual,Popular-page cache,Trend only,-0.3358526251441526
+Stock exchange,28168,Annual,Popular-page cache,Trend only,-0.3842423678132486
+Prime number,23666,Annual,Popular-page cache,Trend only,-0.8842807415604671
+Xbox Game Pass,53337942,Annual,Targeted calendar candidates,Trend only,-0.5358155628985667
+National Diet,163847,Annual,Popular-page cache,Trend only,-0.6516109125019236
+Quantum mechanics,25202,Annual,Popular-page cache,Trend only,-0.6073311920909134
+Federalism,11542,Annual,Popular-page cache,Trend only,-0.31368664457651724
+Internet,14539,Annual,Popular-page cache,Trend only,-0.586348022840222
+European Commission,9974,Annual,Popular-page cache,Trend only,-0.6529062944707514
+Water,33306,Annual,Popular-page cache,Trend only,-0.65403711489047
+Prime Minister of Australia,24117,Annual,Popular-page cache,Trend only,-0.31444925610028596
+Parliamentary system,182113,Annual,Popular-page cache,Trend only,-0.604341461058085
+0,34513,Annual,Popular-page cache,Trend only,-0.5756921902976427
+World Wide Web,33139,Annual,Popular-page cache,Trend only,-1.205234842362196
+Presidential system,206578,Annual,Popular-page cache,Trend only,-0.7220512839060472
+Bayes' theorem,49569,Annual,Popular-page cache,Trend only,-0.8814042145627635
+WWE NXT,26143597,Annual,Targeted calendar candidates,Trend only,-0.6744378789617028
+FIDE rankings,13876896,Annual,Targeted calendar candidates,Trend only,-0.8200219430939456
+Prime Minister of India,24452,Annual,Popular-page cache,Trend only,-0.7221358077144946
+Bundesliga,686142,Annual,Popular-page cache,Trend only,-0.8654915409281758
+Harry Potter,2387806,Annual,Popular-page cache,Trend only,-0.8155005027644117
+Grammy Awards,44635,Annual,Popular-page cache,Trend only,-1.4223607358223023
+National Football League,21211,Annual,Popular-page cache,Trend only,-1.1944205406056696
+Inflation,38286,Annual,Popular-page cache,Trend only,-0.8392404971828983
+United States Electoral College,85533,Annual,Popular-page cache,Trend only,-0.8482546882105768
+Studio Ghibli,148415,Annual,Popular-page cache,Trend only,-0.7624829208390637
+College Football Playoff,38482619,Annual,Targeted calendar candidates,Trend only,-1.3879764015744303
+G7,1196634,Annual,Popular-page cache,Trend only,-0.9263154364987479
+Egypt,8087628,Annual,Popular-page cache,Trend only,-1.733883075314456
+Linux,6097297,Annual,Popular-page cache,Trend only,-1.445711243364416
+The Crown (TV series),47048067,Annual,Popular-page cache,Trend only,-0.5539974369887197
+Periodic table,23053,Annual,Popular-page cache,Trend only,-0.40473706721413033
+The Godfather,2466773,Annual,Popular-page cache,Trend only,-0.9805282626698235
+Disney+,57014419,Annual,Popular-page cache,Trend only,-1.151818957592817
+France,5843419,Annual,Popular-page cache,Trend only,-1.506616001773822
+Ukraine,31750,Annual,Popular-page cache,Trend only,-0.8050703595945736
+Portugal,23033,Annual,Popular-page cache,Trend only,-24.040775726165368
+New York City,645042,Annual,Popular-page cache,Trend only,-2.2288561631036297
+Trigonometry,18717261,No supported seasonality,Popular-page cache,Trend only,-0.37731799823322426
+Bond (finance),60737,No supported seasonality,Popular-page cache,Trend only,-0.18098226490035543
+Mutual fund,226597,No supported seasonality,Popular-page cache,Trend only,-0.31661863582995753
+Standard deviation,27590,No supported seasonality,Popular-page cache,Trend only,-0.4535494253556247
+Gold standard,37412,No supported seasonality,Popular-page cache,Trend only,-0.5206620375452006
+Exchange-traded fund,538170,No supported seasonality,Popular-page cache,Trend only,-1.470802081638821
+New York Stock Exchange,21560,No supported seasonality,Popular-page cache,Trend only,-0.4160988043030997
+PlayStation Network,4423254,No supported seasonality,Targeted calendar candidates,Trend only,-0.42143546601028714
+Dow Jones Industrial Average,47361,No supported seasonality,Popular-page cache,Trend only,-0.6203639057948175
+Cricket,25675557,No supported seasonality,Popular-page cache,Trend only,-0.47017606813076657
+Operating system,22194,No supported seasonality,Popular-page cache,Trend only,-0.3540174046008923
+Friends,11315,No supported seasonality,Popular-page cache,Trend only,-0.596760730047065
+Real number,20646438,No supported seasonality,Popular-page cache,Trend only,-0.6066164654746894
+Computer,7878457,No supported seasonality,Popular-page cache,Trend only,-0.4953493560316215
+Copa América,250675,No supported seasonality,Popular-page cache,Trend only,-0.43066022597265213
+Complex number,5826,No supported seasonality,Popular-page cache,Trend only,-1.8779178097415452
+Nasdaq-100,479587,No supported seasonality,Popular-page cache,Trend only,-1.003903256868907
+National People's Congress,38878740,No supported seasonality,Popular-page cache,Trend only,-0.7042964168153247
+MacOS,20640,No supported seasonality,Popular-page cache,Trend only,-0.7533153188939704
+European Parliament,9581,No supported seasonality,Popular-page cache,Trend only,-0.6184734858249743
+Dinosaur,8311,No supported seasonality,Popular-page cache,Trend only,-0.8170143546672964
+Japanese yen,34392,No supported seasonality,Popular-page cache,Trend only,-0.5441502555720386
+The Sopranos,78242,No supported seasonality,Popular-page cache,Trend only,-1.0559864386833462
+United Nations,31769,No supported seasonality,Popular-page cache,Trend only,-0.8494120512880281
+President of the United States,24113,No supported seasonality,Popular-page cache,Trend only,-0.6808839941275896
+Recession,25382,No supported seasonality,Popular-page cache,Trend only,-0.3278681049575828
+IPhone,8841749,No supported seasonality,Popular-page cache,Trend only,-0.8998221667578562
+Fibonacci sequence,10918,No supported seasonality,Popular-page cache,Trend only,-0.9010376027827919
+Prime Minister of the United Kingdom,24150,No supported seasonality,Popular-page cache,Trend only,-1.4088768043569466
+UEFA Champions League,44220,No supported seasonality,Popular-page cache,Trend only,-0.8283022268648139
+FIFA World Cup,11370,No supported seasonality,Popular-page cache,Trend only,-4.257047575201534
+Saturday Night Live,763013,No supported seasonality,Popular-page cache,Trend only,-1.2477054270584456
+Sweden,5058739,No supported seasonality,Popular-page cache,Trend only,-1.137247408546918
+New Zealand,4913064,No supported seasonality,Popular-page cache,Trend only,-1.1011591002781562
+Thailand,30128,No supported seasonality,Popular-page cache,Trend only,-1.5056729296632678
+C (programming language),6021,No supported seasonality,Popular-page cache,Trend only,-1.0362753088184882
+Indonesia,14579,No supported seasonality,Popular-page cache,Trend only,-2.7215503109444814
+Poland,22936,No supported seasonality,Popular-page cache,Trend only,-1.9192492645670274
+Australia,4689264,No supported seasonality,Popular-page cache,Trend only,-1.5882268417006213
+Republican Party (United States),32070,No supported seasonality,Popular-page cache,Trend only,-5.424022433154285
+List of Formula One Grand Prix winners,6732460,Weekly,Targeted calendar candidates,Weekly,-0.9629965974449969
+Canadian Hot 100,11649034,Weekly,Targeted calendar candidates,Weekly,-0.4846691158890133
+UK Albums Chart,2465857,Weekly,Targeted calendar candidates,Weekly,-0.5702500681023142
+List of current UFC fighters,29487240,Weekly,Targeted calendar candidates,Weekly,-3.5753122374530037
+Hot Country Songs,2867196,Weekly,Targeted calendar candidates,Weekly,-0.8851880390635297
+The EE Official Big Top 40 From Global,22911958,Weekly,Targeted calendar candidates,Weekly,-0.6689556399181747
+Billboard 200,730350,Weekly,Popular-page cache,Weekly,-1.031349182226437
+UK singles chart,3349146,Weekly,Targeted calendar candidates,Weekly,-0.9012842846193775
+Billboard Global 200,65313270,Weekly,Targeted calendar candidates,Weekly,-0.9592871656133931
+Billboard Hot 100,423161,Weekly,Popular-page cache,Weekly,-0.4359790762097304
+List of Formula One Grands Prix,622129,Weekly,Targeted calendar candidates,Weekly,-0.8026464138692053
+List of ongoing armed conflicts,2346678,Weekly,Targeted calendar candidates,Weekly,-2.1115383461236212
+List of WWE pay-per-view and livestreaming supercards,47146440,Weekly,Targeted calendar candidates,Weekly,-2.7309396601781932
+Ultimate Fighting Championship,169660,Weekly,Popular-page cache,Weekly,-1.3820555753223733
+ATP rankings,13480983,Weekly,Targeted calendar candidates,Weekly,-1.1984846138760878
+AEW Dynamite,61309169,Weekly,Targeted calendar candidates,Weekly,-0.6563837644726798
+List of Formula One World Drivers' Champions,3437295,Weekly,Targeted calendar candidates,Weekly,-1.3364487308650752
+La Liga Player of the Month,41408120,Weekly,Targeted calendar candidates,Weekly,-0.6761373248153627
+WWE SmackDown,342825,Weekly,Targeted calendar candidates,Weekly,-0.9101471164750333
+The Lord of the Rings,29798,Weekly,Popular-page cache,Weekly,-1.0276302072072239
+FC Cincinnati,59038812,Weekly,Expansion candidates,Weekly,-1.0129264244468024
+United Kingdom,31717,Weekly,Popular-page cache,Weekly,-2.0638142433339963
+Minnesota United FC,9114759,Weekly,Expansion candidates,Weekly,-0.7739953058227867
+ARIA Charts,3002226,Weekly,Targeted calendar candidates,Weekly,-0.24669260475996216
+Goldbach's conjecture,44758,Weekly,Popular-page cache,Weekly,-0.4707543562997913
+Firefox,210892,Weekly,Expansion candidates,Weekly,-1.361412859869735
+WWE Raw,440467,Weekly,Targeted calendar candidates,Weekly,-0.7166839406657372
+The Simpsons,29838,Weekly,Popular-page cache,Weekly,-1.097241733700012
+Parliament of Montenegro,5264591,Weekly,Expansion candidates,Weekly,-0.24234447833297393
+Uranus,44475,Weekly,Expansion candidates,Weekly,-0.61459119449066
+Go (programming language),25039021,Weekly,Expansion candidates,Weekly,-0.5596713433756231
+Kubernetes,43291963,Weekly,Expansion candidates,Weekly,-0.4592291840955294
+RNA,25758,Weekly,Expansion candidates,Weekly,-0.22131357177494446
+Mixed martial arts,228344,Weekly,Expansion candidates,Weekly,-1.2061104469234267
+Plymouth Argyle F.C.,23857,Weekly,Expansion candidates,Weekly,-1.3415731232813084
+List of Formula One drivers,697369,Weekly,Targeted calendar candidates,Weekly,-0.7261011972538333
+Guatemala,17238567,Weekly,Expansion candidates,Weekly,-1.0596456033179815
+Pythagorean theorem,26513034,Weekly,Popular-page cache,Weekly,-0.5483209726373096
+Private equity,191280,Weekly,Popular-page cache,Weekly,-0.3632499577304171
+Arizona Coyotes,73138,Weekly,Expansion candidates,Weekly,-1.0987289889900784
+List of FIDE chess world number ones,25659037,Within-month,Targeted calendar candidates,Weekly,-0.6244556875272399
+Chemical element,5659,Within-month,Expansion candidates,Weekly,-1.5519282257949425
+Ecuador,9334,Within-month,Expansion candidates,Weekly,-1.0036426251402146
+Universe,31880,Within-month,Expansion candidates,Weekly,-1.3883909950229225
+Fulham F.C.,11228,Within-month,Expansion candidates,Weekly,-1.157913368475855
+Blackpool F.C.,245357,Within-month,Expansion candidates,Weekly,-0.9416969745647066
+Eigenvalues and eigenvectors,2161429,Within-month,Popular-page cache,Weekly,-0.6153296956211538
+United Nations Security Council,31956,Within-month,Popular-page cache,Weekly,-0.9871904451476128
+Latin Airplay,42952476,Within-month,Expansion candidates,Weekly,-1.078872318036236
+MTV Video Music Awards,295217,Within-month,Expansion candidates,Weekly,-0.9739363711737085
+Baseball,3850,Within-month,Expansion candidates,Weekly,-0.7199514464773309
+Dark energy,19604228,Within-month,Expansion candidates,Weekly,-1.101989061556146
+UEFA European Championship,249510,Within-month,Popular-page cache,Weekly,-1.28746391677465
+Niger,21373,Within-month,Expansion candidates,Weekly,-0.749616964865196
+Grenada,17238662,Within-month,Expansion candidates,Weekly,-0.8674918714246987
+Greece,12108,Within-month,Popular-page cache,Weekly,-1.1676247955545427
+Ivory Coast,57744,Within-month,Expansion candidates,Weekly,-1.0362283583284115
+El Salvador,9356,Within-month,Expansion candidates,Weekly,-1.0188397840152101
+Darlington F.C.,451159,Within-month,Expansion candidates,Weekly,-0.7319781033937713
+Human genome,42888,Within-month,Expansion candidates,Weekly,-0.413166438111547
+United States Department of Health and Human Services,58250,Within-month,Expansion candidates,Weekly,-0.45005210301730425
+Toronto Maple Leafs,70155,Within-month,Expansion candidates,Weekly,-0.7730810268559031
+United States Congress,31756,Within-month,Popular-page cache,Weekly,-1.7931463814696598
+HBO,4765530,Within-month,Popular-page cache,Weekly,-0.8295028094091195
+Standard Model,47641,Within-month,Expansion candidates,Weekly,-0.7598112045478305
+Bank of Israel,736051,Within-month,Expansion candidates,Weekly,-0.2603711309372169
+Debian,8242,Within-month,Expansion candidates,Weekly,-1.3078502584068983
+Geometry,18973446,Within-month,Popular-page cache,Weekly,-0.2988752659146881
+Global Gender Gap Report,20299676,Within-month,Expansion candidates,Weekly,-0.2788044700899446
+Track and field,194904,Within-month,Expansion candidates,Weekly,-0.593686293897432
+Belarus,3457,Within-month,Expansion candidates,Weekly,-0.5877053838098241
+Bradford City A.F.C.,431144,Within-month,Expansion candidates,Weekly,-1.098308454778932
+Malthusianism,1454728,Within-month,Expansion candidates,Weekly,-0.35078338872313863
+Milwaukee Brewers,20152,Within-month,Expansion candidates,Weekly,-1.4904476214396347
+National Assembly (France),299616,Within-month,Popular-page cache,Weekly,-0.46489361965803777
+Panama,22997,Within-month,Expansion candidates,Weekly,-0.6258763032183111
+Internet Protocol,15323,Within-month,Expansion candidates,Weekly,-0.42888700940192875
+Set theory,27553,Within-month,Popular-page cache,Weekly,-0.5990806087230363
+Earthquake,10106,Within-month,Expansion candidates,Weekly,-0.4292926656108871
+NBA Rookie of the Month Award,24939794,Within-month,Targeted calendar candidates,Weekly,-0.23692528524876308
+Fiscal policy,132645,Annual,Popular-page cache,Weekly,-0.4318320831248271
+AP poll,2976437,Annual,Targeted calendar candidates,Weekly,-0.1575119240237004
+Political spectrum,23490,Annual,Popular-page cache,Weekly,-0.34132358208002095
+Stock exchange,28168,Annual,Popular-page cache,Weekly,-0.38945254976289045
+Prime number,23666,Annual,Popular-page cache,Weekly,-0.8983103242181237
+Xbox Game Pass,53337942,Annual,Targeted calendar candidates,Weekly,-0.5438528877158906
+National Diet,163847,Annual,Popular-page cache,Weekly,-0.6659106546829351
+Quantum mechanics,25202,Annual,Popular-page cache,Weekly,-0.6504315454221645
+Federalism,11542,Annual,Popular-page cache,Weekly,-0.31167290571364037
+Internet,14539,Annual,Popular-page cache,Weekly,-0.5931849132471498
+European Commission,9974,Annual,Popular-page cache,Weekly,-0.6659648519688727
+Water,33306,Annual,Popular-page cache,Weekly,-0.658952582428581
+Prime Minister of Australia,24117,Annual,Popular-page cache,Weekly,-0.3035030617935082
+Parliamentary system,182113,Annual,Popular-page cache,Weekly,-0.6013875377639455
+0,34513,Annual,Popular-page cache,Weekly,-0.5819005818001405
+World Wide Web,33139,Annual,Popular-page cache,Weekly,-1.2316851256293242
+Presidential system,206578,Annual,Popular-page cache,Weekly,-0.7156732383572998
+Bayes' theorem,49569,Annual,Popular-page cache,Weekly,-0.9031145106919576
+WWE NXT,26143597,Annual,Targeted calendar candidates,Weekly,-0.662824845320319
+FIDE rankings,13876896,Annual,Targeted calendar candidates,Weekly,-0.8149635402668948
+Prime Minister of India,24452,Annual,Popular-page cache,Weekly,-0.7139562904919831
+Bundesliga,686142,Annual,Popular-page cache,Weekly,-0.8608679373663165
+Harry Potter,2387806,Annual,Popular-page cache,Weekly,-0.8333601734902201
+Grammy Awards,44635,Annual,Popular-page cache,Weekly,-1.384707320375427
+National Football League,21211,Annual,Popular-page cache,Weekly,-1.208955399057823
+Inflation,38286,Annual,Popular-page cache,Weekly,-0.8335400378544122
+United States Electoral College,85533,Annual,Popular-page cache,Weekly,-0.8468507812885275
+Studio Ghibli,148415,Annual,Popular-page cache,Weekly,-0.76348434827197
+College Football Playoff,38482619,Annual,Targeted calendar candidates,Weekly,-1.4238555892731442
+G7,1196634,Annual,Popular-page cache,Weekly,-0.9252452575085814
+Egypt,8087628,Annual,Popular-page cache,Weekly,-1.7598595506413608
+Linux,6097297,Annual,Popular-page cache,Weekly,-1.477069567986503
+The Crown (TV series),47048067,Annual,Popular-page cache,Weekly,-0.5529755245657568
+Periodic table,23053,Annual,Popular-page cache,Weekly,-0.4059790667790252
+The Godfather,2466773,Annual,Popular-page cache,Weekly,-0.9797344236072809
+Disney+,57014419,Annual,Popular-page cache,Weekly,-1.1400210160477768
+France,5843419,Annual,Popular-page cache,Weekly,-1.5033203566798126
+Ukraine,31750,Annual,Popular-page cache,Weekly,-0.8028983944715409
+Portugal,23033,Annual,Popular-page cache,Weekly,-24.020206536699444
+New York City,645042,Annual,Popular-page cache,Weekly,-2.265000321532119
+Trigonometry,18717261,No supported seasonality,Popular-page cache,Weekly,-0.3789762377739884
+Bond (finance),60737,No supported seasonality,Popular-page cache,Weekly,-0.18125100547659884
+Mutual fund,226597,No supported seasonality,Popular-page cache,Weekly,-0.32008444971083744
+Standard deviation,27590,No supported seasonality,Popular-page cache,Weekly,-0.4613432050304588
+Gold standard,37412,No supported seasonality,Popular-page cache,Weekly,-0.5229413079831843
+Exchange-traded fund,538170,No supported seasonality,Popular-page cache,Weekly,-1.457619071810677
+New York Stock Exchange,21560,No supported seasonality,Popular-page cache,Weekly,-0.41751442350265816
+PlayStation Network,4423254,No supported seasonality,Targeted calendar candidates,Weekly,-0.4190487626421611
+Dow Jones Industrial Average,47361,No supported seasonality,Popular-page cache,Weekly,-0.6109985013631919
+Cricket,25675557,No supported seasonality,Popular-page cache,Weekly,-0.48903899788416555
+Operating system,22194,No supported seasonality,Popular-page cache,Weekly,-0.3661941795937214
+Friends,11315,No supported seasonality,Popular-page cache,Weekly,-0.5960276428702408
+Real number,20646438,No supported seasonality,Popular-page cache,Weekly,-0.6065453231604645
+Computer,7878457,No supported seasonality,Popular-page cache,Weekly,-0.5134215528729675
+Copa América,250675,No supported seasonality,Popular-page cache,Weekly,-0.4338737467163749
+Complex number,5826,No supported seasonality,Popular-page cache,Weekly,-1.9062554496012565
+Nasdaq-100,479587,No supported seasonality,Popular-page cache,Weekly,-1.011732545455736
+National People's Congress,38878740,No supported seasonality,Popular-page cache,Weekly,-0.6864541107935833
+MacOS,20640,No supported seasonality,Popular-page cache,Weekly,-0.7658319700014947
+European Parliament,9581,No supported seasonality,Popular-page cache,Weekly,-0.6164625286275591
+Dinosaur,8311,No supported seasonality,Popular-page cache,Weekly,-0.8322024806191874
+Japanese yen,34392,No supported seasonality,Popular-page cache,Weekly,-0.5477553537526706
+The Sopranos,78242,No supported seasonality,Popular-page cache,Weekly,-1.0557755472313783
+United Nations,31769,No supported seasonality,Popular-page cache,Weekly,-0.8780946734318814
+President of the United States,24113,No supported seasonality,Popular-page cache,Weekly,-0.6905037106894507
+Recession,25382,No supported seasonality,Popular-page cache,Weekly,-0.3369982601379758
+IPhone,8841749,No supported seasonality,Popular-page cache,Weekly,-0.8951456077905231
+Fibonacci sequence,10918,No supported seasonality,Popular-page cache,Weekly,-0.9046653571122437
+Prime Minister of the United Kingdom,24150,No supported seasonality,Popular-page cache,Weekly,-1.392371293252249
+UEFA Champions League,44220,No supported seasonality,Popular-page cache,Weekly,-0.8443193582691781
+FIFA World Cup,11370,No supported seasonality,Popular-page cache,Weekly,-4.28644919744489
+Saturday Night Live,763013,No supported seasonality,Popular-page cache,Weekly,-1.1635890780925184
+Sweden,5058739,No supported seasonality,Popular-page cache,Weekly,-1.1184391028973442
+New Zealand,4913064,No supported seasonality,Popular-page cache,Weekly,-1.1078871262223184
+Thailand,30128,No supported seasonality,Popular-page cache,Weekly,-1.5122269932983459
+C (programming language),6021,No supported seasonality,Popular-page cache,Weekly,-1.0503153608937372
+Indonesia,14579,No supported seasonality,Popular-page cache,Weekly,-2.7215254904692476
+Poland,22936,No supported seasonality,Popular-page cache,Weekly,-1.918141788017148
+Australia,4689264,No supported seasonality,Popular-page cache,Weekly,-1.5858039172698593
+Republican Party (United States),32070,No supported seasonality,Popular-page cache,Weekly,-5.479633360697589
+List of Formula One Grand Prix winners,6732460,Weekly,Targeted calendar candidates,Within-month,-1.3603637133536746
+Canadian Hot 100,11649034,Weekly,Targeted calendar candidates,Within-month,-0.8499332711552283
+UK Albums Chart,2465857,Weekly,Targeted calendar candidates,Within-month,-0.6699534474705973
+List of current UFC fighters,29487240,Weekly,Targeted calendar candidates,Within-month,-3.7537724438999374
+Hot Country Songs,2867196,Weekly,Targeted calendar candidates,Within-month,-0.9904213965181233
+The EE Official Big Top 40 From Global,22911958,Weekly,Targeted calendar candidates,Within-month,-0.7707470236794496
+Billboard 200,730350,Weekly,Popular-page cache,Within-month,-1.1733856472547932
+UK singles chart,3349146,Weekly,Targeted calendar candidates,Within-month,-1.068017813208044
+Billboard Global 200,65313270,Weekly,Targeted calendar candidates,Within-month,-1.0135158818744234
+Billboard Hot 100,423161,Weekly,Popular-page cache,Within-month,-0.5912544857277484
+List of Formula One Grands Prix,622129,Weekly,Targeted calendar candidates,Within-month,-0.8761987599735239
+List of ongoing armed conflicts,2346678,Weekly,Targeted calendar candidates,Within-month,-2.067202581530097
+List of WWE pay-per-view and livestreaming supercards,47146440,Weekly,Targeted calendar candidates,Within-month,-2.8527524010573884
+Ultimate Fighting Championship,169660,Weekly,Popular-page cache,Within-month,-1.4268581349212994
+ATP rankings,13480983,Weekly,Targeted calendar candidates,Within-month,-1.2835427943569542
+AEW Dynamite,61309169,Weekly,Targeted calendar candidates,Within-month,-0.7122495729569254
+List of Formula One World Drivers' Champions,3437295,Weekly,Targeted calendar candidates,Within-month,-1.3598089039655268
+La Liga Player of the Month,41408120,Weekly,Targeted calendar candidates,Within-month,-0.7660990993323606
+WWE SmackDown,342825,Weekly,Targeted calendar candidates,Within-month,-0.9381479497360715
+The Lord of the Rings,29798,Weekly,Popular-page cache,Within-month,-1.0202008366913353
+FC Cincinnati,59038812,Weekly,Expansion candidates,Within-month,-1.024723617804182
+United Kingdom,31717,Weekly,Popular-page cache,Within-month,-2.0861920421998787
+Minnesota United FC,9114759,Weekly,Expansion candidates,Within-month,-0.785056259343593
+ARIA Charts,3002226,Weekly,Targeted calendar candidates,Within-month,-0.24044891559583034
+Goldbach's conjecture,44758,Weekly,Popular-page cache,Within-month,-0.45900807180853154
+Firefox,210892,Weekly,Expansion candidates,Within-month,-1.3318009891950913
+WWE Raw,440467,Weekly,Targeted calendar candidates,Within-month,-0.7375707582473283
+The Simpsons,29838,Weekly,Popular-page cache,Within-month,-1.1181975417996017
+Parliament of Montenegro,5264591,Weekly,Expansion candidates,Within-month,-0.2392323178177321
+Uranus,44475,Weekly,Expansion candidates,Within-month,-0.6314958834739511
+Go (programming language),25039021,Weekly,Expansion candidates,Within-month,-0.5724451825592654
+Kubernetes,43291963,Weekly,Expansion candidates,Within-month,-0.44807864475003206
+RNA,25758,Weekly,Expansion candidates,Within-month,-0.22806827107689445
+Mixed martial arts,228344,Weekly,Expansion candidates,Within-month,-1.2111817912021399
+Plymouth Argyle F.C.,23857,Weekly,Expansion candidates,Within-month,-1.3456848774519852
+List of Formula One drivers,697369,Weekly,Targeted calendar candidates,Within-month,-0.7517426730709358
+Guatemala,17238567,Weekly,Expansion candidates,Within-month,-1.0600682349286625
+Pythagorean theorem,26513034,Weekly,Popular-page cache,Within-month,-0.549975417812701
+Private equity,191280,Weekly,Popular-page cache,Within-month,-0.348014321100254
+Arizona Coyotes,73138,Weekly,Expansion candidates,Within-month,-1.080584805195738
+List of FIDE chess world number ones,25659037,Within-month,Targeted calendar candidates,Within-month,-0.5959026510484539
+Chemical element,5659,Within-month,Expansion candidates,Within-month,-1.534609035583689
+Ecuador,9334,Within-month,Expansion candidates,Within-month,-1.0277219671595637
+Universe,31880,Within-month,Expansion candidates,Within-month,-1.3790814532276574
+Fulham F.C.,11228,Within-month,Expansion candidates,Within-month,-1.1452402502978443
+Blackpool F.C.,245357,Within-month,Expansion candidates,Within-month,-0.9461298993446792
+Eigenvalues and eigenvectors,2161429,Within-month,Popular-page cache,Within-month,-0.6223737136976749
+United Nations Security Council,31956,Within-month,Popular-page cache,Within-month,-0.9670392224478446
+Latin Airplay,42952476,Within-month,Expansion candidates,Within-month,-1.0344441933821718
+MTV Video Music Awards,295217,Within-month,Expansion candidates,Within-month,-1.0054127271793003
+Baseball,3850,Within-month,Expansion candidates,Within-month,-0.7046254444930524
+Dark energy,19604228,Within-month,Expansion candidates,Within-month,-1.1028022669601745
+UEFA European Championship,249510,Within-month,Popular-page cache,Within-month,-1.2778987615354838
+Niger,21373,Within-month,Expansion candidates,Within-month,-0.7578577073950884
+Grenada,17238662,Within-month,Expansion candidates,Within-month,-0.8684596683459589
+Greece,12108,Within-month,Popular-page cache,Within-month,-1.1509942083775315
+Ivory Coast,57744,Within-month,Expansion candidates,Within-month,-1.015260537136044
+El Salvador,9356,Within-month,Expansion candidates,Within-month,-1.0263138780322485
+Darlington F.C.,451159,Within-month,Expansion candidates,Within-month,-0.7196791957575538
+Human genome,42888,Within-month,Expansion candidates,Within-month,-0.41952600098392906
+United States Department of Health and Human Services,58250,Within-month,Expansion candidates,Within-month,-0.43143383492785686
+Toronto Maple Leafs,70155,Within-month,Expansion candidates,Within-month,-0.7850049909632385
+United States Congress,31756,Within-month,Popular-page cache,Within-month,-1.7141481972742196
+HBO,4765530,Within-month,Popular-page cache,Within-month,-0.8170921916668893
+Standard Model,47641,Within-month,Expansion candidates,Within-month,-0.7336623714230285
+Bank of Israel,736051,Within-month,Expansion candidates,Within-month,-0.2996573294552709
+Debian,8242,Within-month,Expansion candidates,Within-month,-1.3468948377293817
+Geometry,18973446,Within-month,Popular-page cache,Within-month,-0.30762597813863346
+Global Gender Gap Report,20299676,Within-month,Expansion candidates,Within-month,-0.2908431369536329
+Track and field,194904,Within-month,Expansion candidates,Within-month,-0.6089071102341693
+Belarus,3457,Within-month,Expansion candidates,Within-month,-0.5912124160629807
+Bradford City A.F.C.,431144,Within-month,Expansion candidates,Within-month,-1.0854213998306865
+Malthusianism,1454728,Within-month,Expansion candidates,Within-month,-0.3408292083825854
+Milwaukee Brewers,20152,Within-month,Expansion candidates,Within-month,-1.6448236422643119
+National Assembly (France),299616,Within-month,Popular-page cache,Within-month,-0.47201711980201866
+Panama,22997,Within-month,Expansion candidates,Within-month,-0.6300485135386352
+Internet Protocol,15323,Within-month,Expansion candidates,Within-month,-0.43922951619956996
+Set theory,27553,Within-month,Popular-page cache,Within-month,-0.5994100497399568
+Earthquake,10106,Within-month,Expansion candidates,Within-month,-0.4172007886147346
+NBA Rookie of the Month Award,24939794,Within-month,Targeted calendar candidates,Within-month,-0.21552554405570903
+Fiscal policy,132645,Annual,Popular-page cache,Within-month,-0.4200120222882208
+AP poll,2976437,Annual,Targeted calendar candidates,Within-month,-0.16500396080240784
+Political spectrum,23490,Annual,Popular-page cache,Within-month,-0.3363682510703977
+Stock exchange,28168,Annual,Popular-page cache,Within-month,-0.38231001528164793
+Prime number,23666,Annual,Popular-page cache,Within-month,-0.8862058364357581
+Xbox Game Pass,53337942,Annual,Targeted calendar candidates,Within-month,-0.534881452918278
+National Diet,163847,Annual,Popular-page cache,Within-month,-0.6554200831871998
+Quantum mechanics,25202,Annual,Popular-page cache,Within-month,-0.6060009465276187
+Federalism,11542,Annual,Popular-page cache,Within-month,-0.31825605776801186
+Internet,14539,Annual,Popular-page cache,Within-month,-0.5810922578396313
+European Commission,9974,Annual,Popular-page cache,Within-month,-0.6532608231122625
+Water,33306,Annual,Popular-page cache,Within-month,-0.6537249571756149
+Prime Minister of Australia,24117,Annual,Popular-page cache,Within-month,-0.31537690030548743
+Parliamentary system,182113,Annual,Popular-page cache,Within-month,-0.6046529998270346
+0,34513,Annual,Popular-page cache,Within-month,-0.5803156670352985
+World Wide Web,33139,Annual,Popular-page cache,Within-month,-1.2074330113683223
+Presidential system,206578,Annual,Popular-page cache,Within-month,-0.7121454021345196
+Bayes' theorem,49569,Annual,Popular-page cache,Within-month,-0.8763118379129382
+WWE NXT,26143597,Annual,Targeted calendar candidates,Within-month,-0.6828621389126253
+FIDE rankings,13876896,Annual,Targeted calendar candidates,Within-month,-0.8021033851823888
+Prime Minister of India,24452,Annual,Popular-page cache,Within-month,-0.7217206652209848
+Bundesliga,686142,Annual,Popular-page cache,Within-month,-0.8667730113201337
+Harry Potter,2387806,Annual,Popular-page cache,Within-month,-0.8173463660862005
+Grammy Awards,44635,Annual,Popular-page cache,Within-month,-1.391656409482174
+National Football League,21211,Annual,Popular-page cache,Within-month,-1.1914476804876983
+Inflation,38286,Annual,Popular-page cache,Within-month,-0.8602022131212853
+United States Electoral College,85533,Annual,Popular-page cache,Within-month,-0.8533841960750606
+Studio Ghibli,148415,Annual,Popular-page cache,Within-month,-0.7627346626374949
+College Football Playoff,38482619,Annual,Targeted calendar candidates,Within-month,-1.4594849341353955
+G7,1196634,Annual,Popular-page cache,Within-month,-0.9214272662204878
+Egypt,8087628,Annual,Popular-page cache,Within-month,-1.8284321924408413
+Linux,6097297,Annual,Popular-page cache,Within-month,-1.4494363768195369
+The Crown (TV series),47048067,Annual,Popular-page cache,Within-month,-0.5581999069261534
+Periodic table,23053,Annual,Popular-page cache,Within-month,-0.4100377420517037
+The Godfather,2466773,Annual,Popular-page cache,Within-month,-0.9853274882801605
+Disney+,57014419,Annual,Popular-page cache,Within-month,-1.1474166993183976
+France,5843419,Annual,Popular-page cache,Within-month,-1.5030941112670326
+Ukraine,31750,Annual,Popular-page cache,Within-month,-0.8222500722936836
+Portugal,23033,Annual,Popular-page cache,Within-month,-24.039097794843475
+New York City,645042,Annual,Popular-page cache,Within-month,-2.2175633598922175
+Trigonometry,18717261,No supported seasonality,Popular-page cache,Within-month,-0.39254492157046944
+Bond (finance),60737,No supported seasonality,Popular-page cache,Within-month,-0.18008689947096648
+Mutual fund,226597,No supported seasonality,Popular-page cache,Within-month,-0.32314999689353363
+Standard deviation,27590,No supported seasonality,Popular-page cache,Within-month,-0.4606133456820324
+Gold standard,37412,No supported seasonality,Popular-page cache,Within-month,-0.5146615319041283
+Exchange-traded fund,538170,No supported seasonality,Popular-page cache,Within-month,-1.492135890291854
+New York Stock Exchange,21560,No supported seasonality,Popular-page cache,Within-month,-0.41509189601336527
+PlayStation Network,4423254,No supported seasonality,Targeted calendar candidates,Within-month,-0.4265282749038011
+Dow Jones Industrial Average,47361,No supported seasonality,Popular-page cache,Within-month,-0.621712258429526
+Cricket,25675557,No supported seasonality,Popular-page cache,Within-month,-0.4698219645341611
+Operating system,22194,No supported seasonality,Popular-page cache,Within-month,-0.35651057160524546
+Friends,11315,No supported seasonality,Popular-page cache,Within-month,-0.596592337217915
+Real number,20646438,No supported seasonality,Popular-page cache,Within-month,-0.6361331735460184
+Computer,7878457,No supported seasonality,Popular-page cache,Within-month,-0.5034577519253243
+Copa América,250675,No supported seasonality,Popular-page cache,Within-month,-0.43298315614705263
+Complex number,5826,No supported seasonality,Popular-page cache,Within-month,-1.862049346813661
+Nasdaq-100,479587,No supported seasonality,Popular-page cache,Within-month,-0.9943241082625824
+National People's Congress,38878740,No supported seasonality,Popular-page cache,Within-month,-0.7010936311726517
+MacOS,20640,No supported seasonality,Popular-page cache,Within-month,-0.7516634394259988
+European Parliament,9581,No supported seasonality,Popular-page cache,Within-month,-0.6208305060435195
+Dinosaur,8311,No supported seasonality,Popular-page cache,Within-month,-0.8142665920808315
+Japanese yen,34392,No supported seasonality,Popular-page cache,Within-month,-0.5419846924242144
+The Sopranos,78242,No supported seasonality,Popular-page cache,Within-month,-1.0562438977218267
+United Nations,31769,No supported seasonality,Popular-page cache,Within-month,-0.8495574703185366
+President of the United States,24113,No supported seasonality,Popular-page cache,Within-month,-0.6832511695690108
+Recession,25382,No supported seasonality,Popular-page cache,Within-month,-0.3458709400347265
+IPhone,8841749,No supported seasonality,Popular-page cache,Within-month,-0.9010156444299233
+Fibonacci sequence,10918,No supported seasonality,Popular-page cache,Within-month,-0.9059267625411418
+Prime Minister of the United Kingdom,24150,No supported seasonality,Popular-page cache,Within-month,-1.450883371703124
+UEFA Champions League,44220,No supported seasonality,Popular-page cache,Within-month,-0.8252960892061603
+FIFA World Cup,11370,No supported seasonality,Popular-page cache,Within-month,-4.222401936370849
+Saturday Night Live,763013,No supported seasonality,Popular-page cache,Within-month,-1.2431093062269976
+Sweden,5058739,No supported seasonality,Popular-page cache,Within-month,-1.115834430920277
+New Zealand,4913064,No supported seasonality,Popular-page cache,Within-month,-1.1025918503202694
+Thailand,30128,No supported seasonality,Popular-page cache,Within-month,-1.5273563609527494
+C (programming language),6021,No supported seasonality,Popular-page cache,Within-month,-1.0436071729990863
+Indonesia,14579,No supported seasonality,Popular-page cache,Within-month,-2.7341377799600366
+Poland,22936,No supported seasonality,Popular-page cache,Within-month,-1.9512921633258526
+Australia,4689264,No supported seasonality,Popular-page cache,Within-month,-1.5932288359327755
+Republican Party (United States),32070,No supported seasonality,Popular-page cache,Within-month,-5.459916012704997
+List of Formula One Grand Prix winners,6732460,Weekly,Targeted calendar candidates,Annual,-1.3529736800179977
+Canadian Hot 100,11649034,Weekly,Targeted calendar candidates,Annual,-0.8466612384736937
+UK Albums Chart,2465857,Weekly,Targeted calendar candidates,Annual,-0.672803445748314
+List of current UFC fighters,29487240,Weekly,Targeted calendar candidates,Annual,-3.7422986252123995
+Hot Country Songs,2867196,Weekly,Targeted calendar candidates,Annual,-0.9877182679536822
+The EE Official Big Top 40 From Global,22911958,Weekly,Targeted calendar candidates,Annual,-0.7732826035049956
+Billboard 200,730350,Weekly,Popular-page cache,Annual,-1.168983196261758
+UK singles chart,3349146,Weekly,Targeted calendar candidates,Annual,-1.0682218793482565
+Billboard Global 200,65313270,Weekly,Targeted calendar candidates,Annual,-0.9985136763075729
+Billboard Hot 100,423161,Weekly,Popular-page cache,Annual,-0.5871209041270549
+List of Formula One Grands Prix,622129,Weekly,Targeted calendar candidates,Annual,-0.8762456265230266
+List of ongoing armed conflicts,2346678,Weekly,Targeted calendar candidates,Annual,-2.0815692830187165
+List of WWE pay-per-view and livestreaming supercards,47146440,Weekly,Targeted calendar candidates,Annual,-2.9817696883973075
+Ultimate Fighting Championship,169660,Weekly,Popular-page cache,Annual,-1.4243111470537875
+ATP rankings,13480983,Weekly,Targeted calendar candidates,Annual,-1.2994122812333682
+AEW Dynamite,61309169,Weekly,Targeted calendar candidates,Annual,-0.7199327140177963
+List of Formula One World Drivers' Champions,3437295,Weekly,Targeted calendar candidates,Annual,-1.2779752277734735
+La Liga Player of the Month,41408120,Weekly,Targeted calendar candidates,Annual,-0.7166934050235744
+WWE SmackDown,342825,Weekly,Targeted calendar candidates,Annual,-0.9311475684318142
+The Lord of the Rings,29798,Weekly,Popular-page cache,Annual,-1.0182248226483182
+FC Cincinnati,59038812,Weekly,Expansion candidates,Annual,-1.0796841242081856
+United Kingdom,31717,Weekly,Popular-page cache,Annual,-2.1300336467711656
+Minnesota United FC,9114759,Weekly,Expansion candidates,Annual,-0.7765156208898634
+ARIA Charts,3002226,Weekly,Targeted calendar candidates,Annual,-0.2815014144159298
+Goldbach's conjecture,44758,Weekly,Popular-page cache,Annual,-0.48732671919922405
+Firefox,210892,Weekly,Expansion candidates,Annual,-1.3187612522197447
+WWE Raw,440467,Weekly,Targeted calendar candidates,Annual,-0.7389701050052099
+The Simpsons,29838,Weekly,Popular-page cache,Annual,-1.1110780104188882
+Parliament of Montenegro,5264591,Weekly,Expansion candidates,Annual,-0.2398231399974694
+Uranus,44475,Weekly,Expansion candidates,Annual,-0.6135509727323857
+Go (programming language),25039021,Weekly,Expansion candidates,Annual,-0.5806849596087483
+Kubernetes,43291963,Weekly,Expansion candidates,Annual,-0.45200971607371015
+RNA,25758,Weekly,Expansion candidates,Annual,-0.22805036234596415
+Mixed martial arts,228344,Weekly,Expansion candidates,Annual,-1.2230910406009239
+Plymouth Argyle F.C.,23857,Weekly,Expansion candidates,Annual,-1.4797948139955666
+List of Formula One drivers,697369,Weekly,Targeted calendar candidates,Annual,-0.7285194491530669
+Guatemala,17238567,Weekly,Expansion candidates,Annual,-1.0806385586045788
+Pythagorean theorem,26513034,Weekly,Popular-page cache,Annual,-0.5484371008906824
+Private equity,191280,Weekly,Popular-page cache,Annual,-0.3567993029350754
+Arizona Coyotes,73138,Weekly,Expansion candidates,Annual,-1.1139270640457657
+List of FIDE chess world number ones,25659037,Within-month,Targeted calendar candidates,Annual,-0.6433130254125502
+Chemical element,5659,Within-month,Expansion candidates,Annual,-1.374862630982272
+Ecuador,9334,Within-month,Expansion candidates,Annual,-1.0116219871784753
+Universe,31880,Within-month,Expansion candidates,Annual,-1.3381070377778155
+Fulham F.C.,11228,Within-month,Expansion candidates,Annual,-1.127033823271771
+Blackpool F.C.,245357,Within-month,Expansion candidates,Annual,-0.9625265604943177
+Eigenvalues and eigenvectors,2161429,Within-month,Popular-page cache,Annual,-0.6182333191172537
+United Nations Security Council,31956,Within-month,Popular-page cache,Annual,-0.9678734470172093
+Latin Airplay,42952476,Within-month,Expansion candidates,Annual,-1.098805688221173
+MTV Video Music Awards,295217,Within-month,Expansion candidates,Annual,-0.8766689235673097
+Baseball,3850,Within-month,Expansion candidates,Annual,-0.7325829911076521
+Dark energy,19604228,Within-month,Expansion candidates,Annual,-1.1030844159094475
+UEFA European Championship,249510,Within-month,Popular-page cache,Annual,-1.2266240681187945
+Niger,21373,Within-month,Expansion candidates,Annual,-0.7377058768655578
+Grenada,17238662,Within-month,Expansion candidates,Annual,-0.8649119205955467
+Greece,12108,Within-month,Popular-page cache,Annual,-1.175475268588712
+Ivory Coast,57744,Within-month,Expansion candidates,Annual,-1.0212233890456641
+El Salvador,9356,Within-month,Expansion candidates,Annual,-1.0263691161997162
+Darlington F.C.,451159,Within-month,Expansion candidates,Annual,-0.7604510140777405
+Human genome,42888,Within-month,Expansion candidates,Annual,-0.4070323439478139
+United States Department of Health and Human Services,58250,Within-month,Expansion candidates,Annual,-0.45328198966676886
+Toronto Maple Leafs,70155,Within-month,Expansion candidates,Annual,-0.7504260939980093
+United States Congress,31756,Within-month,Popular-page cache,Annual,-1.6878295553535845
+HBO,4765530,Within-month,Popular-page cache,Annual,-0.8191970430611704
+Standard Model,47641,Within-month,Expansion candidates,Annual,-0.7348707355128226
+Bank of Israel,736051,Within-month,Expansion candidates,Annual,-0.31655740887990563
+Debian,8242,Within-month,Expansion candidates,Annual,-1.3330511806706318
+Geometry,18973446,Within-month,Popular-page cache,Annual,-0.3091651981123625
+Global Gender Gap Report,20299676,Within-month,Expansion candidates,Annual,-0.2748086238678271
+Track and field,194904,Within-month,Expansion candidates,Annual,-0.6049867765769468
+Belarus,3457,Within-month,Expansion candidates,Annual,-0.5896225450430275
+Bradford City A.F.C.,431144,Within-month,Expansion candidates,Annual,-1.1114885519653706
+Malthusianism,1454728,Within-month,Expansion candidates,Annual,-0.33234447078814555
+Milwaukee Brewers,20152,Within-month,Expansion candidates,Annual,-1.4392011019956306
+National Assembly (France),299616,Within-month,Popular-page cache,Annual,-0.45882514361707616
+Panama,22997,Within-month,Expansion candidates,Annual,-0.6184447145728305
+Internet Protocol,15323,Within-month,Expansion candidates,Annual,-0.4275654990169662
+Set theory,27553,Within-month,Popular-page cache,Annual,-0.6001346838366934
+Earthquake,10106,Within-month,Expansion candidates,Annual,-0.4143445368357214
+NBA Rookie of the Month Award,24939794,Within-month,Targeted calendar candidates,Annual,-0.18971346114703075
+Fiscal policy,132645,Annual,Popular-page cache,Annual,-0.4481677808974085
+AP poll,2976437,Annual,Targeted calendar candidates,Annual,-0.17024612898411356
+Political spectrum,23490,Annual,Popular-page cache,Annual,-0.346810575257356
+Stock exchange,28168,Annual,Popular-page cache,Annual,-0.3824888752597184
+Prime number,23666,Annual,Popular-page cache,Annual,-0.9346157056328841
+Xbox Game Pass,53337942,Annual,Targeted calendar candidates,Annual,-0.5473689320414887
+National Diet,163847,Annual,Popular-page cache,Annual,-0.631283131108312
+Quantum mechanics,25202,Annual,Popular-page cache,Annual,-0.6322164764615403
+Federalism,11542,Annual,Popular-page cache,Annual,-0.29063651170906074
+Internet,14539,Annual,Popular-page cache,Annual,-0.5906149700071782
+European Commission,9974,Annual,Popular-page cache,Annual,-0.6505136636406527
+Water,33306,Annual,Popular-page cache,Annual,-0.6691275730698317
+Prime Minister of Australia,24117,Annual,Popular-page cache,Annual,-0.3346227578329785
+Parliamentary system,182113,Annual,Popular-page cache,Annual,-0.6217792384841256
+0,34513,Annual,Popular-page cache,Annual,-0.5972893995586934
+World Wide Web,33139,Annual,Popular-page cache,Annual,-1.186134970933159
+Presidential system,206578,Annual,Popular-page cache,Annual,-0.7361492818844413
+Bayes' theorem,49569,Annual,Popular-page cache,Annual,-0.9445383641638659
+WWE NXT,26143597,Annual,Targeted calendar candidates,Annual,-0.7005749908888836
+FIDE rankings,13876896,Annual,Targeted calendar candidates,Annual,-0.8422075682070794
+Prime Minister of India,24452,Annual,Popular-page cache,Annual,-0.6994064743005389
+Bundesliga,686142,Annual,Popular-page cache,Annual,-0.8327420181246524
+Harry Potter,2387806,Annual,Popular-page cache,Annual,-0.8090741187286634
+Grammy Awards,44635,Annual,Popular-page cache,Annual,-1.384070807171846
+National Football League,21211,Annual,Popular-page cache,Annual,-1.1433473263909473
+Inflation,38286,Annual,Popular-page cache,Annual,-0.858430009239345
+United States Electoral College,85533,Annual,Popular-page cache,Annual,-0.808066651154587
+Studio Ghibli,148415,Annual,Popular-page cache,Annual,-0.7582637896877258
+College Football Playoff,38482619,Annual,Targeted calendar candidates,Annual,-1.1892623150378103
+G7,1196634,Annual,Popular-page cache,Annual,-0.9032234210804976
+Egypt,8087628,Annual,Popular-page cache,Annual,-1.6939230383423165
+Linux,6097297,Annual,Popular-page cache,Annual,-1.5140161943860404
+The Crown (TV series),47048067,Annual,Popular-page cache,Annual,-0.5497629417657607
+Periodic table,23053,Annual,Popular-page cache,Annual,-0.4285969050536004
+The Godfather,2466773,Annual,Popular-page cache,Annual,-0.9967819538642559
+Disney+,57014419,Annual,Popular-page cache,Annual,-1.164071265742793
+France,5843419,Annual,Popular-page cache,Annual,-1.5104099927917771
+Ukraine,31750,Annual,Popular-page cache,Annual,-0.7768253034277484
+Portugal,23033,Annual,Popular-page cache,Annual,-24.303569319077955
+New York City,645042,Annual,Popular-page cache,Annual,-2.3168893941265063
+Trigonometry,18717261,No supported seasonality,Popular-page cache,Annual,-0.39920674957412516
+Bond (finance),60737,No supported seasonality,Popular-page cache,Annual,-0.1786834414887888
+Mutual fund,226597,No supported seasonality,Popular-page cache,Annual,-0.3251751676856722
+Standard deviation,27590,No supported seasonality,Popular-page cache,Annual,-0.4536215923828954
+Gold standard,37412,No supported seasonality,Popular-page cache,Annual,-0.5264043111930798
+Exchange-traded fund,538170,No supported seasonality,Popular-page cache,Annual,-1.4477846450879674
+New York Stock Exchange,21560,No supported seasonality,Popular-page cache,Annual,-0.44151280936842296
+PlayStation Network,4423254,No supported seasonality,Targeted calendar candidates,Annual,-0.4352436788868844
+Dow Jones Industrial Average,47361,No supported seasonality,Popular-page cache,Annual,-0.6165844348709215
+Cricket,25675557,No supported seasonality,Popular-page cache,Annual,-0.4731334266112609
+Operating system,22194,No supported seasonality,Popular-page cache,Annual,-0.3658721442649549
+Friends,11315,No supported seasonality,Popular-page cache,Annual,-0.5984865073618744
+Real number,20646438,No supported seasonality,Popular-page cache,Annual,-0.6236815340722295
+Computer,7878457,No supported seasonality,Popular-page cache,Annual,-0.5127521936850001
+Copa América,250675,No supported seasonality,Popular-page cache,Annual,-0.42075625664312316
+Complex number,5826,No supported seasonality,Popular-page cache,Annual,-1.9558209093463148
+Nasdaq-100,479587,No supported seasonality,Popular-page cache,Annual,-0.9872560696135723
+National People's Congress,38878740,No supported seasonality,Popular-page cache,Annual,-0.717848201602992
+MacOS,20640,No supported seasonality,Popular-page cache,Annual,-0.7617547926457825
+European Parliament,9581,No supported seasonality,Popular-page cache,Annual,-0.6248297226626222
+Dinosaur,8311,No supported seasonality,Popular-page cache,Annual,-0.8194186232375249
+Japanese yen,34392,No supported seasonality,Popular-page cache,Annual,-0.5580767317015347
+The Sopranos,78242,No supported seasonality,Popular-page cache,Annual,-1.0542408446675655
+United Nations,31769,No supported seasonality,Popular-page cache,Annual,-0.8499993815326707
+President of the United States,24113,No supported seasonality,Popular-page cache,Annual,-0.6703146303226649
+Recession,25382,No supported seasonality,Popular-page cache,Annual,-0.4114096848578598
+IPhone,8841749,No supported seasonality,Popular-page cache,Annual,-0.8827623523125255
+Fibonacci sequence,10918,No supported seasonality,Popular-page cache,Annual,-0.8815877817221472
+Prime Minister of the United Kingdom,24150,No supported seasonality,Popular-page cache,Annual,-1.4477956419910207
+UEFA Champions League,44220,No supported seasonality,Popular-page cache,Annual,-0.8396580890674624
+FIFA World Cup,11370,No supported seasonality,Popular-page cache,Annual,-5.562966891465111
+Saturday Night Live,763013,No supported seasonality,Popular-page cache,Annual,-1.243711611208681
+Sweden,5058739,No supported seasonality,Popular-page cache,Annual,-1.1470119851548302
+New Zealand,4913064,No supported seasonality,Popular-page cache,Annual,-1.1124117122861126
+Thailand,30128,No supported seasonality,Popular-page cache,Annual,-1.4915657516009422
+C (programming language),6021,No supported seasonality,Popular-page cache,Annual,-1.0241197018851866
+Indonesia,14579,No supported seasonality,Popular-page cache,Annual,-2.7480092292127325
+Poland,22936,No supported seasonality,Popular-page cache,Annual,-1.8882041871215949
+Australia,4689264,No supported seasonality,Popular-page cache,Annual,-1.6581807877197818
+Republican Party (United States),32070,No supported seasonality,Popular-page cache,Annual,-5.544457887061752
+List of Formula One Grand Prix winners,6732460,Weekly,Targeted calendar candidates,Selected calendar,-0.9629965974449969
+Canadian Hot 100,11649034,Weekly,Targeted calendar candidates,Selected calendar,-0.4846691158890133
+UK Albums Chart,2465857,Weekly,Targeted calendar candidates,Selected calendar,-0.5702500681023142
+List of current UFC fighters,29487240,Weekly,Targeted calendar candidates,Selected calendar,-3.5753122374530037
+Hot Country Songs,2867196,Weekly,Targeted calendar candidates,Selected calendar,-0.8851880390635297
+The EE Official Big Top 40 From Global,22911958,Weekly,Targeted calendar candidates,Selected calendar,-0.6689556399181747
+Billboard 200,730350,Weekly,Popular-page cache,Selected calendar,-1.031349182226437
+UK singles chart,3349146,Weekly,Targeted calendar candidates,Selected calendar,-0.9012842846193775
+Billboard Global 200,65313270,Weekly,Targeted calendar candidates,Selected calendar,-0.9592871656133931
+Billboard Hot 100,423161,Weekly,Popular-page cache,Selected calendar,-0.4359790762097304
+List of Formula One Grands Prix,622129,Weekly,Targeted calendar candidates,Selected calendar,-0.8026464138692053
+List of ongoing armed conflicts,2346678,Weekly,Targeted calendar candidates,Selected calendar,-2.1115383461236212
+List of WWE pay-per-view and livestreaming supercards,47146440,Weekly,Targeted calendar candidates,Selected calendar,-2.7309396601781932
+Ultimate Fighting Championship,169660,Weekly,Popular-page cache,Selected calendar,-1.3820555753223733
+ATP rankings,13480983,Weekly,Targeted calendar candidates,Selected calendar,-1.1984846138760878
+AEW Dynamite,61309169,Weekly,Targeted calendar candidates,Selected calendar,-0.6563837644726798
+List of Formula One World Drivers' Champions,3437295,Weekly,Targeted calendar candidates,Selected calendar,-1.3364487308650752
+La Liga Player of the Month,41408120,Weekly,Targeted calendar candidates,Selected calendar,-0.6761373248153627
+WWE SmackDown,342825,Weekly,Targeted calendar candidates,Selected calendar,-0.9101471164750333
+The Lord of the Rings,29798,Weekly,Popular-page cache,Selected calendar,-1.0276302072072239
+FC Cincinnati,59038812,Weekly,Expansion candidates,Selected calendar,-1.0129264244468024
+United Kingdom,31717,Weekly,Popular-page cache,Selected calendar,-2.0638142433339963
+Minnesota United FC,9114759,Weekly,Expansion candidates,Selected calendar,-0.7739953058227867
+ARIA Charts,3002226,Weekly,Targeted calendar candidates,Selected calendar,-0.24669260475996216
+Goldbach's conjecture,44758,Weekly,Popular-page cache,Selected calendar,-0.4707543562997913
+Firefox,210892,Weekly,Expansion candidates,Selected calendar,-1.361412859869735
+WWE Raw,440467,Weekly,Targeted calendar candidates,Selected calendar,-0.7166839406657372
+The Simpsons,29838,Weekly,Popular-page cache,Selected calendar,-1.097241733700012
+Parliament of Montenegro,5264591,Weekly,Expansion candidates,Selected calendar,-0.24234447833297393
+Uranus,44475,Weekly,Expansion candidates,Selected calendar,-0.61459119449066
+Go (programming language),25039021,Weekly,Expansion candidates,Selected calendar,-0.5596713433756231
+Kubernetes,43291963,Weekly,Expansion candidates,Selected calendar,-0.4592291840955294
+RNA,25758,Weekly,Expansion candidates,Selected calendar,-0.22131357177494446
+Mixed martial arts,228344,Weekly,Expansion candidates,Selected calendar,-1.2061104469234267
+Plymouth Argyle F.C.,23857,Weekly,Expansion candidates,Selected calendar,-1.3415731232813084
+List of Formula One drivers,697369,Weekly,Targeted calendar candidates,Selected calendar,-0.7261011972538333
+Guatemala,17238567,Weekly,Expansion candidates,Selected calendar,-1.0596456033179815
+Pythagorean theorem,26513034,Weekly,Popular-page cache,Selected calendar,-0.5483209726373096
+Private equity,191280,Weekly,Popular-page cache,Selected calendar,-0.3632499577304171
+Arizona Coyotes,73138,Weekly,Expansion candidates,Selected calendar,-1.0987289889900784
+List of FIDE chess world number ones,25659037,Within-month,Targeted calendar candidates,Selected calendar,-0.5959026510484539
+Chemical element,5659,Within-month,Expansion candidates,Selected calendar,-1.534609035583689
+Ecuador,9334,Within-month,Expansion candidates,Selected calendar,-1.0277219671595637
+Universe,31880,Within-month,Expansion candidates,Selected calendar,-1.3790814532276574
+Fulham F.C.,11228,Within-month,Expansion candidates,Selected calendar,-1.1452402502978443
+Blackpool F.C.,245357,Within-month,Expansion candidates,Selected calendar,-0.9461298993446792
+Eigenvalues and eigenvectors,2161429,Within-month,Popular-page cache,Selected calendar,-0.6223737136976749
+United Nations Security Council,31956,Within-month,Popular-page cache,Selected calendar,-0.9670392224478446
+Latin Airplay,42952476,Within-month,Expansion candidates,Selected calendar,-1.0344441933821718
+MTV Video Music Awards,295217,Within-month,Expansion candidates,Selected calendar,-1.0054127271793003
+Baseball,3850,Within-month,Expansion candidates,Selected calendar,-0.7046254444930524
+Dark energy,19604228,Within-month,Expansion candidates,Selected calendar,-1.1028022669601745
+UEFA European Championship,249510,Within-month,Popular-page cache,Selected calendar,-1.2778987615354838
+Niger,21373,Within-month,Expansion candidates,Selected calendar,-0.7578577073950884
+Grenada,17238662,Within-month,Expansion candidates,Selected calendar,-0.8684596683459589
+Greece,12108,Within-month,Popular-page cache,Selected calendar,-1.1509942083775315
+Ivory Coast,57744,Within-month,Expansion candidates,Selected calendar,-1.015260537136044
+El Salvador,9356,Within-month,Expansion candidates,Selected calendar,-1.0263138780322485
+Darlington F.C.,451159,Within-month,Expansion candidates,Selected calendar,-0.7196791957575538
+Human genome,42888,Within-month,Expansion candidates,Selected calendar,-0.41952600098392906
+United States Department of Health and Human Services,58250,Within-month,Expansion candidates,Selected calendar,-0.43143383492785686
+Toronto Maple Leafs,70155,Within-month,Expansion candidates,Selected calendar,-0.7850049909632385
+United States Congress,31756,Within-month,Popular-page cache,Selected calendar,-1.7141481972742196
+HBO,4765530,Within-month,Popular-page cache,Selected calendar,-0.8170921916668893
+Standard Model,47641,Within-month,Expansion candidates,Selected calendar,-0.7336623714230285
+Bank of Israel,736051,Within-month,Expansion candidates,Selected calendar,-0.2996573294552709
+Debian,8242,Within-month,Expansion candidates,Selected calendar,-1.3468948377293817
+Geometry,18973446,Within-month,Popular-page cache,Selected calendar,-0.30762597813863346
+Global Gender Gap Report,20299676,Within-month,Expansion candidates,Selected calendar,-0.2908431369536329
+Track and field,194904,Within-month,Expansion candidates,Selected calendar,-0.6089071102341693
+Belarus,3457,Within-month,Expansion candidates,Selected calendar,-0.5912124160629807
+Bradford City A.F.C.,431144,Within-month,Expansion candidates,Selected calendar,-1.0854213998306865
+Malthusianism,1454728,Within-month,Expansion candidates,Selected calendar,-0.3408292083825854
+Milwaukee Brewers,20152,Within-month,Expansion candidates,Selected calendar,-1.6448236422643119
+National Assembly (France),299616,Within-month,Popular-page cache,Selected calendar,-0.47201711980201866
+Panama,22997,Within-month,Expansion candidates,Selected calendar,-0.6300485135386352
+Internet Protocol,15323,Within-month,Expansion candidates,Selected calendar,-0.43922951619956996
+Set theory,27553,Within-month,Popular-page cache,Selected calendar,-0.5994100497399568
+Earthquake,10106,Within-month,Expansion candidates,Selected calendar,-0.4172007886147346
+NBA Rookie of the Month Award,24939794,Within-month,Targeted calendar candidates,Selected calendar,-0.21552554405570903
+Fiscal policy,132645,Annual,Popular-page cache,Selected calendar,-0.4481677808974085
+AP poll,2976437,Annual,Targeted calendar candidates,Selected calendar,-0.17024612898411356
+Political spectrum,23490,Annual,Popular-page cache,Selected calendar,-0.346810575257356
+Stock exchange,28168,Annual,Popular-page cache,Selected calendar,-0.3824888752597184
+Prime number,23666,Annual,Popular-page cache,Selected calendar,-0.9346157056328841
+Xbox Game Pass,53337942,Annual,Targeted calendar candidates,Selected calendar,-0.5473689320414887
+National Diet,163847,Annual,Popular-page cache,Selected calendar,-0.631283131108312
+Quantum mechanics,25202,Annual,Popular-page cache,Selected calendar,-0.6322164764615403
+Federalism,11542,Annual,Popular-page cache,Selected calendar,-0.29063651170906074
+Internet,14539,Annual,Popular-page cache,Selected calendar,-0.5906149700071782
+European Commission,9974,Annual,Popular-page cache,Selected calendar,-0.6505136636406527
+Water,33306,Annual,Popular-page cache,Selected calendar,-0.6691275730698317
+Prime Minister of Australia,24117,Annual,Popular-page cache,Selected calendar,-0.3346227578329785
+Parliamentary system,182113,Annual,Popular-page cache,Selected calendar,-0.6217792384841256
+0,34513,Annual,Popular-page cache,Selected calendar,-0.5972893995586934
+World Wide Web,33139,Annual,Popular-page cache,Selected calendar,-1.196445502964002
+Presidential system,206578,Annual,Popular-page cache,Selected calendar,-0.7361492818844413
+Bayes' theorem,49569,Annual,Popular-page cache,Selected calendar,-0.9445383641638659
+WWE NXT,26143597,Annual,Targeted calendar candidates,Selected calendar,-0.7005749908888836
+FIDE rankings,13876896,Annual,Targeted calendar candidates,Selected calendar,-0.8422075682070794
+Prime Minister of India,24452,Annual,Popular-page cache,Selected calendar,-0.6994064743005389
+Bundesliga,686142,Annual,Popular-page cache,Selected calendar,-0.8327420181246524
+Harry Potter,2387806,Annual,Popular-page cache,Selected calendar,-0.8090741187286634
+Grammy Awards,44635,Annual,Popular-page cache,Selected calendar,-1.384070807171846
+National Football League,21211,Annual,Popular-page cache,Selected calendar,-1.1433473263909473
+Inflation,38286,Annual,Popular-page cache,Selected calendar,-0.8809704023269999
+United States Electoral College,85533,Annual,Popular-page cache,Selected calendar,-0.808066651154587
+Studio Ghibli,148415,Annual,Popular-page cache,Selected calendar,-0.7582637896877258
+College Football Playoff,38482619,Annual,Targeted calendar candidates,Selected calendar,-1.1892623150378103
+G7,1196634,Annual,Popular-page cache,Selected calendar,-0.9032234210804976
+Egypt,8087628,Annual,Popular-page cache,Selected calendar,-1.6939230383423165
+Linux,6097297,Annual,Popular-page cache,Selected calendar,-1.5140161943860404
+The Crown (TV series),47048067,Annual,Popular-page cache,Selected calendar,-0.5497629417657607
+Periodic table,23053,Annual,Popular-page cache,Selected calendar,-0.4285969050536004
+The Godfather,2466773,Annual,Popular-page cache,Selected calendar,-0.9967819538642559
+Disney+,57014419,Annual,Popular-page cache,Selected calendar,-1.164071265742793
+France,5843419,Annual,Popular-page cache,Selected calendar,-1.5104099927917771
+Ukraine,31750,Annual,Popular-page cache,Selected calendar,-0.7768253034277484
+Portugal,23033,Annual,Popular-page cache,Selected calendar,-24.303569319077955
+New York City,645042,Annual,Popular-page cache,Selected calendar,-2.3168893941265063
+Trigonometry,18717261,No supported seasonality,Popular-page cache,Selected calendar,-0.37731799823322426
+Bond (finance),60737,No supported seasonality,Popular-page cache,Selected calendar,-0.18098226490035543
+Mutual fund,226597,No supported seasonality,Popular-page cache,Selected calendar,-0.31661863582995753
+Standard deviation,27590,No supported seasonality,Popular-page cache,Selected calendar,-0.4535494253556247
+Gold standard,37412,No supported seasonality,Popular-page cache,Selected calendar,-0.5206620375452006
+Exchange-traded fund,538170,No supported seasonality,Popular-page cache,Selected calendar,-1.470802081638821
+New York Stock Exchange,21560,No supported seasonality,Popular-page cache,Selected calendar,-0.4160988043030997
+PlayStation Network,4423254,No supported seasonality,Targeted calendar candidates,Selected calendar,-0.42143546601028714
+Dow Jones Industrial Average,47361,No supported seasonality,Popular-page cache,Selected calendar,-0.6203639057948175
+Cricket,25675557,No supported seasonality,Popular-page cache,Selected calendar,-0.47017606813076657
+Operating system,22194,No supported seasonality,Popular-page cache,Selected calendar,-0.3540174046008923
+Friends,11315,No supported seasonality,Popular-page cache,Selected calendar,-0.596760730047065
+Real number,20646438,No supported seasonality,Popular-page cache,Selected calendar,-0.6066164654746894
+Computer,7878457,No supported seasonality,Popular-page cache,Selected calendar,-0.4953493560316215
+Copa América,250675,No supported seasonality,Popular-page cache,Selected calendar,-0.43066022597265213
+Complex number,5826,No supported seasonality,Popular-page cache,Selected calendar,-1.8779178097415452
+Nasdaq-100,479587,No supported seasonality,Popular-page cache,Selected calendar,-1.003903256868907
+National People's Congress,38878740,No supported seasonality,Popular-page cache,Selected calendar,-0.7042964168153247
+MacOS,20640,No supported seasonality,Popular-page cache,Selected calendar,-0.7533153188939704
+European Parliament,9581,No supported seasonality,Popular-page cache,Selected calendar,-0.6184734858249743
+Dinosaur,8311,No supported seasonality,Popular-page cache,Selected calendar,-0.8170143546672964
+Japanese yen,34392,No supported seasonality,Popular-page cache,Selected calendar,-0.5441502555720386
+The Sopranos,78242,No supported seasonality,Popular-page cache,Selected calendar,-1.0559864386833462
+United Nations,31769,No supported seasonality,Popular-page cache,Selected calendar,-0.8494120512880281
+President of the United States,24113,No supported seasonality,Popular-page cache,Selected calendar,-0.6808839941275896
+Recession,25382,No supported seasonality,Popular-page cache,Selected calendar,-0.3278681049575828
+IPhone,8841749,No supported seasonality,Popular-page cache,Selected calendar,-0.8998221667578562
+Fibonacci sequence,10918,No supported seasonality,Popular-page cache,Selected calendar,-0.9010376027827919
+Prime Minister of the United Kingdom,24150,No supported seasonality,Popular-page cache,Selected calendar,-1.4088768043569466
+UEFA Champions League,44220,No supported seasonality,Popular-page cache,Selected calendar,-0.8283022268648139
+FIFA World Cup,11370,No supported seasonality,Popular-page cache,Selected calendar,-4.257047575201534
+Saturday Night Live,763013,No supported seasonality,Popular-page cache,Selected calendar,-1.2477054270584456
+Sweden,5058739,No supported seasonality,Popular-page cache,Selected calendar,-1.137247408546918
+New Zealand,4913064,No supported seasonality,Popular-page cache,Selected calendar,-1.1011591002781562
+Thailand,30128,No supported seasonality,Popular-page cache,Selected calendar,-1.5056729296632678
+C (programming language),6021,No supported seasonality,Popular-page cache,Selected calendar,-1.0362753088184882
+Indonesia,14579,No supported seasonality,Popular-page cache,Selected calendar,-2.7215503109444814
+Poland,22936,No supported seasonality,Popular-page cache,Selected calendar,-1.9192492645670274
+Australia,4689264,No supported seasonality,Popular-page cache,Selected calendar,-1.5882268417006213
+Republican Party (United States),32070,No supported seasonality,Popular-page cache,Selected calendar,-5.424022433154285

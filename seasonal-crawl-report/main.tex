@@ -1,0 +1,126 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.25em}
+
+\begin{document}
+
+Ryan Choon Shuen Yuen\\
+5126AG02\\
+Information Retrieval
+
+\begin{center}
+  {\Large\bfseries Does Seasonal Modelling Improve Web Crawler Freshness?}
+\end{center}
+
+\par\smallskip\noindent\textbf{1. Understanding Cho and Garc\'ia-Molina's Approaches.}\par\smallskip
+
+Cho and Garc\'ia-Molina (2003) investigate how web crawlers can maintain index freshness under limited crawling resources \cite{cho2003}. The authors model webpage modifications using a homogeneous Poisson process and evaluate crawling performance using two metrics: freshness and age. A stored copy is considered fresh when it matches the current version of the webpage. They compare fixed-order, random-order and purely random crawling, finding that fixed-order crawling performs best under their modelling assumptions. They further investigate three resource allocation strategies: uniform, proportional and optimal allocation, with the objective of maximising overall index freshness under a fixed crawling budget.
+
+Proportional allocation is not necessarily optimal because frequently changing webpages may become outdated shortly after being crawled, limiting the marginal benefit of additional crawls. Redistributing crawling resources towards less frequently changing webpages may therefore improve overall freshness.
+
+In the constant-rate model, the log-intensity of page $i$ is
+\[
+  \log\lambda_i(t)=\alpha_i,
+\]
+so $\lambda_i(t)=e^{\alpha_i}$ is constant over time. For a page with Poisson update rate $\lambda$ and evenly spaced visits at frequency $f$, its expected time-average freshness is
+\[
+  F(\lambda,f)=\frac{f}{\lambda}\left(1-e^{-\lambda/f}\right).
+\]
+For $N$ pages, the paper maximises mean freshness under a total frequency budget $B$ \cite{cho2003}:
+\[
+  \max_{\mathbf f\ge0}\frac{1}{N}\sum_{i=1}^{N}F(\lambda_i,f_i),
+  \qquad \sum_{i=1}^{N}f_i=B.
+\]
+
+\par\smallskip\noindent\textbf{2. Identifying an Area for Improvement.}\par\smallskip
+
+This study investigates constant webpage update rates. In practice, updates may follow recurring patterns associated with sporting events, financial reporting or seasonal activity. Historical Wikipedia revisions allow these patterns and their effect on crawl allocation to be evaluated.
+
+\par\smallskip\noindent\textbf{3. Proposing and Comparing an Improved Approach.}\par\smallskip
+
+Calzarossa and Tessera modelled daily and weekly patterns in web content changes \cite{calzarossa2015}. Singh used a non-homogeneous Poisson process to estimate time-varying webpage update rates \cite{singh2007}. This study combines calendar-dependent Poisson forecasts with a crawl scheduling evaluation under a fixed budget.
+
+The proposed method replaces the constant intensity $\lambda_i$ with a time-dependent intensity estimated by Poisson regression:
+\[
+  \log \lambda_i(t)=\alpha_i+\beta_i t+g_i(t),
+\]
+where $\alpha_i$ is the page's baseline log-rate, $\beta_i$ is its gradual trend, and $g_i(t)$ represents its recurring calendar pattern. The weekly model estimates a separate effect for each weekday. The within-month model distinguishes the beginning, middle, and end of each month. The annual model uses either a smooth yearly cycle or calendar-quarter effects. Parameters are fitted separately for each page using regularised Poisson likelihood.
+
+Under this time-varying model, the probability that a copy remains fresh from its last crawl at $s$ until $t$ is
+\[
+  \Pr(F_i(t)=1)
+    = \exp\!\left(-\int_s^t \lambda_i(u)\,du\right).
+\]
+For a candidate crawl at $u$ between the preceding crawl $s$ and next crawl $v$ (or the end of the test), the expected gain in fresh time is
+\[
+ \Delta_i(u)=\int_u^v\left[
+ e^{-\int_u^t\lambda_i(x)\,dx}
+ -e^{-\int_s^t\lambda_i(x)\,dx}\right]dt.
+\]
+All Poisson-based models use the same scheduler, which repeatedly selects the page and time with the largest $\Delta_i(u)$ on a six-hour grid until the budget is spent. If a busy period repeats, the seasonal model can anticipate it and place a check where it is expected to recover more fresh time. This greedy schedule approximates the time-dependent optimum; the paper derives optimal constant crawl frequencies.
+
+\par\smallskip\noindent\textbf{4. Quantitative Analysis.}\par\smallskip
+
+To evaluate the proposed approach, an experiment was conducted using 120 Wikipedia pages over a 334-day period from January to November 2026. The pages were divided into three groups of 40, exhibiting weekly, within-month or annual seasonal patterns. Pages were selected if their corresponding seasonal model achieved a higher out-of-sample Poisson log-likelihood than the trend-only model in both 2024 and 2025. Predictive performance was assessed using daily revision counts, with models fitted on data from preceding years. The final models were fitted using revision histories through December 2025. All pages were initially assumed to be fresh, and each publicly recorded revision was treated as a webpage modification.
+
+Each method was allocated a fixed budget of 4,400 crawls per group over the evaluation period. The three Poisson-based models employed the same scheduling algorithm but differed in their estimated update intensities. The constant model used average rates, the trend-only model included a gradual trend, and the seasonal model added recurring calendar effects. Uniform crawling served as an additional baseline, allocating regular crawling intervals equally across webpages. Performance was evaluated using time-average index freshness, with equal weighting assigned to each webpage.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Page group & Uniform & Constant & Trend-only & Seasonal \\
+\midrule
+Weekly       & 72.42\% & 70.67\% & 70.07\% & \textbf{73.68\%} \\
+Within-month & 80.47\% & 80.36\% & 79.83\% & \textbf{80.58\%} \\
+Annual       & 76.85\% & 76.25\% & 77.04\% & \textbf{77.25\%} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The seasonal Poisson model outperformed all three baselines across all three webpage groups without increasing the crawling budget. In the weekly group, freshness increased by 3.01 percentage points over constant, 3.61 over trend-only and 1.26 over uniform. The improvements over uniform were smaller for the within-month and annual groups, at 0.11 and 0.40 percentage points, respectively. A seasonal model can capture recurring busy and quiet periods that a constant rate averages together, helping the scheduler time checks if those patterns persist. The budget was selected after examining multiple budgets, and pages were preselected for seasonal behaviour, so the findings are exploratory.
+
+\par\smallskip\noindent\textbf{5. Feasibility and Limitations.}\par\smallskip
+
+The proposed approach is expected to be most effective for webpages exhibiting strong and predictable seasonal update patterns, particularly when crawling resources are limited. Poisson regression can be fitted separately for each page and incorporated into a crawling scheduler, although fitting and scheduling costs increase with the number of pages. For webpages with relatively constant update intensities, the additional model complexity may provide little benefit. Unexpected events, changes in update behaviour and insufficient historical observations may lead to inaccurate intensity estimates and worse allocation than simpler methods such as uniform crawling.
+
+The small gains over uniform in the within-month and annual groups raise the question of whether the additional computational complexity is justified. The preselection of pages exhibiting seasonal behaviour and the selection of the crawling budget after examining multiple budgets limit generalisability. The greedy scheduler also uses a six-hour grid and allows simultaneous visits to different pages, so practical request limits would need consideration.
+
+\renewcommand{\refname}{Reference}
+\begin{thebibliography}{1}
+\bibitem{cho2003}
+J. Cho and H. Garc\'ia-Molina.
+Effective page refresh policies for Web crawlers.
+\emph{ACM Transactions on Database Systems}, 28(4):390--426, 2003.
+\href{https://doi.org/10.1145/958942.958945}{doi:10.1145/958942.958945}.
+\bibitem{calzarossa2015}
+M. C. Calzarossa and D. Tessera.
+Modeling and predicting temporal patterns of web content changes.
+\emph{Journal of Network and Computer Applications}, 56:115--123, 2015.
+\href{https://doi.org/10.1016/j.jnca.2015.06.008}{doi:10.1016/j.jnca.2015.06.008}.
+\bibitem{singh2007}
+S. R. Singh.
+Estimating the rate of Web page updates.
+In \emph{Proceedings of IJCAI-07}, pages 2874--2878, 2007.
+\url{https://ijcai.org/proceedings/2007/462}.
+\end{thebibliography}
+
+\clearpage
+\section*{AI Usage Disclosure}
+
+I used ChatGPT (GPT-6.1 Terra) to develop my thoughts, explore research relevant to the topic and fact-check ideas. I also used it to help implement and run the Wikipedia experiment, inspect results and draft and revise this report.
+
+Representative prompts included \emph{render those models in equations}, \emph{is there one thats to do with seasonality in crawling?}, \emph{lets get like 40 pages for each}, and \emph{daily budgets are useless remove them right}. I used the explanations and experiment as starting points and asked for a trend-only baseline to help isolate the calendar effect.
+
+I changed the initial plan for a fixed daily crawl budget to a whole-period budget so models could choose when to crawl. I also dropped genre quotas in favour of groups selected by temporal pattern, and focused the final comparison on seasonal models rather than the earlier adaptive model. The 4,400-crawl example was selected after examining multiple budgets.
+
+I read the Cho and Garc\'ia-Molina paper and developed the idea of investigating seasonality myself, drawing on my previous research into time-series analysis and models such as SARIMA. ChatGPT assisted with the implementation and generated substantive explanations and an initial report draft; I chose the research direction and revised the report through the conversation.
+
+\end{document}

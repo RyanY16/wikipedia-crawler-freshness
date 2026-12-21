@@ -1,0 +1,961 @@
+article,category,page_id,pattern,model,log_likelihood_per_day
+Game of Thrones,entertainment,20715044,No supported seasonality,Trend only,-0.8344236894371349
+Netflix,entertainment,175537,No supported seasonality,Trend only,-3.292428827962655
+Marvel Cinematic Universe,entertainment,27306717,No supported seasonality,Trend only,-0.9922888947427682
+Minecraft,entertainment,27815578,No supported seasonality,Trend only,-2.2848219970185344
+Stranger Things,entertainment,46301800,No supported seasonality,Trend only,-2.6024556354300015
+Academy Awards,entertainment,324,No supported seasonality,Trend only,-1.354805995905763
+Harry Potter,entertainment,2387806,Annual,Trend only,-0.8155005027644114
+Breaking Bad,entertainment,14426270,No supported seasonality,Trend only,-1.29088833223765
+The Sopranos,entertainment,78242,No supported seasonality,Trend only,-1.0559864386833462
+Doctor Who,entertainment,8209,No supported seasonality,Trend only,-1.425964062696418
+The Walking Dead (TV series),entertainment,27676616,No supported seasonality,Trend only,-0.5237244356978255
+The Godfather,entertainment,2466773,Annual,Trend only,-0.9805282626698235
+Titanic (1997 film),entertainment,52371,No supported seasonality,Trend only,-1.076630001925006
+Star Wars,entertainment,26678,No supported seasonality,Trend only,-0.9358477125602821
+The Office (American TV series),entertainment,2995553,No supported seasonality,Trend only,-0.7606673706941655
+The Simpsons,entertainment,29838,Weekly,Trend only,-1.1100074517078846
+Friends,entertainment,11315,No supported seasonality,Trend only,-0.596760730047065
+The Shawshank Redemption,entertainment,30625,No supported seasonality,Trend only,-1.0205155186370591
+The Lord of the Rings,entertainment,29798,Weekly,Trend only,-1.0152229271822588
+Saturday Night Live,entertainment,763013,No supported seasonality,Trend only,-1.2477054270584456
+Bitcoin,finance,28249265,Combined,Trend only,-0.7527834604513782
+United States dollar,finance,18717338,No supported seasonality,Trend only,-1.0384530935712528
+Great Depression,finance,19283335,No supported seasonality,Trend only,-0.5473304472379203
+Gross domestic product,finance,12594,No supported seasonality,Trend only,-0.5727857565729487
+Euro,finance,9472,Annual,Trend only,-1.193221675241573
+Cryptocurrency,finance,36662188,Annual,Trend only,-0.6972650926751449
+S&P 500,finance,170992,No supported seasonality,Trend only,-0.8499774187098315
+Dow Jones Industrial Average,finance,47361,No supported seasonality,Trend only,-0.6203639057948175
+International Monetary Fund,finance,15251,No supported seasonality,Trend only,-0.6760073766650978
+Nasdaq,finance,21559,No supported seasonality,Trend only,-0.7795206788065231
+Blockchain,finance,44065971,No supported seasonality,Trend only,-0.4841254329550048
+Federal Reserve,finance,10819,No supported seasonality,Trend only,-0.6598648601756987
+Hedge fund,finance,14412,No supported seasonality,Trend only,-0.33065765435033434
+Japanese yen,finance,34392,No supported seasonality,Trend only,-0.5441502555720386
+New York Stock Exchange,finance,21560,No supported seasonality,Trend only,-0.4160988043030997
+Great Recession,finance,19337279,No supported seasonality,Trend only,-0.4528011940417652
+Ethereum,finance,41754003,No supported seasonality,Trend only,-0.6973385675957046
+Bretton Woods system,finance,395888,No supported seasonality,Trend only,-0.3855785328281582
+Inflation,finance,38286,Annual,Trend only,-0.8392404971828983
+Stock market,finance,52328,No supported seasonality,Trend only,-0.567917460223149
+United States,geography,3434750,No supported seasonality,Trend only,-3.7168689154214394
+India,geography,14533,No supported seasonality,Trend only,-7.140179906380346
+United Kingdom,geography,31717,Weekly,Trend only,-2.072292014422577
+Israel,geography,9282173,No supported seasonality,Trend only,-2.046453202702594
+Australia,geography,4689264,No supported seasonality,Trend only,-1.5882268417006213
+Russia,geography,25391,Annual,Trend only,-2.5267528163565616
+China,geography,5405,No supported seasonality,Trend only,-5.847728278849574
+Japan,geography,15573,No supported seasonality,Trend only,-1.465786417806532
+Iran,geography,14653,No supported seasonality,Trend only,-3.1041655721317465
+New York City,geography,645042,Annual,Trend only,-2.2288561631036297
+Singapore,geography,27318,No supported seasonality,Trend only,-1.175645635733829
+Canada,geography,5042916,No supported seasonality,Trend only,-1.760012282758786
+Turkey,geography,11125639,No supported seasonality,Trend only,-1.9014888025700019
+Germany,geography,11867,No supported seasonality,Trend only,-2.0705939038123953
+Taiwan,geography,25734,No supported seasonality,Trend only,-1.1559361547081242
+France,geography,5843419,Annual,Trend only,-1.506616001773822
+Philippines,geography,23440,No supported seasonality,Trend only,-1.2274849231090985
+Indonesia,geography,14579,No supported seasonality,Trend only,-2.7215503109444814
+Netherlands,geography,21148,No supported seasonality,Trend only,-1.5212497285614675
+United Arab Emirates,geography,69328,No supported seasonality,Trend only,-0.9558970417867351
+0,mathematics,34513,Annual,Trend only,-0.5756921902976427
+Fibonacci sequence,mathematics,10918,No supported seasonality,Trend only,-0.9010376027827921
+Pi,mathematics,23601,No supported seasonality,Trend only,-1.4988518574419494
+Normal distribution,mathematics,21462,No supported seasonality,Trend only,-1.4396111902377808
+Standard deviation,mathematics,27590,No supported seasonality,Trend only,-0.4535494253556247
+Mathematics,mathematics,18831,No supported seasonality,Trend only,-1.917270400611197
+Prime number,mathematics,23666,Annual,Trend only,-0.8842807415604671
+E (mathematical constant),mathematics,9633,No supported seasonality,Trend only,-0.9258349810198994
+Golden ratio,mathematics,12386,No supported seasonality,Trend only,-2.0609873892476402
+Bayes' theorem,mathematics,49569,Annual,Trend only,-0.8814042145627635
+Poisson distribution,mathematics,23009144,No supported seasonality,Trend only,-0.2724174713366631
+Fourier transform,mathematics,52247,No supported seasonality,Trend only,-0.7876601692581596
+Pythagorean theorem,mathematics,26513034,Weekly,Trend only,-0.5411488649479936
+Calculus,mathematics,5176,No supported seasonality,Trend only,-1.1532662998599146
+Game theory,mathematics,11924,No supported seasonality,Trend only,-1.3889745419413055
+Exponential distribution,mathematics,45906,No supported seasonality,Trend only,-0.25695086762898284
+Matrix (mathematics),mathematics,20556859,No supported seasonality,Trend only,-1.215810573157511
+Eigenvalues and eigenvectors,mathematics,2161429,Within-month,Trend only,-0.6216556849901834
+Riemann hypothesis,mathematics,19344125,No supported seasonality,Trend only,-8.341595180788104
+Monte Carlo method,mathematics,56098,No supported seasonality,Trend only,-0.5584168532929795
+Lok Sabha,politics,275456,No supported seasonality,Trend only,-1.5388825009281735
+President of the United States,politics,24113,No supported seasonality,Trend only,-0.6808839941275896
+Republican Party (United States),politics,32070,No supported seasonality,Trend only,-5.424022433154285
+Democratic Party (United States),politics,5043544,Annual,Trend only,-2.7263089233730526
+NATO,politics,21133,No supported seasonality,Trend only,-0.6593738321992217
+United States Electoral College,politics,85533,Annual,Trend only,-0.8482546882105768
+European Union,politics,9317,No supported seasonality,Trend only,-1.69020794042698
+United States House of Representatives,politics,19468510,No supported seasonality,Trend only,-1.3876319730792364
+United Nations,politics,31769,No supported seasonality,Trend only,-0.8494120512880281
+Prime Minister of the United Kingdom,politics,24150,No supported seasonality,Trend only,-1.4088768043569466
+Labour Party (UK),politics,19279158,No supported seasonality,Trend only,-1.9007704025473666
+United States Senate,politics,24909346,No supported seasonality,Trend only,-0.6755471656823716
+Rajya Sabha,politics,232210,No supported seasonality,Trend only,-4.618314839696029
+Prime Minister of India,politics,24452,Annual,Trend only,-0.7221358077144946
+Conservative Party (UK),politics,32113,Annual,Trend only,-1.1037890165784012
+Supreme Court of the United States,politics,31737,No supported seasonality,Trend only,-0.8395526533657248
+G7,politics,1196634,Annual,Trend only,-0.9263154364987479
+Vice President of the United States,politics,32759,No supported seasonality,Trend only,-0.6127978879189284
+United States Congress,politics,31756,Within-month,Trend only,-1.710373944733845
+G20,politics,2206608,Annual,Trend only,-0.8276369373772744
+Earth,science,9228,No supported seasonality,Trend only,-2.126033635533537
+Periodic table,science,23053,Annual,Trend only,-0.40473706721413033
+Sun,science,26751,No supported seasonality,Trend only,-1.0628395048758823
+Moon,science,19331,No supported seasonality,Trend only,-2.471400351065577
+Black hole,science,4650,Combined,Trend only,-4.3218613555636525
+Solar System,science,26903,No supported seasonality,Trend only,-1.013206820910097
+Jupiter,science,38930,No supported seasonality,Trend only,-0.8155164295315621
+Apollo 11,science,662,No supported seasonality,Trend only,-0.9064918207962228
+International Space Station,science,15043,No supported seasonality,Trend only,-2.9972565388142147
+Mars,science,14640471,Annual,Trend only,-0.6797734805518637
+Dinosaur,science,8311,No supported seasonality,Trend only,-0.8170143546672964
+Venus,science,32745,No supported seasonality,Trend only,-1.1944809597527597
+Water,science,33306,Annual,Trend only,-0.65403711489047
+Milky Way,science,2589714,No supported seasonality,Trend only,-1.0747194638841766
+Saturn,science,44474,No supported seasonality,Trend only,-0.6925778475940172
+Pluto,science,44469,No supported seasonality,Trend only,-0.770653793059272
+Quantum mechanics,science,25202,Annual,Trend only,-0.6073311920909134
+Voyager 1,science,32781,No supported seasonality,Trend only,-1.7847632009550523
+NASA,science,18426568,No supported seasonality,Trend only,-0.9013462056937004
+Big Bang,science,4116,No supported seasonality,Trend only,-0.9176401768522444
+Indian Premier League,sports,13260340,No supported seasonality,Trend only,-1.9078292397175554
+Premier League,sports,11250,No supported seasonality,Trend only,-1.6487300830599616
+UEFA Champions League,sports,44220,No supported seasonality,Trend only,-0.8283022268648139
+UEFA European Championship,sports,249510,Within-month,Trend only,-1.279359842483773
+FIFA World Cup,sports,11370,No supported seasonality,Trend only,-4.257047575201534
+Olympic Games,sports,22576,No supported seasonality,Trend only,-0.6056616051556931
+Super Bowl,sports,27718,Annual,Trend only,-1.7293504954357237
+National Basketball Association,sports,22093,No supported seasonality,Trend only,-1.318348838187804
+Copa América,sports,250675,No supported seasonality,Trend only,-0.43066022597265213
+Australian Open,sports,97851,Combined,Trend only,-0.8109839888568628
+La Liga,sports,37981,Annual,Trend only,-1.3205271249392296
+Formula One,sports,10854,Combined,Trend only,-1.8858180443672843
+National Football League,sports,21211,Annual,Trend only,-1.1944205406056696
+Association football,sports,10568,No supported seasonality,Trend only,-0.9520639375147061
+Bundesliga,sports,686142,Annual,Trend only,-0.8654915409281758
+Summer Olympic Games,sports,27566,No supported seasonality,Trend only,-0.8654622120682695
+Chess,sports,5134,No supported seasonality,Trend only,-1.951214745409743
+Cricket,sports,25675557,No supported seasonality,Trend only,-0.47017606813076657
+Serie A,sports,15496,Combined,Trend only,-0.9230904269982378
+Ultimate Fighting Championship,sports,169660,Weekly,Trend only,-1.4257994650000683
+YouTube,technology,3524766,No supported seasonality,Trend only,-1.6112209122590322
+Wikipedia,technology,5043734,No supported seasonality,Trend only,-1.3433324343897965
+Artificial intelligence,technology,1164,Combined,Trend only,-2.3460518506425907
+World Wide Web,technology,33139,Annual,Trend only,-1.205234842362196
+C (programming language),technology,6021,No supported seasonality,Trend only,-1.0362753088184882
+GitHub,technology,18545292,No supported seasonality,Trend only,-1.0112724192178413
+Computer,technology,7878457,No supported seasonality,Trend only,-0.4953493560316215
+MacOS,technology,20640,No supported seasonality,Trend only,-0.7533153188939704
+Android (operating system),technology,12610483,No supported seasonality,Trend only,-1.0846109876025878
+Python (programming language),technology,23862,No supported seasonality,Trend only,-1.5429553250990566
+IPhone,technology,8841749,No supported seasonality,Trend only,-0.8998221667578562
+Internet,technology,14539,Annual,Trend only,-0.586348022840222
+Microsoft Windows,technology,18890,No supported seasonality,Trend only,-0.8001480026490986
+Google Search,technology,12431,No supported seasonality,Trend only,-0.9957791728988751
+HTML,technology,13191,No supported seasonality,Trend only,-0.6297258634803998
+Machine learning,technology,233488,No supported seasonality,Trend only,-0.9523091692587183
+Operating system,technology,22194,No supported seasonality,Trend only,-0.3540174046008923
+Linux,technology,6097297,Annual,Trend only,-1.445711243364416
+Wi-Fi,technology,63973,No supported seasonality,Trend only,-0.5648554973438585
+Java (programming language),technology,15881,No supported seasonality,Trend only,-0.43325714602088916
+Game of Thrones,entertainment,20715044,No supported seasonality,Weekly,-0.8334358253550448
+Netflix,entertainment,175537,No supported seasonality,Weekly,-3.3894985910240356
+Marvel Cinematic Universe,entertainment,27306717,No supported seasonality,Weekly,-0.9999321974307929
+Minecraft,entertainment,27815578,No supported seasonality,Weekly,-2.27489932335839
+Stranger Things,entertainment,46301800,No supported seasonality,Weekly,-2.596434445621184
+Academy Awards,entertainment,324,No supported seasonality,Weekly,-1.338034679807386
+Harry Potter,entertainment,2387806,Annual,Weekly,-0.8333601734902202
+Breaking Bad,entertainment,14426270,No supported seasonality,Weekly,-1.283432120349184
+The Sopranos,entertainment,78242,No supported seasonality,Weekly,-1.0557755472313783
+Doctor Who,entertainment,8209,No supported seasonality,Weekly,-1.4133487263490832
+The Walking Dead (TV series),entertainment,27676616,No supported seasonality,Weekly,-0.5227184487783164
+The Godfather,entertainment,2466773,Annual,Weekly,-0.9797344236072809
+Titanic (1997 film),entertainment,52371,No supported seasonality,Weekly,-1.0891785696645022
+Star Wars,entertainment,26678,No supported seasonality,Weekly,-0.9476788536567258
+The Office (American TV series),entertainment,2995553,No supported seasonality,Weekly,-0.7541310538008517
+The Simpsons,entertainment,29838,Weekly,Weekly,-1.097241733700012
+Friends,entertainment,11315,No supported seasonality,Weekly,-0.5960276428702408
+The Shawshank Redemption,entertainment,30625,No supported seasonality,Weekly,-1.0275252160151176
+The Lord of the Rings,entertainment,29798,Weekly,Weekly,-1.0276302072072239
+Saturday Night Live,entertainment,763013,No supported seasonality,Weekly,-1.1635890780925184
+Bitcoin,finance,28249265,Combined,Weekly,-0.7563882916132068
+United States dollar,finance,18717338,No supported seasonality,Weekly,-1.0303973863365756
+Great Depression,finance,19283335,No supported seasonality,Weekly,-0.5502815463971777
+Gross domestic product,finance,12594,No supported seasonality,Weekly,-0.5588011512702449
+Euro,finance,9472,Annual,Weekly,-1.2104942438641662
+Cryptocurrency,finance,36662188,Annual,Weekly,-0.6856272081915834
+S&P 500,finance,170992,No supported seasonality,Weekly,-0.8559646676672151
+Dow Jones Industrial Average,finance,47361,No supported seasonality,Weekly,-0.6109985013631919
+International Monetary Fund,finance,15251,No supported seasonality,Weekly,-0.6738371063936981
+Nasdaq,finance,21559,No supported seasonality,Weekly,-0.7879127896117908
+Blockchain,finance,44065971,No supported seasonality,Weekly,-0.4822504006216446
+Federal Reserve,finance,10819,No supported seasonality,Weekly,-0.6732615313107051
+Hedge fund,finance,14412,No supported seasonality,Weekly,-0.34666665713985967
+Japanese yen,finance,34392,No supported seasonality,Weekly,-0.5477553537526706
+New York Stock Exchange,finance,21560,No supported seasonality,Weekly,-0.41751442350265816
+Great Recession,finance,19337279,No supported seasonality,Weekly,-0.45014690315870265
+Ethereum,finance,41754003,No supported seasonality,Weekly,-0.7002640477447866
+Bretton Woods system,finance,395888,No supported seasonality,Weekly,-0.38150894953173875
+Inflation,finance,38286,Annual,Weekly,-0.8335400378544122
+Stock market,finance,52328,No supported seasonality,Weekly,-0.6075345416874965
+United States,geography,3434750,No supported seasonality,Weekly,-3.748295781263783
+India,geography,14533,No supported seasonality,Weekly,-7.160887186966695
+United Kingdom,geography,31717,Weekly,Weekly,-2.0638142433339963
+Israel,geography,9282173,No supported seasonality,Weekly,-2.058402120912655
+Australia,geography,4689264,No supported seasonality,Weekly,-1.5858039172698593
+Russia,geography,25391,Annual,Weekly,-2.5265162869929725
+China,geography,5405,No supported seasonality,Weekly,-5.893454380121973
+Japan,geography,15573,No supported seasonality,Weekly,-1.4883716199244938
+Iran,geography,14653,No supported seasonality,Weekly,-3.0888240531433238
+New York City,geography,645042,Annual,Weekly,-2.2650003215321184
+Singapore,geography,27318,No supported seasonality,Weekly,-1.1846667992534774
+Canada,geography,5042916,No supported seasonality,Weekly,-1.7725100449849611
+Turkey,geography,11125639,No supported seasonality,Weekly,-1.8963774902110717
+Germany,geography,11867,No supported seasonality,Weekly,-2.0648949126944007
+Taiwan,geography,25734,No supported seasonality,Weekly,-1.1648903049018013
+France,geography,5843419,Annual,Weekly,-1.5033203566798126
+Philippines,geography,23440,No supported seasonality,Weekly,-1.2250511795832564
+Indonesia,geography,14579,No supported seasonality,Weekly,-2.7215254904692476
+Netherlands,geography,21148,No supported seasonality,Weekly,-1.5267197414660787
+United Arab Emirates,geography,69328,No supported seasonality,Weekly,-0.9522578786393903
+0,mathematics,34513,Annual,Weekly,-0.5819005818001405
+Fibonacci sequence,mathematics,10918,No supported seasonality,Weekly,-0.9046653571122437
+Pi,mathematics,23601,No supported seasonality,Weekly,-1.510504955944948
+Normal distribution,mathematics,21462,No supported seasonality,Weekly,-1.4337147306900517
+Standard deviation,mathematics,27590,No supported seasonality,Weekly,-0.4613432050304588
+Mathematics,mathematics,18831,No supported seasonality,Weekly,-1.9583964696474017
+Prime number,mathematics,23666,Annual,Weekly,-0.8983103242181241
+E (mathematical constant),mathematics,9633,No supported seasonality,Weekly,-0.925001300200594
+Golden ratio,mathematics,12386,No supported seasonality,Weekly,-2.0670305393933943
+Bayes' theorem,mathematics,49569,Annual,Weekly,-0.9031145106919576
+Poisson distribution,mathematics,23009144,No supported seasonality,Weekly,-0.27837704930440427
+Fourier transform,mathematics,52247,No supported seasonality,Weekly,-0.7903424176322702
+Pythagorean theorem,mathematics,26513034,Weekly,Weekly,-0.5483209726373096
+Calculus,mathematics,5176,No supported seasonality,Weekly,-1.1341806770963765
+Game theory,mathematics,11924,No supported seasonality,Weekly,-1.3952393800737166
+Exponential distribution,mathematics,45906,No supported seasonality,Weekly,-0.2590533118233523
+Matrix (mathematics),mathematics,20556859,No supported seasonality,Weekly,-1.2329343301729976
+Eigenvalues and eigenvectors,mathematics,2161429,Within-month,Weekly,-0.6153296956211538
+Riemann hypothesis,mathematics,19344125,No supported seasonality,Weekly,-8.380241820907164
+Monte Carlo method,mathematics,56098,No supported seasonality,Weekly,-0.5771953965629506
+Lok Sabha,politics,275456,No supported seasonality,Weekly,-1.5466969857271242
+President of the United States,politics,24113,No supported seasonality,Weekly,-0.6905037106894508
+Republican Party (United States),politics,32070,No supported seasonality,Weekly,-5.479633360697589
+Democratic Party (United States),politics,5043544,Annual,Weekly,-2.762335789165162
+NATO,politics,21133,No supported seasonality,Weekly,-0.6562910749093742
+United States Electoral College,politics,85533,Annual,Weekly,-0.8468507812885275
+European Union,politics,9317,No supported seasonality,Weekly,-1.7054917908670297
+United States House of Representatives,politics,19468510,No supported seasonality,Weekly,-1.446538457322035
+United Nations,politics,31769,No supported seasonality,Weekly,-0.8780946734318814
+Prime Minister of the United Kingdom,politics,24150,No supported seasonality,Weekly,-1.392371293252249
+Labour Party (UK),politics,19279158,No supported seasonality,Weekly,-1.903526356289054
+United States Senate,politics,24909346,No supported seasonality,Weekly,-0.6843938624879881
+Rajya Sabha,politics,232210,No supported seasonality,Weekly,-4.59535369984397
+Prime Minister of India,politics,24452,Annual,Weekly,-0.7139562904919831
+Conservative Party (UK),politics,32113,Annual,Weekly,-1.0979294887457642
+Supreme Court of the United States,politics,31737,No supported seasonality,Weekly,-0.845032129054667
+G7,politics,1196634,Annual,Weekly,-0.9252452575085814
+Vice President of the United States,politics,32759,No supported seasonality,Weekly,-0.6137228259183217
+United States Congress,politics,31756,Within-month,Weekly,-1.7931463814696598
+G20,politics,2206608,Annual,Weekly,-0.8401223791865398
+Earth,science,9228,No supported seasonality,Weekly,-2.1311125962772866
+Periodic table,science,23053,Annual,Weekly,-0.4059790667790252
+Sun,science,26751,No supported seasonality,Weekly,-1.0651314858095142
+Moon,science,19331,No supported seasonality,Weekly,-2.4607475872540774
+Black hole,science,4650,Combined,Weekly,-4.359585157688876
+Solar System,science,26903,No supported seasonality,Weekly,-1.016697165778181
+Jupiter,science,38930,No supported seasonality,Weekly,-0.8120057718136178
+Apollo 11,science,662,No supported seasonality,Weekly,-0.9214731102926409
+International Space Station,science,15043,No supported seasonality,Weekly,-3.0243482132217254
+Mars,science,14640471,Annual,Weekly,-0.6823961036905994
+Dinosaur,science,8311,No supported seasonality,Weekly,-0.8322024806191874
+Venus,science,32745,No supported seasonality,Weekly,-1.213639067379704
+Water,science,33306,Annual,Weekly,-0.658952582428581
+Milky Way,science,2589714,No supported seasonality,Weekly,-1.0781511056733812
+Saturn,science,44474,No supported seasonality,Weekly,-0.7076022208911328
+Pluto,science,44469,No supported seasonality,Weekly,-0.7683578926222111
+Quantum mechanics,science,25202,Annual,Weekly,-0.6504315454221645
+Voyager 1,science,32781,No supported seasonality,Weekly,-1.7958919983610164
+NASA,science,18426568,No supported seasonality,Weekly,-0.912862743867184
+Big Bang,science,4116,No supported seasonality,Weekly,-0.8957159113540938
+Indian Premier League,sports,13260340,No supported seasonality,Weekly,-1.9058672978538451
+Premier League,sports,11250,No supported seasonality,Weekly,-1.694525156853371
+UEFA Champions League,sports,44220,No supported seasonality,Weekly,-0.8443193582691781
+UEFA European Championship,sports,249510,Within-month,Weekly,-1.28746391677465
+FIFA World Cup,sports,11370,No supported seasonality,Weekly,-4.28644919744489
+Olympic Games,sports,22576,No supported seasonality,Weekly,-0.6083090410840652
+Super Bowl,sports,27718,Annual,Weekly,-1.6860564063417685
+National Basketball Association,sports,22093,No supported seasonality,Weekly,-1.3194390927550905
+Copa América,sports,250675,No supported seasonality,Weekly,-0.4338737467163749
+Australian Open,sports,97851,Combined,Weekly,-0.8124594160906267
+La Liga,sports,37981,Annual,Weekly,-1.3222255401857452
+Formula One,sports,10854,Combined,Weekly,-1.886608140084078
+National Football League,sports,21211,Annual,Weekly,-1.2089553990578232
+Association football,sports,10568,No supported seasonality,Weekly,-0.9566107261187358
+Bundesliga,sports,686142,Annual,Weekly,-0.8608679373663165
+Summer Olympic Games,sports,27566,No supported seasonality,Weekly,-0.8673925773077101
+Chess,sports,5134,No supported seasonality,Weekly,-1.9342787917274702
+Cricket,sports,25675557,No supported seasonality,Weekly,-0.48903899788416555
+Serie A,sports,15496,Combined,Weekly,-0.9224662998105178
+Ultimate Fighting Championship,sports,169660,Weekly,Weekly,-1.3820555753223733
+YouTube,technology,3524766,No supported seasonality,Weekly,-1.603900158646132
+Wikipedia,technology,5043734,No supported seasonality,Weekly,-1.3486017491207474
+Artificial intelligence,technology,1164,Combined,Weekly,-2.3454515764708526
+World Wide Web,technology,33139,Annual,Weekly,-1.2316851256293244
+C (programming language),technology,6021,No supported seasonality,Weekly,-1.0503153608937372
+GitHub,technology,18545292,No supported seasonality,Weekly,-1.0106541498400021
+Computer,technology,7878457,No supported seasonality,Weekly,-0.5134215528729675
+MacOS,technology,20640,No supported seasonality,Weekly,-0.7658319700014947
+Android (operating system),technology,12610483,No supported seasonality,Weekly,-1.0921963248597126
+Python (programming language),technology,23862,No supported seasonality,Weekly,-1.523256018351746
+IPhone,technology,8841749,No supported seasonality,Weekly,-0.8951456077905231
+Internet,technology,14539,Annual,Weekly,-0.5931849132471498
+Microsoft Windows,technology,18890,No supported seasonality,Weekly,-0.8153804905190873
+Google Search,technology,12431,No supported seasonality,Weekly,-1.0013454325911033
+HTML,technology,13191,No supported seasonality,Weekly,-0.6348327950702899
+Machine learning,technology,233488,No supported seasonality,Weekly,-0.9485930275770887
+Operating system,technology,22194,No supported seasonality,Weekly,-0.3661941795937214
+Linux,technology,6097297,Annual,Weekly,-1.477069567986503
+Wi-Fi,technology,63973,No supported seasonality,Weekly,-0.5708614578215889
+Java (programming language),technology,15881,No supported seasonality,Weekly,-0.43887464851088104
+Game of Thrones,entertainment,20715044,No supported seasonality,Within-month,-0.8333499377857898
+Netflix,entertainment,175537,No supported seasonality,Within-month,-3.27147061495721
+Marvel Cinematic Universe,entertainment,27306717,No supported seasonality,Within-month,-0.992182336505162
+Minecraft,entertainment,27815578,No supported seasonality,Within-month,-2.288656192276755
+Stranger Things,entertainment,46301800,No supported seasonality,Within-month,-2.55937994238895
+Academy Awards,entertainment,324,No supported seasonality,Within-month,-1.350872082799435
+Harry Potter,entertainment,2387806,Annual,Within-month,-0.8173463660862004
+Breaking Bad,entertainment,14426270,No supported seasonality,Within-month,-1.2898752571891379
+The Sopranos,entertainment,78242,No supported seasonality,Within-month,-1.0562438977218267
+Doctor Who,entertainment,8209,No supported seasonality,Within-month,-1.4258973281897978
+The Walking Dead (TV series),entertainment,27676616,No supported seasonality,Within-month,-0.525906212897812
+The Godfather,entertainment,2466773,Annual,Within-month,-0.9853274882801605
+Titanic (1997 film),entertainment,52371,No supported seasonality,Within-month,-1.0859531017916355
+Star Wars,entertainment,26678,No supported seasonality,Within-month,-0.9330751814118358
+The Office (American TV series),entertainment,2995553,No supported seasonality,Within-month,-0.7597145093366812
+The Simpsons,entertainment,29838,Weekly,Within-month,-1.1181975417996017
+Friends,entertainment,11315,No supported seasonality,Within-month,-0.596592337217915
+The Shawshank Redemption,entertainment,30625,No supported seasonality,Within-month,-1.0220348023122972
+The Lord of the Rings,entertainment,29798,Weekly,Within-month,-1.020200836691335
+Saturday Night Live,entertainment,763013,No supported seasonality,Within-month,-1.2431093062269976
+Bitcoin,finance,28249265,Combined,Within-month,-0.7536994259959658
+United States dollar,finance,18717338,No supported seasonality,Within-month,-1.0352103609251253
+Great Depression,finance,19283335,No supported seasonality,Within-month,-0.5463072072251547
+Gross domestic product,finance,12594,No supported seasonality,Within-month,-0.574902636670442
+Euro,finance,9472,Annual,Within-month,-1.192057996284043
+Cryptocurrency,finance,36662188,Annual,Within-month,-0.6998876720990812
+S&P 500,finance,170992,No supported seasonality,Within-month,-0.8521651843849151
+Dow Jones Industrial Average,finance,47361,No supported seasonality,Within-month,-0.621712258429526
+International Monetary Fund,finance,15251,No supported seasonality,Within-month,-0.6770530539247706
+Nasdaq,finance,21559,No supported seasonality,Within-month,-0.7673258599025455
+Blockchain,finance,44065971,No supported seasonality,Within-month,-0.4923613482351746
+Federal Reserve,finance,10819,No supported seasonality,Within-month,-0.6626124224404896
+Hedge fund,finance,14412,No supported seasonality,Within-month,-0.32683525240717604
+Japanese yen,finance,34392,No supported seasonality,Within-month,-0.5419846924242144
+New York Stock Exchange,finance,21560,No supported seasonality,Within-month,-0.41509189601336527
+Great Recession,finance,19337279,No supported seasonality,Within-month,-0.45127041733797785
+Ethereum,finance,41754003,No supported seasonality,Within-month,-0.6977267021099374
+Bretton Woods system,finance,395888,No supported seasonality,Within-month,-0.39566377606954967
+Inflation,finance,38286,Annual,Within-month,-0.8602022131212853
+Stock market,finance,52328,No supported seasonality,Within-month,-0.5639351098679853
+United States,geography,3434750,No supported seasonality,Within-month,-3.7624092553332815
+India,geography,14533,No supported seasonality,Within-month,-7.034312367383453
+United Kingdom,geography,31717,Weekly,Within-month,-2.0861920421998787
+Israel,geography,9282173,No supported seasonality,Within-month,-2.0677022933134723
+Australia,geography,4689264,No supported seasonality,Within-month,-1.5932288359327755
+Russia,geography,25391,Annual,Within-month,-2.5124894672880353
+China,geography,5405,No supported seasonality,Within-month,-5.846862228383903
+Japan,geography,15573,No supported seasonality,Within-month,-1.4678582543514627
+Iran,geography,14653,No supported seasonality,Within-month,-3.0992694910893817
+New York City,geography,645042,Annual,Within-month,-2.217563359892217
+Singapore,geography,27318,No supported seasonality,Within-month,-1.1769373368652671
+Canada,geography,5042916,No supported seasonality,Within-month,-1.7838284483204634
+Turkey,geography,11125639,No supported seasonality,Within-month,-1.900509683102966
+Germany,geography,11867,No supported seasonality,Within-month,-2.0700165103203245
+Taiwan,geography,25734,No supported seasonality,Within-month,-1.1566656293421216
+France,geography,5843419,Annual,Within-month,-1.5030941112670326
+Philippines,geography,23440,No supported seasonality,Within-month,-1.237801187163748
+Indonesia,geography,14579,No supported seasonality,Within-month,-2.7341377799600366
+Netherlands,geography,21148,No supported seasonality,Within-month,-1.5161810032015601
+United Arab Emirates,geography,69328,No supported seasonality,Within-month,-0.9579007473431184
+0,mathematics,34513,Annual,Within-month,-0.5803156670352985
+Fibonacci sequence,mathematics,10918,No supported seasonality,Within-month,-0.9059267625411418
+Pi,mathematics,23601,No supported seasonality,Within-month,-1.558015754973794
+Normal distribution,mathematics,21462,No supported seasonality,Within-month,-1.442823022622446
+Standard deviation,mathematics,27590,No supported seasonality,Within-month,-0.4606133456820324
+Mathematics,mathematics,18831,No supported seasonality,Within-month,-1.9226152097081997
+Prime number,mathematics,23666,Annual,Within-month,-0.8862058364357581
+E (mathematical constant),mathematics,9633,No supported seasonality,Within-month,-0.9260060829966221
+Golden ratio,mathematics,12386,No supported seasonality,Within-month,-2.05044793702582
+Bayes' theorem,mathematics,49569,Annual,Within-month,-0.8763118379129382
+Poisson distribution,mathematics,23009144,No supported seasonality,Within-month,-0.27498610323937134
+Fourier transform,mathematics,52247,No supported seasonality,Within-month,-0.8031478364412369
+Pythagorean theorem,mathematics,26513034,Weekly,Within-month,-0.549975417812701
+Calculus,mathematics,5176,No supported seasonality,Within-month,-1.166483091587666
+Game theory,mathematics,11924,No supported seasonality,Within-month,-1.3793378795641165
+Exponential distribution,mathematics,45906,No supported seasonality,Within-month,-0.25992903281872254
+Matrix (mathematics),mathematics,20556859,No supported seasonality,Within-month,-1.221085441696607
+Eigenvalues and eigenvectors,mathematics,2161429,Within-month,Within-month,-0.6223737136976749
+Riemann hypothesis,mathematics,19344125,No supported seasonality,Within-month,-8.494869657624351
+Monte Carlo method,mathematics,56098,No supported seasonality,Within-month,-0.5620711575849473
+Lok Sabha,politics,275456,No supported seasonality,Within-month,-1.5259280929111134
+President of the United States,politics,24113,No supported seasonality,Within-month,-0.6832511695690108
+Republican Party (United States),politics,32070,No supported seasonality,Within-month,-5.459916012704997
+Democratic Party (United States),politics,5043544,Annual,Within-month,-2.72266434125561
+NATO,politics,21133,No supported seasonality,Within-month,-0.6665638152311386
+United States Electoral College,politics,85533,Annual,Within-month,-0.8533841960750606
+European Union,politics,9317,No supported seasonality,Within-month,-1.6869902445193745
+United States House of Representatives,politics,19468510,No supported seasonality,Within-month,-1.3715247598794689
+United Nations,politics,31769,No supported seasonality,Within-month,-0.8495574703185366
+Prime Minister of the United Kingdom,politics,24150,No supported seasonality,Within-month,-1.4508833717031238
+Labour Party (UK),politics,19279158,No supported seasonality,Within-month,-1.9351060145443184
+United States Senate,politics,24909346,No supported seasonality,Within-month,-0.680616129341001
+Rajya Sabha,politics,232210,No supported seasonality,Within-month,-4.6114769838667815
+Prime Minister of India,politics,24452,Annual,Within-month,-0.7217206652209848
+Conservative Party (UK),politics,32113,Annual,Within-month,-1.1057800407061669
+Supreme Court of the United States,politics,31737,No supported seasonality,Within-month,-0.8503981367508925
+G7,politics,1196634,Annual,Within-month,-0.9214272662204878
+Vice President of the United States,politics,32759,No supported seasonality,Within-month,-0.612193789997272
+United States Congress,politics,31756,Within-month,Within-month,-1.7141481972742196
+G20,politics,2206608,Annual,Within-month,-0.8247856782854608
+Earth,science,9228,No supported seasonality,Within-month,-2.1230922991937935
+Periodic table,science,23053,Annual,Within-month,-0.4100377420517038
+Sun,science,26751,No supported seasonality,Within-month,-1.0601765277229518
+Moon,science,19331,No supported seasonality,Within-month,-2.4820328230720414
+Black hole,science,4650,Combined,Within-month,-4.2945682127792955
+Solar System,science,26903,No supported seasonality,Within-month,-1.0242286343065543
+Jupiter,science,38930,No supported seasonality,Within-month,-0.8463435633540106
+Apollo 11,science,662,No supported seasonality,Within-month,-0.8907994160794862
+International Space Station,science,15043,No supported seasonality,Within-month,-3.0058629980289786
+Mars,science,14640471,Annual,Within-month,-0.6815496542063281
+Dinosaur,science,8311,No supported seasonality,Within-month,-0.8142665920808315
+Venus,science,32745,No supported seasonality,Within-month,-1.1978945358018511
+Water,science,33306,Annual,Within-month,-0.6537249571756149
+Milky Way,science,2589714,No supported seasonality,Within-month,-1.0632117115287354
+Saturn,science,44474,No supported seasonality,Within-month,-0.6939791592716414
+Pluto,science,44469,No supported seasonality,Within-month,-0.774446397770175
+Quantum mechanics,science,25202,Annual,Within-month,-0.6060009465276187
+Voyager 1,science,32781,No supported seasonality,Within-month,-1.8121566077695257
+NASA,science,18426568,No supported seasonality,Within-month,-0.89871775413379
+Big Bang,science,4116,No supported seasonality,Within-month,-0.9293677043486533
+Indian Premier League,sports,13260340,No supported seasonality,Within-month,-1.8873324273010377
+Premier League,sports,11250,No supported seasonality,Within-month,-1.6455093841872008
+UEFA Champions League,sports,44220,No supported seasonality,Within-month,-0.8252960892061603
+UEFA European Championship,sports,249510,Within-month,Within-month,-1.2778987615354838
+FIFA World Cup,sports,11370,No supported seasonality,Within-month,-4.222401936370849
+Olympic Games,sports,22576,No supported seasonality,Within-month,-0.600700426783778
+Super Bowl,sports,27718,Annual,Within-month,-1.6943798105498014
+National Basketball Association,sports,22093,No supported seasonality,Within-month,-1.3125402767948198
+Copa América,sports,250675,No supported seasonality,Within-month,-0.43298315614705263
+Australian Open,sports,97851,Combined,Within-month,-0.8180785089656298
+La Liga,sports,37981,Annual,Within-month,-1.327163096489201
+Formula One,sports,10854,Combined,Within-month,-1.9004030601984057
+National Football League,sports,21211,Annual,Within-month,-1.1914476804876983
+Association football,sports,10568,No supported seasonality,Within-month,-0.9583242793162057
+Bundesliga,sports,686142,Annual,Within-month,-0.8667730113201337
+Summer Olympic Games,sports,27566,No supported seasonality,Within-month,-0.8648109009190454
+Chess,sports,5134,No supported seasonality,Within-month,-1.959899114109484
+Cricket,sports,25675557,No supported seasonality,Within-month,-0.4698219645341611
+Serie A,sports,15496,Combined,Within-month,-0.9287328539422014
+Ultimate Fighting Championship,sports,169660,Weekly,Within-month,-1.4268581349212996
+YouTube,technology,3524766,No supported seasonality,Within-month,-1.6112821488055027
+Wikipedia,technology,5043734,No supported seasonality,Within-month,-1.3372254923751914
+Artificial intelligence,technology,1164,Combined,Within-month,-2.3175531747660054
+World Wide Web,technology,33139,Annual,Within-month,-1.2074330113683223
+C (programming language),technology,6021,No supported seasonality,Within-month,-1.0436071729990863
+GitHub,technology,18545292,No supported seasonality,Within-month,-1.0096003724444955
+Computer,technology,7878457,No supported seasonality,Within-month,-0.5034577519253243
+MacOS,technology,20640,No supported seasonality,Within-month,-0.7516634394259988
+Android (operating system),technology,12610483,No supported seasonality,Within-month,-1.092437992659076
+Python (programming language),technology,23862,No supported seasonality,Within-month,-1.5488021821479594
+IPhone,technology,8841749,No supported seasonality,Within-month,-0.9010156444299233
+Internet,technology,14539,Annual,Within-month,-0.5810922578396313
+Microsoft Windows,technology,18890,No supported seasonality,Within-month,-0.7989841746668905
+Google Search,technology,12431,No supported seasonality,Within-month,-0.9944261069317035
+HTML,technology,13191,No supported seasonality,Within-month,-0.6321318761378103
+Machine learning,technology,233488,No supported seasonality,Within-month,-0.9459514486204178
+Operating system,technology,22194,No supported seasonality,Within-month,-0.35651057160524546
+Linux,technology,6097297,Annual,Within-month,-1.4494363768195369
+Wi-Fi,technology,63973,No supported seasonality,Within-month,-0.5651786918787585
+Java (programming language),technology,15881,No supported seasonality,Within-month,-0.4336925889199712
+Game of Thrones,entertainment,20715044,No supported seasonality,Annual,-0.8312701857108525
+Netflix,entertainment,175537,No supported seasonality,Annual,-3.3788638958451993
+Marvel Cinematic Universe,entertainment,27306717,No supported seasonality,Annual,-0.988568012898853
+Minecraft,entertainment,27815578,No supported seasonality,Annual,-2.291904203740509
+Stranger Things,entertainment,46301800,No supported seasonality,Annual,-3.314504740520869
+Academy Awards,entertainment,324,No supported seasonality,Annual,-1.393488058218208
+Harry Potter,entertainment,2387806,Annual,Annual,-0.8090741187286634
+Breaking Bad,entertainment,14426270,No supported seasonality,Annual,-1.3027576156741716
+The Sopranos,entertainment,78242,No supported seasonality,Annual,-1.0542408446675655
+Doctor Who,entertainment,8209,No supported seasonality,Annual,-1.4471880660036358
+The Walking Dead (TV series),entertainment,27676616,No supported seasonality,Annual,-0.5334895244489108
+The Godfather,entertainment,2466773,Annual,Annual,-0.9967819538642559
+Titanic (1997 film),entertainment,52371,No supported seasonality,Annual,-1.0845392759438806
+Star Wars,entertainment,26678,No supported seasonality,Annual,-0.9224132388771884
+The Office (American TV series),entertainment,2995553,No supported seasonality,Annual,-0.7702771242832568
+The Simpsons,entertainment,29838,Weekly,Annual,-1.1110780104188882
+Friends,entertainment,11315,No supported seasonality,Annual,-0.5984865073618744
+The Shawshank Redemption,entertainment,30625,No supported seasonality,Annual,-1.0021582723256204
+The Lord of the Rings,entertainment,29798,Weekly,Annual,-1.0182248226483182
+Saturday Night Live,entertainment,763013,No supported seasonality,Annual,-1.243711611208681
+Bitcoin,finance,28249265,Combined,Annual,-0.7017169865040552
+United States dollar,finance,18717338,No supported seasonality,Annual,-1.0239523530022256
+Great Depression,finance,19283335,No supported seasonality,Annual,-0.5470586525088721
+Gross domestic product,finance,12594,No supported seasonality,Annual,-0.5744244566716818
+Euro,finance,9472,Annual,Annual,-1.2120695485224564
+Cryptocurrency,finance,36662188,Annual,Annual,-0.6755288499610723
+S&P 500,finance,170992,No supported seasonality,Annual,-0.8536746977514001
+Dow Jones Industrial Average,finance,47361,No supported seasonality,Annual,-0.6165844348709215
+International Monetary Fund,finance,15251,No supported seasonality,Annual,-0.6772821119682029
+Nasdaq,finance,21559,No supported seasonality,Annual,-0.7964577766123901
+Blockchain,finance,44065971,No supported seasonality,Annual,-0.4831065042220147
+Federal Reserve,finance,10819,No supported seasonality,Annual,-0.6600854850928265
+Hedge fund,finance,14412,No supported seasonality,Annual,-0.3321979170617463
+Japanese yen,finance,34392,No supported seasonality,Annual,-0.5580767317015347
+New York Stock Exchange,finance,21560,No supported seasonality,Annual,-0.44151280936842296
+Great Recession,finance,19337279,No supported seasonality,Annual,-0.45920549317780085
+Ethereum,finance,41754003,No supported seasonality,Annual,-0.6887953561536992
+Bretton Woods system,finance,395888,No supported seasonality,Annual,-0.39073486067094776
+Inflation,finance,38286,Annual,Annual,-0.858430009239345
+Stock market,finance,52328,No supported seasonality,Annual,-0.6003852121017437
+United States,geography,3434750,No supported seasonality,Annual,-3.7548155828619416
+India,geography,14533,No supported seasonality,Annual,-7.539287775554985
+United Kingdom,geography,31717,Weekly,Annual,-2.1300336467711656
+Israel,geography,9282173,No supported seasonality,Annual,-2.188259735339485
+Australia,geography,4689264,No supported seasonality,Annual,-1.6581807877197823
+Russia,geography,25391,Annual,Annual,-2.3598569863571766
+China,geography,5405,No supported seasonality,Annual,-5.795954348596137
+Japan,geography,15573,No supported seasonality,Annual,-1.4949881861214118
+Iran,geography,14653,No supported seasonality,Annual,-3.075618439297123
+New York City,geography,645042,Annual,Annual,-2.3168893941265063
+Singapore,geography,27318,No supported seasonality,Annual,-1.1933408213286325
+Canada,geography,5042916,No supported seasonality,Annual,-1.8081205242183938
+Turkey,geography,11125639,No supported seasonality,Annual,-2.2363903477519984
+Germany,geography,11867,No supported seasonality,Annual,-2.1211023560005726
+Taiwan,geography,25734,No supported seasonality,Annual,-1.1761308538878625
+France,geography,5843419,Annual,Annual,-1.5104099927917771
+Philippines,geography,23440,No supported seasonality,Annual,-1.343717816683004
+Indonesia,geography,14579,No supported seasonality,Annual,-2.748009229212732
+Netherlands,geography,21148,No supported seasonality,Annual,-1.5571863592786483
+United Arab Emirates,geography,69328,No supported seasonality,Annual,-0.9573397316976642
+0,mathematics,34513,Annual,Annual,-0.5972893995586934
+Fibonacci sequence,mathematics,10918,No supported seasonality,Annual,-0.8815877817221472
+Pi,mathematics,23601,No supported seasonality,Annual,-1.4551093272764688
+Normal distribution,mathematics,21462,No supported seasonality,Annual,-1.4052349773724226
+Standard deviation,mathematics,27590,No supported seasonality,Annual,-0.4536215923828954
+Mathematics,mathematics,18831,No supported seasonality,Annual,-2.0961314335179235
+Prime number,mathematics,23666,Annual,Annual,-0.9346157056328841
+E (mathematical constant),mathematics,9633,No supported seasonality,Annual,-0.9408527026492651
+Golden ratio,mathematics,12386,No supported seasonality,Annual,-2.0565427374552967
+Bayes' theorem,mathematics,49569,Annual,Annual,-0.9445383641638659
+Poisson distribution,mathematics,23009144,No supported seasonality,Annual,-0.2656413218557295
+Fourier transform,mathematics,52247,No supported seasonality,Annual,-0.7869679901946753
+Pythagorean theorem,mathematics,26513034,Weekly,Annual,-0.5484371008906823
+Calculus,mathematics,5176,No supported seasonality,Annual,-1.1334220964505333
+Game theory,mathematics,11924,No supported seasonality,Annual,-1.454967428361274
+Exponential distribution,mathematics,45906,No supported seasonality,Annual,-0.28090729540909454
+Matrix (mathematics),mathematics,20556859,No supported seasonality,Annual,-1.5062723098338577
+Eigenvalues and eigenvectors,mathematics,2161429,Within-month,Annual,-0.6182333191172537
+Riemann hypothesis,mathematics,19344125,No supported seasonality,Annual,-8.224984729927783
+Monte Carlo method,mathematics,56098,No supported seasonality,Annual,-0.552770419847562
+Lok Sabha,politics,275456,No supported seasonality,Annual,-1.4757650543049008
+President of the United States,politics,24113,No supported seasonality,Annual,-0.6703146303226649
+Republican Party (United States),politics,32070,No supported seasonality,Annual,-5.544457887061752
+Democratic Party (United States),politics,5043544,Annual,Annual,-2.844159740949891
+NATO,politics,21133,No supported seasonality,Annual,-0.6409141966247169
+United States Electoral College,politics,85533,Annual,Annual,-0.808066651154587
+European Union,politics,9317,No supported seasonality,Annual,-1.8790544202436394
+United States House of Representatives,politics,19468510,No supported seasonality,Annual,-1.3134040287057256
+United Nations,politics,31769,No supported seasonality,Annual,-0.8499993815326707
+Prime Minister of the United Kingdom,politics,24150,No supported seasonality,Annual,-1.4477956419910207
+Labour Party (UK),politics,19279158,No supported seasonality,Annual,-1.8806373182208131
+United States Senate,politics,24909346,No supported seasonality,Annual,-0.6719617805907461
+Rajya Sabha,politics,232210,No supported seasonality,Annual,-4.455728448543593
+Prime Minister of India,politics,24452,Annual,Annual,-0.6994064743005389
+Conservative Party (UK),politics,32113,Annual,Annual,-1.0782600125767323
+Supreme Court of the United States,politics,31737,No supported seasonality,Annual,-0.8819797386978884
+G7,politics,1196634,Annual,Annual,-0.9032234210804976
+Vice President of the United States,politics,32759,No supported seasonality,Annual,-0.6267154437138008
+United States Congress,politics,31756,Within-month,Annual,-1.6878295553535845
+G20,politics,2206608,Annual,Annual,-0.8022055301925799
+Earth,science,9228,No supported seasonality,Annual,-2.258645626893462
+Periodic table,science,23053,Annual,Annual,-0.4285969050536005
+Sun,science,26751,No supported seasonality,Annual,-1.098103422416845
+Moon,science,19331,No supported seasonality,Annual,-2.4356384129744137
+Black hole,science,4650,Combined,Annual,-4.073358635090277
+Solar System,science,26903,No supported seasonality,Annual,-1.113122946563726
+Jupiter,science,38930,No supported seasonality,Annual,-0.8071315617988054
+Apollo 11,science,662,No supported seasonality,Annual,-0.9631895339408236
+International Space Station,science,15043,No supported seasonality,Annual,-3.0761880446261034
+Mars,science,14640471,Annual,Annual,-0.6981626174757092
+Dinosaur,science,8311,No supported seasonality,Annual,-0.8194186232375249
+Venus,science,32745,No supported seasonality,Annual,-1.3756392959818078
+Water,science,33306,Annual,Annual,-0.6691275730698318
+Milky Way,science,2589714,No supported seasonality,Annual,-1.0847244575052242
+Saturn,science,44474,No supported seasonality,Annual,-0.6906882270139437
+Pluto,science,44469,No supported seasonality,Annual,-0.7771821950302704
+Quantum mechanics,science,25202,Annual,Annual,-0.6322164764615403
+Voyager 1,science,32781,No supported seasonality,Annual,-1.7891479274087538
+NASA,science,18426568,No supported seasonality,Annual,-0.9305990587116602
+Big Bang,science,4116,No supported seasonality,Annual,-0.9801951979332515
+Indian Premier League,sports,13260340,No supported seasonality,Annual,-1.9529841038751306
+Premier League,sports,11250,No supported seasonality,Annual,-1.625686793618441
+UEFA Champions League,sports,44220,No supported seasonality,Annual,-0.8396580890674624
+UEFA European Championship,sports,249510,Within-month,Annual,-1.2266240681187945
+FIFA World Cup,sports,11370,No supported seasonality,Annual,-5.562966891465111
+Olympic Games,sports,22576,No supported seasonality,Annual,-0.6138408075522315
+Super Bowl,sports,27718,Annual,Annual,-1.509991697661891
+National Basketball Association,sports,22093,No supported seasonality,Annual,-1.3587529063349608
+Copa América,sports,250675,No supported seasonality,Annual,-0.42075625664312316
+Australian Open,sports,97851,Combined,Annual,-0.6694681348306776
+La Liga,sports,37981,Annual,Annual,-1.2638102265198126
+Formula One,sports,10854,Combined,Annual,-1.8043632836609158
+National Football League,sports,21211,Annual,Annual,-1.1433473263909473
+Association football,sports,10568,No supported seasonality,Annual,-0.9663550338060377
+Bundesliga,sports,686142,Annual,Annual,-0.8327420181246524
+Summer Olympic Games,sports,27566,No supported seasonality,Annual,-0.9050708172505356
+Chess,sports,5134,No supported seasonality,Annual,-2.260434153218592
+Cricket,sports,25675557,No supported seasonality,Annual,-0.4731334266112609
+Serie A,sports,15496,Combined,Annual,-0.9667751097237153
+Ultimate Fighting Championship,sports,169660,Weekly,Annual,-1.4243111470537875
+YouTube,technology,3524766,No supported seasonality,Annual,-1.613465814674715
+Wikipedia,technology,5043734,No supported seasonality,Annual,-1.3661350407659028
+Artificial intelligence,technology,1164,Combined,Annual,-2.3239289047465705
+World Wide Web,technology,33139,Annual,Annual,-1.186134970933159
+C (programming language),technology,6021,No supported seasonality,Annual,-1.0241197018851866
+GitHub,technology,18545292,No supported seasonality,Annual,-1.026255383197018
+Computer,technology,7878457,No supported seasonality,Annual,-0.5127521936850001
+MacOS,technology,20640,No supported seasonality,Annual,-0.7617547926457825
+Android (operating system),technology,12610483,No supported seasonality,Annual,-1.086428242452742
+Python (programming language),technology,23862,No supported seasonality,Annual,-1.5375101967183928
+IPhone,technology,8841749,No supported seasonality,Annual,-0.8827623523125255
+Internet,technology,14539,Annual,Annual,-0.5906149700071782
+Microsoft Windows,technology,18890,No supported seasonality,Annual,-0.8134141641211429
+Google Search,technology,12431,No supported seasonality,Annual,-0.9978578530319495
+HTML,technology,13191,No supported seasonality,Annual,-0.6224789972837217
+Machine learning,technology,233488,No supported seasonality,Annual,-0.9516722840226066
+Operating system,technology,22194,No supported seasonality,Annual,-0.36587214426495485
+Linux,technology,6097297,Annual,Annual,-1.5140161943860404
+Wi-Fi,technology,63973,No supported seasonality,Annual,-0.5662195797318645
+Java (programming language),technology,15881,No supported seasonality,Annual,-0.4354958636495783
+Game of Thrones,entertainment,20715044,No supported seasonality,Selected calendar,-0.8344236894371349
+Netflix,entertainment,175537,No supported seasonality,Selected calendar,-3.292428827962655
+Marvel Cinematic Universe,entertainment,27306717,No supported seasonality,Selected calendar,-0.9922888947427682
+Minecraft,entertainment,27815578,No supported seasonality,Selected calendar,-2.2848219970185344
+Stranger Things,entertainment,46301800,No supported seasonality,Selected calendar,-2.6024556354300015
+Academy Awards,entertainment,324,No supported seasonality,Selected calendar,-1.354805995905763
+Harry Potter,entertainment,2387806,Annual,Selected calendar,-0.8090741187286634
+Breaking Bad,entertainment,14426270,No supported seasonality,Selected calendar,-1.29088833223765
+The Sopranos,entertainment,78242,No supported seasonality,Selected calendar,-1.0559864386833462
+Doctor Who,entertainment,8209,No supported seasonality,Selected calendar,-1.425964062696418
+The Walking Dead (TV series),entertainment,27676616,No supported seasonality,Selected calendar,-0.5237244356978255
+The Godfather,entertainment,2466773,Annual,Selected calendar,-0.9967819538642559
+Titanic (1997 film),entertainment,52371,No supported seasonality,Selected calendar,-1.076630001925006
+Star Wars,entertainment,26678,No supported seasonality,Selected calendar,-0.9358477125602821
+The Office (American TV series),entertainment,2995553,No supported seasonality,Selected calendar,-0.7606673706941655
+The Simpsons,entertainment,29838,Weekly,Selected calendar,-1.097241733700012
+Friends,entertainment,11315,No supported seasonality,Selected calendar,-0.596760730047065
+The Shawshank Redemption,entertainment,30625,No supported seasonality,Selected calendar,-1.0205155186370591
+The Lord of the Rings,entertainment,29798,Weekly,Selected calendar,-1.0276302072072239
+Saturday Night Live,entertainment,763013,No supported seasonality,Selected calendar,-1.2477054270584456
+Bitcoin,finance,28249265,Combined,Selected calendar,-0.7048739726288136
+United States dollar,finance,18717338,No supported seasonality,Selected calendar,-1.0384530935712528
+Great Depression,finance,19283335,No supported seasonality,Selected calendar,-0.5473304472379203
+Gross domestic product,finance,12594,No supported seasonality,Selected calendar,-0.5727857565729487
+Euro,finance,9472,Annual,Selected calendar,-1.2120695485224564
+Cryptocurrency,finance,36662188,Annual,Selected calendar,-0.6755288499610723
+S&P 500,finance,170992,No supported seasonality,Selected calendar,-0.8499774187098315
+Dow Jones Industrial Average,finance,47361,No supported seasonality,Selected calendar,-0.6203639057948175
+International Monetary Fund,finance,15251,No supported seasonality,Selected calendar,-0.6760073766650978
+Nasdaq,finance,21559,No supported seasonality,Selected calendar,-0.7795206788065231
+Blockchain,finance,44065971,No supported seasonality,Selected calendar,-0.4841254329550048
+Federal Reserve,finance,10819,No supported seasonality,Selected calendar,-0.6598648601756987
+Hedge fund,finance,14412,No supported seasonality,Selected calendar,-0.33065765435033434
+Japanese yen,finance,34392,No supported seasonality,Selected calendar,-0.5441502555720386
+New York Stock Exchange,finance,21560,No supported seasonality,Selected calendar,-0.4160988043030997
+Great Recession,finance,19337279,No supported seasonality,Selected calendar,-0.4528011940417652
+Ethereum,finance,41754003,No supported seasonality,Selected calendar,-0.6973385675957046
+Bretton Woods system,finance,395888,No supported seasonality,Selected calendar,-0.3855785328281582
+Inflation,finance,38286,Annual,Selected calendar,-0.8809704023269999
+Stock market,finance,52328,No supported seasonality,Selected calendar,-0.567917460223149
+United States,geography,3434750,No supported seasonality,Selected calendar,-3.7168689154214394
+India,geography,14533,No supported seasonality,Selected calendar,-7.140179906380346
+United Kingdom,geography,31717,Weekly,Selected calendar,-2.0638142433339963
+Israel,geography,9282173,No supported seasonality,Selected calendar,-2.046453202702594
+Australia,geography,4689264,No supported seasonality,Selected calendar,-1.5882268417006213
+Russia,geography,25391,Annual,Selected calendar,-2.3598569863571766
+China,geography,5405,No supported seasonality,Selected calendar,-5.847728278849574
+Japan,geography,15573,No supported seasonality,Selected calendar,-1.465786417806532
+Iran,geography,14653,No supported seasonality,Selected calendar,-3.1041655721317465
+New York City,geography,645042,Annual,Selected calendar,-2.3168893941265063
+Singapore,geography,27318,No supported seasonality,Selected calendar,-1.175645635733829
+Canada,geography,5042916,No supported seasonality,Selected calendar,-1.760012282758786
+Turkey,geography,11125639,No supported seasonality,Selected calendar,-1.9014888025700019
+Germany,geography,11867,No supported seasonality,Selected calendar,-2.0705939038123953
+Taiwan,geography,25734,No supported seasonality,Selected calendar,-1.1559361547081242
+France,geography,5843419,Annual,Selected calendar,-1.5104099927917771
+Philippines,geography,23440,No supported seasonality,Selected calendar,-1.2274849231090985
+Indonesia,geography,14579,No supported seasonality,Selected calendar,-2.7215503109444814
+Netherlands,geography,21148,No supported seasonality,Selected calendar,-1.5212497285614675
+United Arab Emirates,geography,69328,No supported seasonality,Selected calendar,-0.9558970417867351
+0,mathematics,34513,Annual,Selected calendar,-0.5972893995586934
+Fibonacci sequence,mathematics,10918,No supported seasonality,Selected calendar,-0.9010376027827921
+Pi,mathematics,23601,No supported seasonality,Selected calendar,-1.4988518574419494
+Normal distribution,mathematics,21462,No supported seasonality,Selected calendar,-1.4396111902377808
+Standard deviation,mathematics,27590,No supported seasonality,Selected calendar,-0.4535494253556247
+Mathematics,mathematics,18831,No supported seasonality,Selected calendar,-1.917270400611197
+Prime number,mathematics,23666,Annual,Selected calendar,-0.9346157056328841
+E (mathematical constant),mathematics,9633,No supported seasonality,Selected calendar,-0.9258349810198994
+Golden ratio,mathematics,12386,No supported seasonality,Selected calendar,-2.0609873892476402
+Bayes' theorem,mathematics,49569,Annual,Selected calendar,-0.9445383641638659
+Poisson distribution,mathematics,23009144,No supported seasonality,Selected calendar,-0.2724174713366631
+Fourier transform,mathematics,52247,No supported seasonality,Selected calendar,-0.7876601692581596
+Pythagorean theorem,mathematics,26513034,Weekly,Selected calendar,-0.5483209726373096
+Calculus,mathematics,5176,No supported seasonality,Selected calendar,-1.1532662998599146
+Game theory,mathematics,11924,No supported seasonality,Selected calendar,-1.3889745419413055
+Exponential distribution,mathematics,45906,No supported seasonality,Selected calendar,-0.25695086762898284
+Matrix (mathematics),mathematics,20556859,No supported seasonality,Selected calendar,-1.215810573157511
+Eigenvalues and eigenvectors,mathematics,2161429,Within-month,Selected calendar,-0.6223737136976749
+Riemann hypothesis,mathematics,19344125,No supported seasonality,Selected calendar,-8.341595180788104
+Monte Carlo method,mathematics,56098,No supported seasonality,Selected calendar,-0.5584168532929795
+Lok Sabha,politics,275456,No supported seasonality,Selected calendar,-1.5388825009281735
+President of the United States,politics,24113,No supported seasonality,Selected calendar,-0.6808839941275896
+Republican Party (United States),politics,32070,No supported seasonality,Selected calendar,-5.424022433154285
+Democratic Party (United States),politics,5043544,Annual,Selected calendar,-2.844159740949891
+NATO,politics,21133,No supported seasonality,Selected calendar,-0.6593738321992217
+United States Electoral College,politics,85533,Annual,Selected calendar,-0.808066651154587
+European Union,politics,9317,No supported seasonality,Selected calendar,-1.69020794042698
+United States House of Representatives,politics,19468510,No supported seasonality,Selected calendar,-1.3876319730792364
+United Nations,politics,31769,No supported seasonality,Selected calendar,-0.8494120512880281
+Prime Minister of the United Kingdom,politics,24150,No supported seasonality,Selected calendar,-1.4088768043569466
+Labour Party (UK),politics,19279158,No supported seasonality,Selected calendar,-1.9007704025473666
+United States Senate,politics,24909346,No supported seasonality,Selected calendar,-0.6755471656823716
+Rajya Sabha,politics,232210,No supported seasonality,Selected calendar,-4.618314839696029
+Prime Minister of India,politics,24452,Annual,Selected calendar,-0.6994064743005389
+Conservative Party (UK),politics,32113,Annual,Selected calendar,-1.0782600125767323
+Supreme Court of the United States,politics,31737,No supported seasonality,Selected calendar,-0.8395526533657248
+G7,politics,1196634,Annual,Selected calendar,-0.9032234210804976
+Vice President of the United States,politics,32759,No supported seasonality,Selected calendar,-0.6127978879189284
+United States Congress,politics,31756,Within-month,Selected calendar,-1.7141481972742196
+G20,politics,2206608,Annual,Selected calendar,-0.8022055301925799
+Earth,science,9228,No supported seasonality,Selected calendar,-2.126033635533537
+Periodic table,science,23053,Annual,Selected calendar,-0.4285969050536005
+Sun,science,26751,No supported seasonality,Selected calendar,-1.0628395048758823
+Moon,science,19331,No supported seasonality,Selected calendar,-2.471400351065577
+Black hole,science,4650,Combined,Selected calendar,-4.046115115944814
+Solar System,science,26903,No supported seasonality,Selected calendar,-1.013206820910097
+Jupiter,science,38930,No supported seasonality,Selected calendar,-0.8155164295315621
+Apollo 11,science,662,No supported seasonality,Selected calendar,-0.9064918207962228
+International Space Station,science,15043,No supported seasonality,Selected calendar,-2.9972565388142147
+Mars,science,14640471,Annual,Selected calendar,-0.6981626174757092
+Dinosaur,science,8311,No supported seasonality,Selected calendar,-0.8170143546672964
+Venus,science,32745,No supported seasonality,Selected calendar,-1.1944809597527597
+Water,science,33306,Annual,Selected calendar,-0.6691275730698318
+Milky Way,science,2589714,No supported seasonality,Selected calendar,-1.0747194638841766
+Saturn,science,44474,No supported seasonality,Selected calendar,-0.6925778475940172
+Pluto,science,44469,No supported seasonality,Selected calendar,-0.770653793059272
+Quantum mechanics,science,25202,Annual,Selected calendar,-0.6322164764615403
+Voyager 1,science,32781,No supported seasonality,Selected calendar,-1.7847632009550523
+NASA,science,18426568,No supported seasonality,Selected calendar,-0.9013462056937004
+Big Bang,science,4116,No supported seasonality,Selected calendar,-0.9176401768522444
+Indian Premier League,sports,13260340,No supported seasonality,Selected calendar,-1.9078292397175554
+Premier League,sports,11250,No supported seasonality,Selected calendar,-1.6487300830599616
+UEFA Champions League,sports,44220,No supported seasonality,Selected calendar,-0.8283022268648139
+UEFA European Championship,sports,249510,Within-month,Selected calendar,-1.2778987615354838
+FIFA World Cup,sports,11370,No supported seasonality,Selected calendar,-4.257047575201534
+Olympic Games,sports,22576,No supported seasonality,Selected calendar,-0.6056616051556931
+Super Bowl,sports,27718,Annual,Selected calendar,-1.509991697661891
+National Basketball Association,sports,22093,No supported seasonality,Selected calendar,-1.318348838187804
+Copa América,sports,250675,No supported seasonality,Selected calendar,-0.43066022597265213
+Australian Open,sports,97851,Combined,Selected calendar,-0.6759720607441849
+La Liga,sports,37981,Annual,Selected calendar,-1.2638102265198126
+Formula One,sports,10854,Combined,Selected calendar,-1.8204379151892611
+National Football League,sports,21211,Annual,Selected calendar,-1.1433473263909473
+Association football,sports,10568,No supported seasonality,Selected calendar,-0.9520639375147061
+Bundesliga,sports,686142,Annual,Selected calendar,-0.8327420181246524
+Summer Olympic Games,sports,27566,No supported seasonality,Selected calendar,-0.8654622120682695
+Chess,sports,5134,No supported seasonality,Selected calendar,-1.951214745409743
+Cricket,sports,25675557,No supported seasonality,Selected calendar,-0.47017606813076657
+Serie A,sports,15496,Combined,Selected calendar,-0.9731710803746619
+Ultimate Fighting Championship,sports,169660,Weekly,Selected calendar,-1.3820555753223733
+YouTube,technology,3524766,No supported seasonality,Selected calendar,-1.6112209122590322
+Wikipedia,technology,5043734,No supported seasonality,Selected calendar,-1.3433324343897965
+Artificial intelligence,technology,1164,Combined,Selected calendar,-2.29568283920652
+World Wide Web,technology,33139,Annual,Selected calendar,-1.196445502964002
+C (programming language),technology,6021,No supported seasonality,Selected calendar,-1.0362753088184882
+GitHub,technology,18545292,No supported seasonality,Selected calendar,-1.0112724192178413
+Computer,technology,7878457,No supported seasonality,Selected calendar,-0.4953493560316215
+MacOS,technology,20640,No supported seasonality,Selected calendar,-0.7533153188939704
+Android (operating system),technology,12610483,No supported seasonality,Selected calendar,-1.0846109876025878
+Python (programming language),technology,23862,No supported seasonality,Selected calendar,-1.5429553250990566
+IPhone,technology,8841749,No supported seasonality,Selected calendar,-0.8998221667578562
+Internet,technology,14539,Annual,Selected calendar,-0.5906149700071782
+Microsoft Windows,technology,18890,No supported seasonality,Selected calendar,-0.8001480026490986
+Google Search,technology,12431,No supported seasonality,Selected calendar,-0.9957791728988751
+HTML,technology,13191,No supported seasonality,Selected calendar,-0.6297258634803998
+Machine learning,technology,233488,No supported seasonality,Selected calendar,-0.9523091692587183
+Operating system,technology,22194,No supported seasonality,Selected calendar,-0.3540174046008923
+Linux,technology,6097297,Annual,Selected calendar,-1.5140161943860404
+Wi-Fi,technology,63973,No supported seasonality,Selected calendar,-0.5648554973438585
+Java (programming language),technology,15881,No supported seasonality,Selected calendar,-0.43325714602088916
+Game of Thrones,entertainment,20715044,No supported seasonality,Homogeneous,-0.7787894203554648
+Netflix,entertainment,175537,No supported seasonality,Homogeneous,-2.364443087738318
+Marvel Cinematic Universe,entertainment,27306717,No supported seasonality,Homogeneous,-1.1307673627918875
+Minecraft,entertainment,27815578,No supported seasonality,Homogeneous,-2.38814022079049
+Stranger Things,entertainment,46301800,No supported seasonality,Homogeneous,-2.403482667503332
+Academy Awards,entertainment,324,No supported seasonality,Homogeneous,-1.3446278651474373
+Harry Potter,entertainment,2387806,Annual,Homogeneous,-0.8266420966468616
+Breaking Bad,entertainment,14426270,No supported seasonality,Homogeneous,-1.325420474563365
+The Sopranos,entertainment,78242,No supported seasonality,Homogeneous,-0.9997690519581419
+Doctor Who,entertainment,8209,No supported seasonality,Homogeneous,-1.394950360636417
+The Walking Dead (TV series),entertainment,27676616,No supported seasonality,Homogeneous,-0.5092403855611629
+The Godfather,entertainment,2466773,Annual,Homogeneous,-1.0910269145901936
+Titanic (1997 film),entertainment,52371,No supported seasonality,Homogeneous,-1.117726247742675
+Star Wars,entertainment,26678,No supported seasonality,Homogeneous,-0.9517617333927052
+The Office (American TV series),entertainment,2995553,No supported seasonality,Homogeneous,-0.7886654766607695
+The Simpsons,entertainment,29838,Weekly,Homogeneous,-1.095661523042062
+Friends,entertainment,11315,No supported seasonality,Homogeneous,-0.5928314338760862
+The Shawshank Redemption,entertainment,30625,No supported seasonality,Homogeneous,-1.0222528191769573
+The Lord of the Rings,entertainment,29798,Weekly,Homogeneous,-1.0176025071716965
+Saturday Night Live,entertainment,763013,No supported seasonality,Homogeneous,-1.212991596745842
+Bitcoin,finance,28249265,Combined,Homogeneous,-1.0242439936923524
+United States dollar,finance,18717338,No supported seasonality,Homogeneous,-1.1305325567005473
+Great Depression,finance,19283335,No supported seasonality,Homogeneous,-0.556295504543994
+Gross domestic product,finance,12594,No supported seasonality,Homogeneous,-0.5772428671613715
+Euro,finance,9472,Annual,Homogeneous,-1.1936459529325842
+Cryptocurrency,finance,36662188,Annual,Homogeneous,-0.7540586688092681
+S&P 500,finance,170992,No supported seasonality,Homogeneous,-0.8637099093996596
+Dow Jones Industrial Average,finance,47361,No supported seasonality,Homogeneous,-0.6068132078311922
+International Monetary Fund,finance,15251,No supported seasonality,Homogeneous,-0.6392629803987183
+Nasdaq,finance,21559,No supported seasonality,Homogeneous,-0.8104547661132125
+Blockchain,finance,44065971,No supported seasonality,Homogeneous,-0.4965048988122338
+Federal Reserve,finance,10819,No supported seasonality,Homogeneous,-0.643177455429975
+Hedge fund,finance,14412,No supported seasonality,Homogeneous,-0.3279819525260469
+Japanese yen,finance,34392,No supported seasonality,Homogeneous,-0.5573440155576087
+New York Stock Exchange,finance,21560,No supported seasonality,Homogeneous,-0.41523802480940325
+Great Recession,finance,19337279,No supported seasonality,Homogeneous,-0.45434555680033545
+Ethereum,finance,41754003,No supported seasonality,Homogeneous,-0.6514096610068929
+Bretton Woods system,finance,395888,No supported seasonality,Homogeneous,-0.387788907717685
+Inflation,finance,38286,Annual,Homogeneous,-0.8486550706549502
+Stock market,finance,52328,No supported seasonality,Homogeneous,-0.47787608699596185
+United States,geography,3434750,No supported seasonality,Homogeneous,-4.991222118703956
+India,geography,14533,No supported seasonality,Homogeneous,-8.166237982273454
+United Kingdom,geography,31717,Weekly,Homogeneous,-2.1837885175587446
+Israel,geography,9282173,No supported seasonality,Homogeneous,-2.2084383710479094
+Australia,geography,4689264,No supported seasonality,Homogeneous,-1.6900943693321233
+Russia,geography,25391,Annual,Homogeneous,-2.3024885031605655
+China,geography,5405,No supported seasonality,Homogeneous,-4.896272361207258
+Japan,geography,15573,No supported seasonality,Homogeneous,-1.4916164690877591
+Iran,geography,14653,No supported seasonality,Homogeneous,-2.807534538460564
+New York City,geography,645042,Annual,Homogeneous,-2.339661080733422
+Singapore,geography,27318,No supported seasonality,Homogeneous,-1.1792741691399737
+Canada,geography,5042916,No supported seasonality,Homogeneous,-1.8754491199549954
+Turkey,geography,11125639,No supported seasonality,Homogeneous,-2.561128460957677
+Germany,geography,11867,No supported seasonality,Homogeneous,-1.7281781028690804
+Taiwan,geography,25734,No supported seasonality,Homogeneous,-1.2862587057928059
+France,geography,5843419,Annual,Homogeneous,-1.5135919142950651
+Philippines,geography,23440,No supported seasonality,Homogeneous,-1.5757239829594545
+Indonesia,geography,14579,No supported seasonality,Homogeneous,-2.803007900180057
+Netherlands,geography,21148,No supported seasonality,Homogeneous,-1.44291443830087
+United Arab Emirates,geography,69328,No supported seasonality,Homogeneous,-1.1986426245339137
+0,mathematics,34513,Annual,Homogeneous,-0.5913815326704771
+Fibonacci sequence,mathematics,10918,No supported seasonality,Homogeneous,-0.9204971769619161
+Pi,mathematics,23601,No supported seasonality,Homogeneous,-1.4981745963866662
+Normal distribution,mathematics,21462,No supported seasonality,Homogeneous,-1.4370316311478042
+Standard deviation,mathematics,27590,No supported seasonality,Homogeneous,-0.4496936766509867
+Mathematics,mathematics,18831,No supported seasonality,Homogeneous,-1.6292393986980276
+Prime number,mathematics,23666,Annual,Homogeneous,-0.8270897342952188
+E (mathematical constant),mathematics,9633,No supported seasonality,Homogeneous,-0.9418485796307232
+Golden ratio,mathematics,12386,No supported seasonality,Homogeneous,-1.4869463342200908
+Bayes' theorem,mathematics,49569,Annual,Homogeneous,-0.8766477707891914
+Poisson distribution,mathematics,23009144,No supported seasonality,Homogeneous,-0.3134633016982216
+Fourier transform,mathematics,52247,No supported seasonality,Homogeneous,-0.8947398840149814
+Pythagorean theorem,mathematics,26513034,Weekly,Homogeneous,-0.5446755830268388
+Calculus,mathematics,5176,No supported seasonality,Homogeneous,-0.9638091648127225
+Game theory,mathematics,11924,No supported seasonality,Homogeneous,-1.2864560236505833
+Exponential distribution,mathematics,45906,No supported seasonality,Homogeneous,-0.26189528830410064
+Matrix (mathematics),mathematics,20556859,No supported seasonality,Homogeneous,-0.6398175411666727
+Eigenvalues and eigenvectors,mathematics,2161429,Within-month,Homogeneous,-0.5820272679160029
+Riemann hypothesis,mathematics,19344125,No supported seasonality,Homogeneous,-7.886982891223197
+Monte Carlo method,mathematics,56098,No supported seasonality,Homogeneous,-0.5496173547206398
+Lok Sabha,politics,275456,No supported seasonality,Homogeneous,-1.7241498172676655
+President of the United States,politics,24113,No supported seasonality,Homogeneous,-0.6895289159221523
+Republican Party (United States),politics,32070,No supported seasonality,Homogeneous,-5.389230759779677
+Democratic Party (United States),politics,5043544,Annual,Homogeneous,-2.428810367416452
+NATO,politics,21133,No supported seasonality,Homogeneous,-0.7762812584043082
+United States Electoral College,politics,85533,Annual,Homogeneous,-0.8469100103907
+European Union,politics,9317,No supported seasonality,Homogeneous,-1.5612259674732791
+United States House of Representatives,politics,19468510,No supported seasonality,Homogeneous,-1.366178275879566
+United Nations,politics,31769,No supported seasonality,Homogeneous,-0.8464152185856284
+Prime Minister of the United Kingdom,politics,24150,No supported seasonality,Homogeneous,-1.3830429469687953
+Labour Party (UK),politics,19279158,No supported seasonality,Homogeneous,-1.3858122788972191
+United States Senate,politics,24909346,No supported seasonality,Homogeneous,-0.6834135050721395
+Rajya Sabha,politics,232210,No supported seasonality,Homogeneous,-3.3417324476406645
+Prime Minister of India,politics,24452,Annual,Homogeneous,-0.6535928737739929
+Conservative Party (UK),politics,32113,Annual,Homogeneous,-1.1497952338774464
+Supreme Court of the United States,politics,31737,No supported seasonality,Homogeneous,-1.0147892371600453
+G7,politics,1196634,Annual,Homogeneous,-0.9431083570982122
+Vice President of the United States,politics,32759,No supported seasonality,Homogeneous,-0.6932599047171257
+United States Congress,politics,31756,Within-month,Homogeneous,-1.6956891899859723
+G20,politics,2206608,Annual,Homogeneous,-1.1518320200612835
+Earth,science,9228,No supported seasonality,Homogeneous,-1.8207264125454437
+Periodic table,science,23053,Annual,Homogeneous,-0.7854319834878695
+Sun,science,26751,No supported seasonality,Homogeneous,-1.0209917002713194
+Moon,science,19331,No supported seasonality,Homogeneous,-2.4588886908794203
+Black hole,science,4650,Combined,Homogeneous,-4.812677289717225
+Solar System,science,26903,No supported seasonality,Homogeneous,-1.1654798589469115
+Jupiter,science,38930,No supported seasonality,Homogeneous,-0.8919413656761301
+Apollo 11,science,662,No supported seasonality,Homogeneous,-0.9357592393316665
+International Space Station,science,15043,No supported seasonality,Homogeneous,-2.970518092716262
+Mars,science,14640471,Annual,Homogeneous,-0.8837724480318969
+Dinosaur,science,8311,No supported seasonality,Homogeneous,-0.7903880924096637
+Venus,science,32745,No supported seasonality,Homogeneous,-1.1839917923564975
+Water,science,33306,Annual,Homogeneous,-0.6504943244438087
+Milky Way,science,2589714,No supported seasonality,Homogeneous,-0.9824987659896267
+Saturn,science,44474,No supported seasonality,Homogeneous,-0.6858844073650431
+Pluto,science,44469,No supported seasonality,Homogeneous,-0.7842936385031597
+Quantum mechanics,science,25202,Annual,Homogeneous,-0.6011584406094964
+Voyager 1,science,32781,No supported seasonality,Homogeneous,-1.7809902539091549
+NASA,science,18426568,No supported seasonality,Homogeneous,-0.8825889248244464
+Big Bang,science,4116,No supported seasonality,Homogeneous,-0.8861227231304726
+Indian Premier League,sports,13260340,No supported seasonality,Homogeneous,-2.129733137553519
+Premier League,sports,11250,No supported seasonality,Homogeneous,-1.7496863768549666
+UEFA Champions League,sports,44220,No supported seasonality,Homogeneous,-0.8701632544955002
+UEFA European Championship,sports,249510,Within-month,Homogeneous,-1.151909103983995
+FIFA World Cup,sports,11370,No supported seasonality,Homogeneous,-3.235716712364623
+Olympic Games,sports,22576,No supported seasonality,Homogeneous,-0.5673805654979089
+Super Bowl,sports,27718,Annual,Homogeneous,-1.7957421213567608
+National Basketball Association,sports,22093,No supported seasonality,Homogeneous,-1.2506172350836728
+Copa América,sports,250675,No supported seasonality,Homogeneous,-0.3907248993958605
+Australian Open,sports,97851,Combined,Homogeneous,-0.8036233318617927
+La Liga,sports,37981,Annual,Homogeneous,-1.3615422793731007
+Formula One,sports,10854,Combined,Homogeneous,-1.7154755638714825
+National Football League,sports,21211,Annual,Homogeneous,-1.1842834223963654
+Association football,sports,10568,No supported seasonality,Homogeneous,-0.9549953061624975
+Bundesliga,sports,686142,Annual,Homogeneous,-0.8689380329590908
+Summer Olympic Games,sports,27566,No supported seasonality,Homogeneous,-0.8579695649591521
+Chess,sports,5134,No supported seasonality,Homogeneous,-1.86284617035665
+Cricket,sports,25675557,No supported seasonality,Homogeneous,-0.4557500606983642
+Serie A,sports,15496,Combined,Homogeneous,-0.9684595995136037
+Ultimate Fighting Championship,sports,169660,Weekly,Homogeneous,-1.4788774873169235
+YouTube,technology,3524766,No supported seasonality,Homogeneous,-1.5229419999697027
+Wikipedia,technology,5043734,No supported seasonality,Homogeneous,-1.4253307156488026
+Artificial intelligence,technology,1164,Combined,Homogeneous,-2.3602388983457203
+World Wide Web,technology,33139,Annual,Homogeneous,-1.2673950316167562
+C (programming language),technology,6021,No supported seasonality,Homogeneous,-1.0948646966483735
+GitHub,technology,18545292,No supported seasonality,Homogeneous,-1.0120411757440437
+Computer,technology,7878457,No supported seasonality,Homogeneous,-0.5203278027731724
+MacOS,technology,20640,No supported seasonality,Homogeneous,-0.7545724953984436
+Android (operating system),technology,12610483,No supported seasonality,Homogeneous,-1.0942651213945505
+Python (programming language),technology,23862,No supported seasonality,Homogeneous,-1.4875607724085473
+IPhone,technology,8841749,No supported seasonality,Homogeneous,-0.8906185400160052
+Internet,technology,14539,Annual,Homogeneous,-0.5738562538184387
+Microsoft Windows,technology,18890,No supported seasonality,Homogeneous,-0.796074707387645
+Google Search,technology,12431,No supported seasonality,Homogeneous,-1.0918654411034985
+HTML,technology,13191,No supported seasonality,Homogeneous,-0.6522416867422367
+Machine learning,technology,233488,No supported seasonality,Homogeneous,-1.0366297280899475
+Operating system,technology,22194,No supported seasonality,Homogeneous,-0.40265226153762257
+Linux,technology,6097297,Annual,Homogeneous,-1.364461688745563
+Wi-Fi,technology,63973,No supported seasonality,Homogeneous,-0.6415694914994926
+Java (programming language),technology,15881,No supported seasonality,Homogeneous,-0.462012690304994

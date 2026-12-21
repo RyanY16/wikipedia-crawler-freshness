@@ -1,0 +1,1 @@
+{"request": ["https://wikimedia.org/api/rest_v1/metrics/edits/per-page/en.wikipedia.org/Depository_bank/all-editor-types/daily/20220101/20251231", null], "response": {"items": [{"project": "en.wikipedia", "editor-type": "all-editor-types", "page-title": "Depository_bank", "granularity": "daily", "results": [{"timestamp": "2022-05-26T00:00:00.000Z", "edits": 2}]}]}}

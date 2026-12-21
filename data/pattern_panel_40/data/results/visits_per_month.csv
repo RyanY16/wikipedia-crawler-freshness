@@ -1,0 +1,617 @@
+pattern,budget_per_page,policy,month,crawls
+Annual,167,Annual,2026-01,625
+Annual,167,Annual,2026-02,584
+Annual,167,Annual,2026-03,629
+Annual,167,Annual,2026-04,582
+Annual,167,Annual,2026-05,599
+Annual,167,Annual,2026-06,565
+Annual,167,Annual,2026-07,588
+Annual,167,Annual,2026-08,612
+Annual,167,Annual,2026-09,587
+Annual,167,Annual,2026-10,668
+Annual,167,Annual,2026-11,641
+Annual,167,Homogeneous,2026-01,578
+Annual,167,Homogeneous,2026-02,546
+Annual,167,Homogeneous,2026-03,607
+Annual,167,Homogeneous,2026-04,568
+Annual,167,Homogeneous,2026-05,609
+Annual,167,Homogeneous,2026-06,619
+Annual,167,Homogeneous,2026-07,639
+Annual,167,Homogeneous,2026-08,630
+Annual,167,Homogeneous,2026-09,628
+Annual,167,Homogeneous,2026-10,653
+Annual,167,Homogeneous,2026-11,603
+Annual,167,Periodic uniform,2026-01,618
+Annual,167,Periodic uniform,2026-02,560
+Annual,167,Periodic uniform,2026-03,622
+Annual,167,Periodic uniform,2026-04,600
+Annual,167,Periodic uniform,2026-05,618
+Annual,167,Periodic uniform,2026-06,600
+Annual,167,Periodic uniform,2026-07,622
+Annual,167,Periodic uniform,2026-08,618
+Annual,167,Periodic uniform,2026-09,600
+Annual,167,Periodic uniform,2026-10,622
+Annual,167,Periodic uniform,2026-11,600
+Annual,167,Selected calendar,2026-01,634
+Annual,167,Selected calendar,2026-02,590
+Annual,167,Selected calendar,2026-03,624
+Annual,167,Selected calendar,2026-04,576
+Annual,167,Selected calendar,2026-05,601
+Annual,167,Selected calendar,2026-06,569
+Annual,167,Selected calendar,2026-07,584
+Annual,167,Selected calendar,2026-08,606
+Annual,167,Selected calendar,2026-09,585
+Annual,167,Selected calendar,2026-10,666
+Annual,167,Selected calendar,2026-11,645
+Annual,167,Trend only,2026-01,581
+Annual,167,Trend only,2026-02,562
+Annual,167,Trend only,2026-03,636
+Annual,167,Trend only,2026-04,606
+Annual,167,Trend only,2026-05,634
+Annual,167,Trend only,2026-06,610
+Annual,167,Trend only,2026-07,627
+Annual,167,Trend only,2026-08,623
+Annual,167,Trend only,2026-09,601
+Annual,167,Trend only,2026-10,601
+Annual,167,Trend only,2026-11,599
+Annual,167,Weekly,2026-01,618
+Annual,167,Weekly,2026-02,568
+Annual,167,Weekly,2026-03,630
+Annual,167,Weekly,2026-04,604
+Annual,167,Weekly,2026-05,620
+Annual,167,Weekly,2026-06,607
+Annual,167,Weekly,2026-07,621
+Annual,167,Weekly,2026-08,620
+Annual,167,Weekly,2026-09,598
+Annual,167,Weekly,2026-10,613
+Annual,167,Weekly,2026-11,581
+Annual,167,Within-month,2026-01,600
+Annual,167,Within-month,2026-02,571
+Annual,167,Within-month,2026-03,625
+Annual,167,Within-month,2026-04,613
+Annual,167,Within-month,2026-05,624
+Annual,167,Within-month,2026-06,617
+Annual,167,Within-month,2026-07,623
+Annual,167,Within-month,2026-08,621
+Annual,167,Within-month,2026-09,596
+Annual,167,Within-month,2026-10,613
+Annual,167,Within-month,2026-11,577
+Annual,334,Annual,2026-01,1310
+Annual,334,Annual,2026-02,1158
+Annual,334,Annual,2026-03,1234
+Annual,334,Annual,2026-04,1193
+Annual,334,Annual,2026-05,1205
+Annual,334,Annual,2026-06,1103
+Annual,334,Annual,2026-07,1169
+Annual,334,Annual,2026-08,1205
+Annual,334,Annual,2026-09,1194
+Annual,334,Annual,2026-10,1326
+Annual,334,Annual,2026-11,1263
+Annual,334,Homogeneous,2026-01,1194
+Annual,334,Homogeneous,2026-02,1102
+Annual,334,Homogeneous,2026-03,1223
+Annual,334,Homogeneous,2026-04,1177
+Annual,334,Homogeneous,2026-05,1237
+Annual,334,Homogeneous,2026-06,1220
+Annual,334,Homogeneous,2026-07,1267
+Annual,334,Homogeneous,2026-08,1269
+Annual,334,Homogeneous,2026-09,1217
+Annual,334,Homogeneous,2026-10,1259
+Annual,334,Homogeneous,2026-11,1195
+Annual,334,Periodic uniform,2026-01,1240
+Annual,334,Periodic uniform,2026-02,1120
+Annual,334,Periodic uniform,2026-03,1240
+Annual,334,Periodic uniform,2026-04,1200
+Annual,334,Periodic uniform,2026-05,1240
+Annual,334,Periodic uniform,2026-06,1200
+Annual,334,Periodic uniform,2026-07,1240
+Annual,334,Periodic uniform,2026-08,1240
+Annual,334,Periodic uniform,2026-09,1200
+Annual,334,Periodic uniform,2026-10,1240
+Annual,334,Periodic uniform,2026-11,1200
+Annual,334,Selected calendar,2026-01,1306
+Annual,334,Selected calendar,2026-02,1157
+Annual,334,Selected calendar,2026-03,1238
+Annual,334,Selected calendar,2026-04,1181
+Annual,334,Selected calendar,2026-05,1213
+Annual,334,Selected calendar,2026-06,1106
+Annual,334,Selected calendar,2026-07,1163
+Annual,334,Selected calendar,2026-08,1201
+Annual,334,Selected calendar,2026-09,1196
+Annual,334,Selected calendar,2026-10,1327
+Annual,334,Selected calendar,2026-11,1272
+Annual,334,Trend only,2026-01,1203
+Annual,334,Trend only,2026-02,1117
+Annual,334,Trend only,2026-03,1257
+Annual,334,Trend only,2026-04,1221
+Annual,334,Trend only,2026-05,1230
+Annual,334,Trend only,2026-06,1183
+Annual,334,Trend only,2026-07,1230
+Annual,334,Trend only,2026-08,1247
+Annual,334,Trend only,2026-09,1220
+Annual,334,Trend only,2026-10,1237
+Annual,334,Trend only,2026-11,1215
+Annual,334,Weekly,2026-01,1252
+Annual,334,Weekly,2026-02,1130
+Annual,334,Weekly,2026-03,1254
+Annual,334,Weekly,2026-04,1206
+Annual,334,Weekly,2026-05,1248
+Annual,334,Weekly,2026-06,1207
+Annual,334,Weekly,2026-07,1237
+Annual,334,Weekly,2026-08,1218
+Annual,334,Weekly,2026-09,1197
+Annual,334,Weekly,2026-10,1234
+Annual,334,Weekly,2026-11,1177
+Annual,334,Within-month,2026-01,1198
+Annual,334,Within-month,2026-02,1128
+Annual,334,Within-month,2026-03,1250
+Annual,334,Within-month,2026-04,1223
+Annual,334,Within-month,2026-05,1242
+Annual,334,Within-month,2026-06,1210
+Annual,334,Within-month,2026-07,1246
+Annual,334,Within-month,2026-08,1238
+Annual,334,Within-month,2026-09,1198
+Annual,334,Within-month,2026-10,1239
+Annual,334,Within-month,2026-11,1188
+No supported seasonality,167,Annual,2026-01,607
+No supported seasonality,167,Annual,2026-02,550
+No supported seasonality,167,Annual,2026-03,615
+No supported seasonality,167,Annual,2026-04,624
+No supported seasonality,167,Annual,2026-05,647
+No supported seasonality,167,Annual,2026-06,590
+No supported seasonality,167,Annual,2026-07,619
+No supported seasonality,167,Annual,2026-08,595
+No supported seasonality,167,Annual,2026-09,583
+No supported seasonality,167,Annual,2026-10,655
+No supported seasonality,167,Annual,2026-11,595
+No supported seasonality,167,Homogeneous,2026-01,586
+No supported seasonality,167,Homogeneous,2026-02,554
+No supported seasonality,167,Homogeneous,2026-03,616
+No supported seasonality,167,Homogeneous,2026-04,586
+No supported seasonality,167,Homogeneous,2026-05,628
+No supported seasonality,167,Homogeneous,2026-06,625
+No supported seasonality,167,Homogeneous,2026-07,642
+No supported seasonality,167,Homogeneous,2026-08,619
+No supported seasonality,167,Homogeneous,2026-09,604
+No supported seasonality,167,Homogeneous,2026-10,629
+No supported seasonality,167,Homogeneous,2026-11,591
+No supported seasonality,167,Periodic uniform,2026-01,618
+No supported seasonality,167,Periodic uniform,2026-02,560
+No supported seasonality,167,Periodic uniform,2026-03,622
+No supported seasonality,167,Periodic uniform,2026-04,600
+No supported seasonality,167,Periodic uniform,2026-05,618
+No supported seasonality,167,Periodic uniform,2026-06,600
+No supported seasonality,167,Periodic uniform,2026-07,622
+No supported seasonality,167,Periodic uniform,2026-08,618
+No supported seasonality,167,Periodic uniform,2026-09,600
+No supported seasonality,167,Periodic uniform,2026-10,622
+No supported seasonality,167,Periodic uniform,2026-11,600
+No supported seasonality,167,Selected calendar,2026-01,622
+No supported seasonality,167,Selected calendar,2026-02,569
+No supported seasonality,167,Selected calendar,2026-03,640
+No supported seasonality,167,Selected calendar,2026-04,603
+No supported seasonality,167,Selected calendar,2026-05,624
+No supported seasonality,167,Selected calendar,2026-06,606
+No supported seasonality,167,Selected calendar,2026-07,628
+No supported seasonality,167,Selected calendar,2026-08,620
+No supported seasonality,167,Selected calendar,2026-09,600
+No supported seasonality,167,Selected calendar,2026-10,614
+No supported seasonality,167,Selected calendar,2026-11,554
+No supported seasonality,167,Trend only,2026-01,622
+No supported seasonality,167,Trend only,2026-02,569
+No supported seasonality,167,Trend only,2026-03,640
+No supported seasonality,167,Trend only,2026-04,603
+No supported seasonality,167,Trend only,2026-05,624
+No supported seasonality,167,Trend only,2026-06,606
+No supported seasonality,167,Trend only,2026-07,628
+No supported seasonality,167,Trend only,2026-08,620
+No supported seasonality,167,Trend only,2026-09,600
+No supported seasonality,167,Trend only,2026-10,614
+No supported seasonality,167,Trend only,2026-11,554
+No supported seasonality,167,Weekly,2026-01,617
+No supported seasonality,167,Weekly,2026-02,564
+No supported seasonality,167,Weekly,2026-03,630
+No supported seasonality,167,Weekly,2026-04,607
+No supported seasonality,167,Weekly,2026-05,622
+No supported seasonality,167,Weekly,2026-06,602
+No supported seasonality,167,Weekly,2026-07,614
+No supported seasonality,167,Weekly,2026-08,620
+No supported seasonality,167,Weekly,2026-09,598
+No supported seasonality,167,Weekly,2026-10,614
+No supported seasonality,167,Weekly,2026-11,592
+No supported seasonality,167,Within-month,2026-01,613
+No supported seasonality,167,Within-month,2026-02,546
+No supported seasonality,167,Within-month,2026-03,634
+No supported seasonality,167,Within-month,2026-04,611
+No supported seasonality,167,Within-month,2026-05,635
+No supported seasonality,167,Within-month,2026-06,599
+No supported seasonality,167,Within-month,2026-07,625
+No supported seasonality,167,Within-month,2026-08,620
+No supported seasonality,167,Within-month,2026-09,593
+No supported seasonality,167,Within-month,2026-10,623
+No supported seasonality,167,Within-month,2026-11,581
+No supported seasonality,334,Annual,2026-01,1267
+No supported seasonality,334,Annual,2026-02,1142
+No supported seasonality,334,Annual,2026-03,1251
+No supported seasonality,334,Annual,2026-04,1195
+No supported seasonality,334,Annual,2026-05,1241
+No supported seasonality,334,Annual,2026-06,1202
+No supported seasonality,334,Annual,2026-07,1234
+No supported seasonality,334,Annual,2026-08,1226
+No supported seasonality,334,Annual,2026-09,1191
+No supported seasonality,334,Annual,2026-10,1248
+No supported seasonality,334,Annual,2026-11,1163
+No supported seasonality,334,Homogeneous,2026-01,1198
+No supported seasonality,334,Homogeneous,2026-02,1117
+No supported seasonality,334,Homogeneous,2026-03,1224
+No supported seasonality,334,Homogeneous,2026-04,1189
+No supported seasonality,334,Homogeneous,2026-05,1236
+No supported seasonality,334,Homogeneous,2026-06,1194
+No supported seasonality,334,Homogeneous,2026-07,1252
+No supported seasonality,334,Homogeneous,2026-08,1247
+No supported seasonality,334,Homogeneous,2026-09,1228
+No supported seasonality,334,Homogeneous,2026-10,1261
+No supported seasonality,334,Homogeneous,2026-11,1214
+No supported seasonality,334,Periodic uniform,2026-01,1240
+No supported seasonality,334,Periodic uniform,2026-02,1120
+No supported seasonality,334,Periodic uniform,2026-03,1240
+No supported seasonality,334,Periodic uniform,2026-04,1200
+No supported seasonality,334,Periodic uniform,2026-05,1240
+No supported seasonality,334,Periodic uniform,2026-06,1200
+No supported seasonality,334,Periodic uniform,2026-07,1240
+No supported seasonality,334,Periodic uniform,2026-08,1240
+No supported seasonality,334,Periodic uniform,2026-09,1200
+No supported seasonality,334,Periodic uniform,2026-10,1240
+No supported seasonality,334,Periodic uniform,2026-11,1200
+No supported seasonality,334,Selected calendar,2026-01,1266
+No supported seasonality,334,Selected calendar,2026-02,1128
+No supported seasonality,334,Selected calendar,2026-03,1267
+No supported seasonality,334,Selected calendar,2026-04,1222
+No supported seasonality,334,Selected calendar,2026-05,1264
+No supported seasonality,334,Selected calendar,2026-06,1215
+No supported seasonality,334,Selected calendar,2026-07,1238
+No supported seasonality,334,Selected calendar,2026-08,1236
+No supported seasonality,334,Selected calendar,2026-09,1189
+No supported seasonality,334,Selected calendar,2026-10,1195
+No supported seasonality,334,Selected calendar,2026-11,1140
+No supported seasonality,334,Trend only,2026-01,1266
+No supported seasonality,334,Trend only,2026-02,1128
+No supported seasonality,334,Trend only,2026-03,1267
+No supported seasonality,334,Trend only,2026-04,1222
+No supported seasonality,334,Trend only,2026-05,1264
+No supported seasonality,334,Trend only,2026-06,1215
+No supported seasonality,334,Trend only,2026-07,1238
+No supported seasonality,334,Trend only,2026-08,1236
+No supported seasonality,334,Trend only,2026-09,1189
+No supported seasonality,334,Trend only,2026-10,1195
+No supported seasonality,334,Trend only,2026-11,1140
+No supported seasonality,334,Weekly,2026-01,1219
+No supported seasonality,334,Weekly,2026-02,1120
+No supported seasonality,334,Weekly,2026-03,1251
+No supported seasonality,334,Weekly,2026-04,1217
+No supported seasonality,334,Weekly,2026-05,1253
+No supported seasonality,334,Weekly,2026-06,1215
+No supported seasonality,334,Weekly,2026-07,1247
+No supported seasonality,334,Weekly,2026-08,1235
+No supported seasonality,334,Weekly,2026-09,1195
+No supported seasonality,334,Weekly,2026-10,1231
+No supported seasonality,334,Weekly,2026-11,1177
+No supported seasonality,334,Within-month,2026-01,1285
+No supported seasonality,334,Within-month,2026-02,1110
+No supported seasonality,334,Within-month,2026-03,1255
+No supported seasonality,334,Within-month,2026-04,1198
+No supported seasonality,334,Within-month,2026-05,1248
+No supported seasonality,334,Within-month,2026-06,1192
+No supported seasonality,334,Within-month,2026-07,1237
+No supported seasonality,334,Within-month,2026-08,1234
+No supported seasonality,334,Within-month,2026-09,1183
+No supported seasonality,334,Within-month,2026-10,1233
+No supported seasonality,334,Within-month,2026-11,1185
+Weekly,167,Annual,2026-01,622
+Weekly,167,Annual,2026-02,585
+Weekly,167,Annual,2026-03,631
+Weekly,167,Annual,2026-04,615
+Weekly,167,Annual,2026-05,628
+Weekly,167,Annual,2026-06,606
+Weekly,167,Annual,2026-07,610
+Weekly,167,Annual,2026-08,603
+Weekly,167,Annual,2026-09,557
+Weekly,167,Annual,2026-10,607
+Weekly,167,Annual,2026-11,616
+Weekly,167,Homogeneous,2026-01,602
+Weekly,167,Homogeneous,2026-02,568
+Weekly,167,Homogeneous,2026-03,629
+Weekly,167,Homogeneous,2026-04,594
+Weekly,167,Homogeneous,2026-05,623
+Weekly,167,Homogeneous,2026-06,600
+Weekly,167,Homogeneous,2026-07,624
+Weekly,167,Homogeneous,2026-08,612
+Weekly,167,Homogeneous,2026-09,616
+Weekly,167,Homogeneous,2026-10,629
+Weekly,167,Homogeneous,2026-11,583
+Weekly,167,Periodic uniform,2026-01,618
+Weekly,167,Periodic uniform,2026-02,560
+Weekly,167,Periodic uniform,2026-03,622
+Weekly,167,Periodic uniform,2026-04,600
+Weekly,167,Periodic uniform,2026-05,618
+Weekly,167,Periodic uniform,2026-06,600
+Weekly,167,Periodic uniform,2026-07,622
+Weekly,167,Periodic uniform,2026-08,618
+Weekly,167,Periodic uniform,2026-09,600
+Weekly,167,Periodic uniform,2026-10,622
+Weekly,167,Periodic uniform,2026-11,600
+Weekly,167,Selected calendar,2026-01,609
+Weekly,167,Selected calendar,2026-02,564
+Weekly,167,Selected calendar,2026-03,623
+Weekly,167,Selected calendar,2026-04,608
+Weekly,167,Selected calendar,2026-05,621
+Weekly,167,Selected calendar,2026-06,610
+Weekly,167,Selected calendar,2026-07,627
+Weekly,167,Selected calendar,2026-08,616
+Weekly,167,Selected calendar,2026-09,603
+Weekly,167,Selected calendar,2026-10,619
+Weekly,167,Selected calendar,2026-11,580
+Weekly,167,Trend only,2026-01,590
+Weekly,167,Trend only,2026-02,549
+Weekly,167,Trend only,2026-03,621
+Weekly,167,Trend only,2026-04,601
+Weekly,167,Trend only,2026-05,632
+Weekly,167,Trend only,2026-06,602
+Weekly,167,Trend only,2026-07,622
+Weekly,167,Trend only,2026-08,636
+Weekly,167,Trend only,2026-09,605
+Weekly,167,Trend only,2026-10,629
+Weekly,167,Trend only,2026-11,593
+Weekly,167,Weekly,2026-01,609
+Weekly,167,Weekly,2026-02,564
+Weekly,167,Weekly,2026-03,623
+Weekly,167,Weekly,2026-04,608
+Weekly,167,Weekly,2026-05,621
+Weekly,167,Weekly,2026-06,610
+Weekly,167,Weekly,2026-07,627
+Weekly,167,Weekly,2026-08,616
+Weekly,167,Weekly,2026-09,603
+Weekly,167,Weekly,2026-10,619
+Weekly,167,Weekly,2026-11,580
+Weekly,167,Within-month,2026-01,597
+Weekly,167,Within-month,2026-02,541
+Weekly,167,Within-month,2026-03,627
+Weekly,167,Within-month,2026-04,600
+Weekly,167,Within-month,2026-05,625
+Weekly,167,Within-month,2026-06,599
+Weekly,167,Within-month,2026-07,633
+Weekly,167,Within-month,2026-08,634
+Weekly,167,Within-month,2026-09,603
+Weekly,167,Within-month,2026-10,627
+Weekly,167,Within-month,2026-11,594
+Weekly,334,Annual,2026-01,1238
+Weekly,334,Annual,2026-02,1142
+Weekly,334,Annual,2026-03,1247
+Weekly,334,Annual,2026-04,1176
+Weekly,334,Annual,2026-05,1199
+Weekly,334,Annual,2026-06,1202
+Weekly,334,Annual,2026-07,1252
+Weekly,334,Annual,2026-08,1224
+Weekly,334,Annual,2026-09,1143
+Weekly,334,Annual,2026-10,1255
+Weekly,334,Annual,2026-11,1282
+Weekly,334,Homogeneous,2026-01,1238
+Weekly,334,Homogeneous,2026-02,1142
+Weekly,334,Homogeneous,2026-03,1256
+Weekly,334,Homogeneous,2026-04,1232
+Weekly,334,Homogeneous,2026-05,1234
+Weekly,334,Homogeneous,2026-06,1174
+Weekly,334,Homogeneous,2026-07,1208
+Weekly,334,Homogeneous,2026-08,1238
+Weekly,334,Homogeneous,2026-09,1220
+Weekly,334,Homogeneous,2026-10,1243
+Weekly,334,Homogeneous,2026-11,1175
+Weekly,334,Periodic uniform,2026-01,1240
+Weekly,334,Periodic uniform,2026-02,1120
+Weekly,334,Periodic uniform,2026-03,1240
+Weekly,334,Periodic uniform,2026-04,1200
+Weekly,334,Periodic uniform,2026-05,1240
+Weekly,334,Periodic uniform,2026-06,1200
+Weekly,334,Periodic uniform,2026-07,1240
+Weekly,334,Periodic uniform,2026-08,1240
+Weekly,334,Periodic uniform,2026-09,1200
+Weekly,334,Periodic uniform,2026-10,1240
+Weekly,334,Periodic uniform,2026-11,1200
+Weekly,334,Selected calendar,2026-01,1206
+Weekly,334,Selected calendar,2026-02,1117
+Weekly,334,Selected calendar,2026-03,1243
+Weekly,334,Selected calendar,2026-04,1204
+Weekly,334,Selected calendar,2026-05,1245
+Weekly,334,Selected calendar,2026-06,1216
+Weekly,334,Selected calendar,2026-07,1252
+Weekly,334,Selected calendar,2026-08,1238
+Weekly,334,Selected calendar,2026-09,1211
+Weekly,334,Selected calendar,2026-10,1238
+Weekly,334,Selected calendar,2026-11,1190
+Weekly,334,Trend only,2026-01,1216
+Weekly,334,Trend only,2026-02,1087
+Weekly,334,Trend only,2026-03,1252
+Weekly,334,Trend only,2026-04,1216
+Weekly,334,Trend only,2026-05,1254
+Weekly,334,Trend only,2026-06,1212
+Weekly,334,Trend only,2026-07,1259
+Weekly,334,Trend only,2026-08,1257
+Weekly,334,Trend only,2026-09,1193
+Weekly,334,Trend only,2026-10,1238
+Weekly,334,Trend only,2026-11,1176
+Weekly,334,Weekly,2026-01,1206
+Weekly,334,Weekly,2026-02,1117
+Weekly,334,Weekly,2026-03,1243
+Weekly,334,Weekly,2026-04,1204
+Weekly,334,Weekly,2026-05,1245
+Weekly,334,Weekly,2026-06,1216
+Weekly,334,Weekly,2026-07,1252
+Weekly,334,Weekly,2026-08,1238
+Weekly,334,Weekly,2026-09,1211
+Weekly,334,Weekly,2026-10,1238
+Weekly,334,Weekly,2026-11,1190
+Weekly,334,Within-month,2026-01,1247
+Weekly,334,Within-month,2026-02,1119
+Weekly,334,Within-month,2026-03,1246
+Weekly,334,Within-month,2026-04,1203
+Weekly,334,Within-month,2026-05,1246
+Weekly,334,Within-month,2026-06,1203
+Weekly,334,Within-month,2026-07,1246
+Weekly,334,Within-month,2026-08,1235
+Weekly,334,Within-month,2026-09,1191
+Weekly,334,Within-month,2026-10,1234
+Weekly,334,Within-month,2026-11,1190
+Within-month,167,Annual,2026-01,583
+Within-month,167,Annual,2026-02,558
+Within-month,167,Annual,2026-03,629
+Within-month,167,Annual,2026-04,644
+Within-month,167,Annual,2026-05,653
+Within-month,167,Annual,2026-06,630
+Within-month,167,Annual,2026-07,615
+Within-month,167,Annual,2026-08,624
+Within-month,167,Annual,2026-09,592
+Within-month,167,Annual,2026-10,588
+Within-month,167,Annual,2026-11,564
+Within-month,167,Homogeneous,2026-01,602
+Within-month,167,Homogeneous,2026-02,566
+Within-month,167,Homogeneous,2026-03,626
+Within-month,167,Homogeneous,2026-04,593
+Within-month,167,Homogeneous,2026-05,644
+Within-month,167,Homogeneous,2026-06,633
+Within-month,167,Homogeneous,2026-07,641
+Within-month,167,Homogeneous,2026-08,628
+Within-month,167,Homogeneous,2026-09,585
+Within-month,167,Homogeneous,2026-10,600
+Within-month,167,Homogeneous,2026-11,562
+Within-month,167,Periodic uniform,2026-01,618
+Within-month,167,Periodic uniform,2026-02,560
+Within-month,167,Periodic uniform,2026-03,622
+Within-month,167,Periodic uniform,2026-04,600
+Within-month,167,Periodic uniform,2026-05,618
+Within-month,167,Periodic uniform,2026-06,600
+Within-month,167,Periodic uniform,2026-07,622
+Within-month,167,Periodic uniform,2026-08,618
+Within-month,167,Periodic uniform,2026-09,600
+Within-month,167,Periodic uniform,2026-10,622
+Within-month,167,Periodic uniform,2026-11,600
+Within-month,167,Selected calendar,2026-01,603
+Within-month,167,Selected calendar,2026-02,556
+Within-month,167,Selected calendar,2026-03,625
+Within-month,167,Selected calendar,2026-04,597
+Within-month,167,Selected calendar,2026-05,629
+Within-month,167,Selected calendar,2026-06,597
+Within-month,167,Selected calendar,2026-07,632
+Within-month,167,Selected calendar,2026-08,629
+Within-month,167,Selected calendar,2026-09,590
+Within-month,167,Selected calendar,2026-10,633
+Within-month,167,Selected calendar,2026-11,589
+Within-month,167,Trend only,2026-01,591
+Within-month,167,Trend only,2026-02,566
+Within-month,167,Trend only,2026-03,636
+Within-month,167,Trend only,2026-04,599
+Within-month,167,Trend only,2026-05,612
+Within-month,167,Trend only,2026-06,597
+Within-month,167,Trend only,2026-07,623
+Within-month,167,Trend only,2026-08,628
+Within-month,167,Trend only,2026-09,612
+Within-month,167,Trend only,2026-10,625
+Within-month,167,Trend only,2026-11,591
+Within-month,167,Weekly,2026-01,605
+Within-month,167,Weekly,2026-02,567
+Within-month,167,Weekly,2026-03,634
+Within-month,167,Weekly,2026-04,612
+Within-month,167,Weekly,2026-05,623
+Within-month,167,Weekly,2026-06,599
+Within-month,167,Weekly,2026-07,623
+Within-month,167,Weekly,2026-08,620
+Within-month,167,Weekly,2026-09,598
+Within-month,167,Weekly,2026-10,620
+Within-month,167,Weekly,2026-11,579
+Within-month,167,Within-month,2026-01,603
+Within-month,167,Within-month,2026-02,556
+Within-month,167,Within-month,2026-03,625
+Within-month,167,Within-month,2026-04,597
+Within-month,167,Within-month,2026-05,629
+Within-month,167,Within-month,2026-06,597
+Within-month,167,Within-month,2026-07,632
+Within-month,167,Within-month,2026-08,629
+Within-month,167,Within-month,2026-09,590
+Within-month,167,Within-month,2026-10,633
+Within-month,167,Within-month,2026-11,589
+Within-month,334,Annual,2026-01,1146
+Within-month,334,Annual,2026-02,1083
+Within-month,334,Annual,2026-03,1231
+Within-month,334,Annual,2026-04,1246
+Within-month,334,Annual,2026-05,1241
+Within-month,334,Annual,2026-06,1207
+Within-month,334,Annual,2026-07,1252
+Within-month,334,Annual,2026-08,1259
+Within-month,334,Annual,2026-09,1268
+Within-month,334,Annual,2026-10,1232
+Within-month,334,Annual,2026-11,1195
+Within-month,334,Homogeneous,2026-01,1236
+Within-month,334,Homogeneous,2026-02,1143
+Within-month,334,Homogeneous,2026-03,1257
+Within-month,334,Homogeneous,2026-04,1216
+Within-month,334,Homogeneous,2026-05,1282
+Within-month,334,Homogeneous,2026-06,1246
+Within-month,334,Homogeneous,2026-07,1258
+Within-month,334,Homogeneous,2026-08,1217
+Within-month,334,Homogeneous,2026-09,1153
+Within-month,334,Homogeneous,2026-10,1197
+Within-month,334,Homogeneous,2026-11,1155
+Within-month,334,Periodic uniform,2026-01,1240
+Within-month,334,Periodic uniform,2026-02,1120
+Within-month,334,Periodic uniform,2026-03,1240
+Within-month,334,Periodic uniform,2026-04,1200
+Within-month,334,Periodic uniform,2026-05,1240
+Within-month,334,Periodic uniform,2026-06,1200
+Within-month,334,Periodic uniform,2026-07,1240
+Within-month,334,Periodic uniform,2026-08,1240
+Within-month,334,Periodic uniform,2026-09,1200
+Within-month,334,Periodic uniform,2026-10,1240
+Within-month,334,Periodic uniform,2026-11,1200
+Within-month,334,Selected calendar,2026-01,1223
+Within-month,334,Selected calendar,2026-02,1132
+Within-month,334,Selected calendar,2026-03,1242
+Within-month,334,Selected calendar,2026-04,1190
+Within-month,334,Selected calendar,2026-05,1236
+Within-month,334,Selected calendar,2026-06,1190
+Within-month,334,Selected calendar,2026-07,1253
+Within-month,334,Selected calendar,2026-08,1248
+Within-month,334,Selected calendar,2026-09,1195
+Within-month,334,Selected calendar,2026-10,1262
+Within-month,334,Selected calendar,2026-11,1189
+Within-month,334,Trend only,2026-01,1171
+Within-month,334,Trend only,2026-02,1102
+Within-month,334,Trend only,2026-03,1239
+Within-month,334,Trend only,2026-04,1185
+Within-month,334,Trend only,2026-05,1213
+Within-month,334,Trend only,2026-06,1190
+Within-month,334,Trend only,2026-07,1238
+Within-month,334,Trend only,2026-08,1257
+Within-month,334,Trend only,2026-09,1234
+Within-month,334,Trend only,2026-10,1280
+Within-month,334,Trend only,2026-11,1251
+Within-month,334,Weekly,2026-01,1202
+Within-month,334,Weekly,2026-02,1117
+Within-month,334,Weekly,2026-03,1251
+Within-month,334,Weekly,2026-04,1212
+Within-month,334,Weekly,2026-05,1247
+Within-month,334,Weekly,2026-06,1204
+Within-month,334,Weekly,2026-07,1252
+Within-month,334,Weekly,2026-08,1253
+Within-month,334,Weekly,2026-09,1203
+Within-month,334,Weekly,2026-10,1245
+Within-month,334,Weekly,2026-11,1174
+Within-month,334,Within-month,2026-01,1223
+Within-month,334,Within-month,2026-02,1132
+Within-month,334,Within-month,2026-03,1242
+Within-month,334,Within-month,2026-04,1190
+Within-month,334,Within-month,2026-05,1236
+Within-month,334,Within-month,2026-06,1190
+Within-month,334,Within-month,2026-07,1253
+Within-month,334,Within-month,2026-08,1248
+Within-month,334,Within-month,2026-09,1195
+Within-month,334,Within-month,2026-10,1262
+Within-month,334,Within-month,2026-11,1189

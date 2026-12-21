@@ -1,0 +1,11 @@
+model,parameter_days,validation_log_likelihood
+Weekday NHPP,1,-7564.946820273052
+Weekday NHPP,7,-7544.347572865336
+Weekday NHPP,28,-7502.05596548056
+Weekday NHPP,84,-7466.684051877013
+Adaptive Poisson,1,-9804.989749764854
+Adaptive Poisson,3,-7911.035424668734
+Adaptive Poisson,7,-7370.503935478162
+Adaptive Poisson,14,-7259.8741467474
+Adaptive Poisson,30,-7268.677764963511
+Adaptive Poisson,60,-7313.8448246364605

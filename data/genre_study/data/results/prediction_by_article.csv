@@ -1,0 +1,121 @@
+article,category,model,log_likelihood,article_days
+Premier League,sports,Constant Poisson,-649.5411279647104,365
+Wimbledon Championships,sports,Constant Poisson,-529.8670139078547,365
+S&P 500,finance,Constant Poisson,-289.2937895688413,365
+Federal Reserve,finance,Constant Poisson,-253.5826154070936,365
+United States Congress,politics,Constant Poisson,-405.93357038646815,365
+European Parliament,politics,Constant Poisson,-285.93364965116996,365
+Prime number,mathematics,Constant Poisson,-139.99756704866368,365
+Graph theory,mathematics,Constant Poisson,-108.34705009744391,365
+Linux,technology,Constant Poisson,-377.2873864468015,365
+Python (programming language),technology,Constant Poisson,-783.6241388945136,365
+Tour de France,sports,Constant Poisson,-309.389805501353,365
+Major League Baseball,sports,Constant Poisson,-557.1013350289928,365
+UEFA Champions League,sports,Constant Poisson,-533.6114273704828,365
+Nasdaq-100,finance,Constant Poisson,-388.61167378295045,365
+European Central Bank,finance,Constant Poisson,-264.18288671803583,365
+International Monetary Fund,finance,Constant Poisson,-416.5931104331112,365
+House of Commons of the United Kingdom,politics,Constant Poisson,-618.9160336206539,365
+United Nations General Assembly,politics,Constant Poisson,-315.94668977522366,365
+European Commission,politics,Constant Poisson,-141.65347429016728,365
+Bayes' theorem,mathematics,Constant Poisson,-250.27245533728876,365
+Euler's identity,mathematics,Constant Poisson,-191.49860348469474,365
+Pythagorean theorem,mathematics,Constant Poisson,-295.84731940288356,365
+Rust (programming language),technology,Constant Poisson,-622.4230860393761,365
+Git,technology,Constant Poisson,-157.40988163264973,365
+Firefox,technology,Constant Poisson,-441.4629486778075,365
+Mars,science,Constant Poisson,-499.3101725333198,365
+James Webb Space Telescope,science,Constant Poisson,-359.8478599875338,365
+Hubble Space Telescope,science,Constant Poisson,-274.79880703422685,365
+Plate tectonics,science,Constant Poisson,-177.5926532616339,365
+Photosynthesis,science,Constant Poisson,-121.61946394564818,365
+Academy Awards,entertainment,Constant Poisson,-833.5127793973323,365
+Grammy Awards,entertainment,Constant Poisson,-376.4363394541199,365
+Eurovision Song Contest,entertainment,Constant Poisson,-717.8175669665237,365
+The Simpsons,entertainment,Constant Poisson,-478.4567711500431,365
+Studio Ghibli,entertainment,Constant Poisson,-376.14942551086375,365
+Kyoto,geography,Constant Poisson,-253.23602195404638,365
+New Zealand,geography,Constant Poisson,-449.1984381587941,365
+Mount Everest,geography,Constant Poisson,-533.7362519371031,365
+Mediterranean Sea,geography,Constant Poisson,-471.69440604357953,365
+Iceland,geography,Constant Poisson,-343.85177062391733,365
+Premier League,sports,Weekday NHPP,-648.3909058889968,365
+Wimbledon Championships,sports,Weekday NHPP,-527.3394448940421,365
+S&P 500,finance,Weekday NHPP,-290.8574411341616,365
+Federal Reserve,finance,Weekday NHPP,-255.96692955903856,365
+United States Congress,politics,Weekday NHPP,-406.59655989110627,365
+European Parliament,politics,Weekday NHPP,-283.67818529859164,365
+Prime number,mathematics,Weekday NHPP,-141.7729453780889,365
+Graph theory,mathematics,Weekday NHPP,-109.61589113664647,365
+Linux,technology,Weekday NHPP,-377.92684718948635,365
+Python (programming language),technology,Weekday NHPP,-787.3373583478683,365
+Tour de France,sports,Weekday NHPP,-312.5284415388246,365
+Major League Baseball,sports,Weekday NHPP,-562.3363989283409,365
+UEFA Champions League,sports,Weekday NHPP,-532.5334394951172,365
+Nasdaq-100,finance,Weekday NHPP,-396.92551484634123,365
+European Central Bank,finance,Weekday NHPP,-261.58739949770944,365
+International Monetary Fund,finance,Weekday NHPP,-417.6166483292182,365
+House of Commons of the United Kingdom,politics,Weekday NHPP,-635.4472718328997,365
+United Nations General Assembly,politics,Weekday NHPP,-315.79011140258166,365
+European Commission,politics,Weekday NHPP,-143.1949624742548,365
+Bayes' theorem,mathematics,Weekday NHPP,-251.8133877949555,365
+Euler's identity,mathematics,Weekday NHPP,-199.7003734154668,365
+Pythagorean theorem,mathematics,Weekday NHPP,-297.14628646479224,365
+Rust (programming language),technology,Weekday NHPP,-624.33544576406,365
+Git,technology,Weekday NHPP,-163.06986967373572,365
+Firefox,technology,Weekday NHPP,-436.83482770706604,365
+Mars,science,Weekday NHPP,-507.0388494400174,365
+James Webb Space Telescope,science,Weekday NHPP,-362.4441154770959,365
+Hubble Space Telescope,science,Weekday NHPP,-273.71184630958726,365
+Plate tectonics,science,Weekday NHPP,-181.07313864003393,365
+Photosynthesis,science,Weekday NHPP,-122.66599252676708,365
+Academy Awards,entertainment,Weekday NHPP,-822.1316523177369,365
+Grammy Awards,entertainment,Weekday NHPP,-374.9161361132273,365
+Eurovision Song Contest,entertainment,Weekday NHPP,-722.6171976061656,365
+The Simpsons,entertainment,Weekday NHPP,-474.9049325337947,365
+Studio Ghibli,entertainment,Weekday NHPP,-374.53326769100323,365
+Kyoto,geography,Weekday NHPP,-255.53066668580053,365
+New Zealand,geography,Weekday NHPP,-451.01648232941744,365
+Mount Everest,geography,Weekday NHPP,-542.727692482672,365
+Mediterranean Sea,geography,Weekday NHPP,-473.67915213773733,365
+Iceland,geography,Weekday NHPP,-348.18524197554257,365
+Premier League,sports,Adaptive Poisson,-498.67849639955296,365
+Wimbledon Championships,sports,Adaptive Poisson,-436.62100435545705,365
+S&P 500,finance,Adaptive Poisson,-295.30883694171536,365
+Federal Reserve,finance,Adaptive Poisson,-266.3102998559567,365
+United States Congress,politics,Adaptive Poisson,-408.0187890623103,365
+European Parliament,politics,Adaptive Poisson,-304.8537222024275,365
+Prime number,mathematics,Adaptive Poisson,-139.6733289131953,365
+Graph theory,mathematics,Adaptive Poisson,-125.99821098422963,365
+Linux,technology,Adaptive Poisson,-376.41981521550264,365
+Python (programming language),technology,Adaptive Poisson,-751.1183555670452,365
+Tour de France,sports,Adaptive Poisson,-311.2351408828574,365
+Major League Baseball,sports,Adaptive Poisson,-557.9544475247784,365
+UEFA Champions League,sports,Adaptive Poisson,-487.84208096289353,365
+Nasdaq-100,finance,Adaptive Poisson,-364.95341055857403,365
+European Central Bank,finance,Adaptive Poisson,-280.3739284470921,365
+International Monetary Fund,finance,Adaptive Poisson,-426.8183939960193,365
+House of Commons of the United Kingdom,politics,Adaptive Poisson,-537.5998856414469,365
+United Nations General Assembly,politics,Adaptive Poisson,-325.7842541846779,365
+European Commission,politics,Adaptive Poisson,-145.45956417703619,365
+Bayes' theorem,mathematics,Adaptive Poisson,-251.70611992894086,365
+Euler's identity,mathematics,Adaptive Poisson,-196.77292261547154,365
+Pythagorean theorem,mathematics,Adaptive Poisson,-378.8198173849741,365
+Rust (programming language),technology,Adaptive Poisson,-624.9802114133728,365
+Git,technology,Adaptive Poisson,-160.28187800650755,365
+Firefox,technology,Adaptive Poisson,-438.10172606736165,365
+Mars,science,Adaptive Poisson,-462.4940509058164,365
+James Webb Space Telescope,science,Adaptive Poisson,-358.49836788044473,365
+Hubble Space Telescope,science,Adaptive Poisson,-262.79256492159806,365
+Plate tectonics,science,Adaptive Poisson,-176.8194554292922,365
+Photosynthesis,science,Adaptive Poisson,-128.12024164449394,365
+Academy Awards,entertainment,Adaptive Poisson,-795.5815075483443,365
+Grammy Awards,entertainment,Adaptive Poisson,-351.1152610861221,365
+Eurovision Song Contest,entertainment,Adaptive Poisson,-673.4444868070661,365
+The Simpsons,entertainment,Adaptive Poisson,-482.48038714969925,365
+Studio Ghibli,entertainment,Adaptive Poisson,-366.8132283015292,365
+Kyoto,geography,Adaptive Poisson,-262.14968045148476,365
+New Zealand,geography,Adaptive Poisson,-438.702207056622,365
+Mount Everest,geography,Adaptive Poisson,-480.52169422442853,365
+Mediterranean Sea,geography,Adaptive Poisson,-455.32275619069134,365
+Iceland,geography,Adaptive Poisson,-333.8380680499383,365

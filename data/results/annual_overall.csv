@@ -1,0 +1,5 @@
+policy,constraint,freshness_pct,mean_age_hours,crawls
+Constant Poisson,Fixed daily,79.76880232115677,4.048355492363662,1825
+Constant Poisson,Flexible annual,79.76880232115677,4.048355492363662,1825
+Weekday NHPP,Fixed daily,79.60401223997971,4.136736145189883,1825
+Weekday NHPP,Flexible annual,79.69348173515984,4.086274936843777,1825

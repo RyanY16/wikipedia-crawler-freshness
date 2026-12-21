@@ -1,0 +1,801 @@
+requested_title,article,page_id,recruitment_source,daily_screen_pattern,status
+Iceland,Iceland,14531,Popular candidates,No supported seasonality,Daily edit-count screen only
+Tokyo,Tokyo,30057,Popular candidates,No supported seasonality,Daily edit-count screen only
+Paris,Paris,22989,Popular candidates,Combined excluded,Daily edit-count screen only
+Iraq,Iraq,7515928,Popular candidates,Annual,Daily edit-count screen only
+Cricket World Cup,Cricket World Cup,7239,Popular candidates,No supported seasonality,Daily edit-count screen only
+Rome,Rome,25458,Popular candidates,No supported seasonality,Daily edit-count screen only
+Kenya,Kenya,188171,Popular candidates,No supported seasonality,Daily edit-count screen only
+National Hockey League,National Hockey League,21809,Popular candidates,Annual,Daily edit-count screen only
+Major League Baseball,Major League Baseball,38776,Popular candidates,No supported seasonality,Daily edit-count screen only
+Basketball,Basketball,3921,Popular candidates,No supported seasonality,Daily edit-count screen only
+Wimbledon Championships,Wimbledon Championships,91195,Popular candidates,Annual,Daily edit-count screen only
+Mercury (planet),Mercury (planet),19694,Popular candidates,No supported seasonality,Daily edit-count screen only
+Stanley Cup,Stanley Cup,66968,Popular candidates,No supported seasonality,Daily edit-count screen only
+Mediterranean Sea,Mediterranean Sea,19006,Popular candidates,Annual,Daily edit-count screen only
+Neptune,Neptune,19003265,Popular candidates,No supported seasonality,Daily edit-count screen only
+Volleyball,Volleyball,32558,Popular candidates,No supported seasonality,Daily edit-count screen only
+Winter Olympic Games,Winter Olympic Games,34069,Popular candidates,No supported seasonality,Daily edit-count screen only
+Tyrannosaurus,Tyrannosaurus,30467,Popular candidates,No supported seasonality,Daily edit-count screen only
+Badminton,Badminton,3956,Popular candidates,No supported seasonality,Daily edit-count screen only
+French Open,French Open,147724,Popular candidates,Combined excluded,Daily edit-count screen only
+Ligue 1,Ligue 1,1082929,Popular candidates,Combined excluded,Daily edit-count screen only
+Universe,Universe,31880,Popular candidates,Within-month,Verified: Within-month
+Climate change,Climate change,5042951,Popular candidates,No supported seasonality,Daily edit-count screen only
+Uranus,Uranus,44475,Popular candidates,Weekly,Verified: Weekly
+Earthquake,Earthquake,10106,Popular candidates,Within-month,Verified: Within-month
+Warner Bros.,Warner Bros.,81891182,Popular candidates,No supported seasonality,Daily edit-count screen only
+Bluetooth,Bluetooth,3742,Popular candidates,No supported seasonality,Daily edit-count screen only
+Dark matter,Dark matter,8651,Popular candidates,No supported seasonality,Daily edit-count screen only
+World Series,World Series,23489161,Popular candidates,Combined excluded,Daily edit-count screen only
+US Open (tennis),US Open (tennis),82729,Popular candidates,Combined excluded,Daily edit-count screen only
+IOS,IOS,16161443,Popular candidates,No supported seasonality,Daily edit-count screen only
+Marathon,Marathon,49132,Popular candidates,Annual,Daily edit-count screen only
+Hydrogen,Hydrogen,13255,Popular candidates,Combined excluded,Daily edit-count screen only
+JavaScript,JavaScript,9845,Popular candidates,No supported seasonality,Daily edit-count screen only
+DNA,DNA,7955,Popular candidates,No supported seasonality,Daily edit-count screen only
+Higgs boson,Higgs boson,20556903,Popular candidates,Annual,Daily edit-count screen only
+C++,C++,72038,Popular candidates,Annual,Daily edit-count screen only
+Cloud computing,Cloud computing,19541494,Popular candidates,No supported seasonality,Daily edit-count screen only
+Firefox,Firefox,210892,Popular candidates,Weekly,Verified: Weekly
+Baseball,Baseball,3850,Popular candidates,Within-month,Verified: Within-month
+Six Nations Championship,Six Nations Championship,26547,Popular candidates,Combined excluded,Daily edit-count screen only
+Volcano,Volcano,32571,Popular candidates,Annual,Daily edit-count screen only
+Masters Tournament,Masters Tournament,157211,Popular candidates,Combined excluded,Daily edit-count screen only
+Go (programming language),Go (programming language),25039021,Popular candidates,Weekly,Verified: Weekly
+Paralympic Games,Paralympic Games,67537,Popular candidates,No supported seasonality,Daily edit-count screen only
+Tour de France,Tour de France,30498,Popular candidates,Annual,Daily edit-count screen only
+Rust (programming language),Rust (programming language),29414838,Popular candidates,No supported seasonality,Daily edit-count screen only
+Amazon Web Services,Amazon Web Services,1691376,Popular candidates,Combined excluded,Daily edit-count screen only
+Sahara,Sahara,325363,Popular candidates,No supported seasonality,Daily edit-count screen only
+Andromeda Galaxy,Andromeda Galaxy,74331,Popular candidates,No supported seasonality,Daily edit-count screen only
+Kyoto,Kyoto,37652,Popular candidates,No supported seasonality,Daily edit-count screen only
+Tennis,Tennis,29773,Popular candidates,Annual,Daily edit-count screen only
+James Webb Space Telescope,James Webb Space Telescope,434221,Popular candidates,No supported seasonality,Daily edit-count screen only
+Smartphone,Smartphone,167079,Popular candidates,No supported seasonality,Daily edit-count screen only
+Oxygen,Oxygen,22303,Popular candidates,No supported seasonality,Daily edit-count screen only
+Plate tectonics,Plate tectonics,24944,Popular candidates,No supported seasonality,Daily edit-count screen only
+Rugby union,Rugby union,25405,Popular candidates,Annual,Daily edit-count screen only
+USB,USB,32073,Popular candidates,Annual,Daily edit-count screen only
+Primetime Emmy Awards,Primetime Emmy Awards,6579025,Popular candidates,No supported seasonality,Daily edit-count screen only
+Virus,Virus,19167679,Popular candidates,No supported seasonality,Daily edit-count screen only
+Photosynthesis,Photosynthesis,24544,Popular candidates,No supported seasonality,Daily edit-count screen only
+Computer network,Computer network,4122592,Popular candidates,No supported seasonality,Daily edit-count screen only
+The Open Championship,The Open Championship,176725,Popular candidates,Combined excluded,Daily edit-count screen only
+SQL,SQL,29004,Popular candidates,No supported seasonality,Daily edit-count screen only
+Mixed martial arts,Mixed martial arts,228344,Popular candidates,Weekly,Verified: Weekly
+Boxing,Boxing,4243,Popular candidates,Within-month,Verified: Combined excluded
+Space Shuttle,Space Shuttle,28189,Popular candidates,Annual,Daily edit-count screen only
+5G,5G,23475353,Popular candidates,No supported seasonality,Daily edit-count screen only
+Ice hockey,Ice hockey,14790,Popular candidates,No supported seasonality,Daily edit-count screen only
+Atom,Atom,902,Popular candidates,No supported seasonality,Daily edit-count screen only
+Bacteria,Bacteria,9028799,Popular candidates,No supported seasonality,Daily edit-count screen only
+Amazon River,Amazon River,1701,Popular candidates,No supported seasonality,Daily edit-count screen only
+Carbon,Carbon,5299,Popular candidates,No supported seasonality,Daily edit-count screen only
+Git,Git,1771747,Popular candidates,Annual,Daily edit-count screen only
+Track and field,Track and field,194904,Popular candidates,Within-month,Verified: Within-month
+Ubuntu,Ubuntu,990298,Popular candidates,No supported seasonality,Daily edit-count screen only
+CSS,CSS,23290197,Popular candidates,Annual,Daily edit-count screen only
+Snooker,Snooker,27378,Popular candidates,No supported seasonality,Daily edit-count screen only
+Hubble Space Telescope,Hubble Space Telescope,40203,Popular candidates,Annual,Daily edit-count screen only
+Table tennis,Table tennis,30589,Popular candidates,Annual,Daily edit-count screen only
+General relativity,General relativity,12024,Popular candidates,No supported seasonality,Daily edit-count screen only
+Evolution,Evolution,9236,Popular candidates,No supported seasonality,Daily edit-count screen only
+Kubernetes,Kubernetes,43291963,Popular candidates,Weekly,Verified: Weekly
+Cell (biology),Cell (biology),4230,Popular candidates,No supported seasonality,Daily edit-count screen only
+Chemical element,Chemical element,5659,Popular candidates,Within-month,Verified: Within-month
+College football,College football,6771,Popular candidates,Annual,Daily edit-count screen only
+Cannes Film Festival,Cannes Film Festival,101460,Popular candidates,Annual,Daily edit-count screen only
+HTTP,HTTP,13443,Popular candidates,No supported seasonality,Daily edit-count screen only
+Neural network (machine learning),Neural network (machine learning),21523,Popular candidates,No supported seasonality,Daily edit-count screen only
+Deep learning,Deep learning,32472154,Popular candidates,No supported seasonality,Daily edit-count screen only
+Golf,Golf,19568112,Popular candidates,No supported seasonality,Daily edit-count screen only
+Database,Database,8377,Popular candidates,No supported seasonality,Daily edit-count screen only
+Rugby World Cup,Rugby World Cup,25406,Popular candidates,No supported seasonality,Daily edit-count screen only
+PHP,PHP,24131,Popular candidates,No supported seasonality,Daily edit-count screen only
+C Sharp (programming language),C Sharp (programming language),2356196,Popular candidates,No supported seasonality,Daily edit-count screen only
+Docker (software),Docker (software),40149201,Popular candidates,No supported seasonality,Daily edit-count screen only
+Tony Awards,Tony Awards,54741,Popular candidates,Annual,Daily edit-count screen only
+Personal computer,Personal computer,18457137,Popular candidates,No supported seasonality,Daily edit-count screen only
+Microsoft Azure,Microsoft Azure,19961416,Popular candidates,Annual,Daily edit-count screen only
+British Academy Film Awards,British Academy Film Awards,150200,Popular candidates,No supported seasonality,Daily edit-count screen only
+Neutrino,Neutrino,21485,Popular candidates,No supported seasonality,Daily edit-count screen only
+PostgreSQL,PostgreSQL,23824,Popular candidates,Combined excluded,Daily edit-count screen only
+MySQL,MySQL,19545,Popular candidates,No supported seasonality,Daily edit-count screen only
+Standard Model,Standard Model,47641,Popular candidates,Within-month,Verified: Within-month
+Debian,Debian,8242,Popular candidates,Within-month,Verified: Within-month
+Wrestling,Wrestling,735092,Popular candidates,No supported seasonality,Daily edit-count screen only
+MongoDB,MongoDB,21855450,Popular candidates,No supported seasonality,Daily edit-count screen only
+Dark energy,Dark energy,19604228,Popular candidates,Within-month,Verified: Within-month
+Laptop,Laptop,198584,Popular candidates,No supported seasonality,Daily edit-count screen only
+Special relativity,Special relativity,26962,Popular candidates,No supported seasonality,Daily edit-count screen only
+MTV Video Music Awards,MTV Video Music Awards,295217,Popular candidates,Within-month,Verified: Within-month
+TypeScript,TypeScript,8157205,Popular candidates,No supported seasonality,Daily edit-count screen only
+The Ashes,The Ashes,1132,Popular candidates,No supported seasonality,Daily edit-count screen only
+Sundance Film Festival,Sundance Film Festival,23943448,Popular candidates,Combined excluded,Daily edit-count screen only
+Genetics,Genetics,12266,Popular candidates,No supported seasonality,Daily edit-count screen only
+Ozone layer,Ozone layer,22834,Popular candidates,No supported seasonality,Daily edit-count screen only
+Internet Protocol,Internet Protocol,15323,Popular candidates,Within-month,Verified: Within-month
+Darts,Darts,397713,Popular candidates,No supported seasonality,Daily edit-count screen only
+Google Cloud Platform,Google Cloud Platform,42411494,Popular candidates,No supported seasonality,Daily edit-count screen only
+Natural selection,Natural selection,21147,Popular candidates,Annual,Daily edit-count screen only
+RNA,RNA,25758,Popular candidates,Weekly,Verified: Weekly
+Compiler,Compiler,5739,Popular candidates,Annual,Daily edit-count screen only
+Rugby league,Rugby league,25735,Popular candidates,No supported seasonality,Daily edit-count screen only
+Euclidean geometry,Euclidean geometry,9417,Popular candidates,No supported seasonality,Daily edit-count screen only
+European Space Agency,European Space Agency,10363,Popular candidates,No supported seasonality,Daily edit-count screen only
+Ruby (programming language),Ruby (programming language),25768,Popular candidates,No supported seasonality,Daily edit-count screen only
+Parliament of Canada,Parliament of Canada,87446,Popular candidates,No supported seasonality,Daily edit-count screen only
+Immune system,Immune system,14958,Popular candidates,No supported seasonality,Daily edit-count screen only
+House of Representatives (Japan),House of Representatives (Japan),217778,Popular candidates,No supported seasonality,Daily edit-count screen only
+European Council,European Council,9582,Popular candidates,Annual,Daily edit-count screen only
+Figure skating,Figure skating,11152,Popular candidates,No supported seasonality,Daily edit-count screen only
+Human genome,Human genome,42888,Popular candidates,Within-month,Verified: Within-month
+President of China,President of China,47747524,Popular candidates,Annual,Daily edit-count screen only
+Combinatorics,Combinatorics,5170,Popular candidates,No supported seasonality,Daily edit-count screen only
+Venice Film Festival,Venice Film Festival,32497,Popular candidates,No supported seasonality,Daily edit-count screen only
+Pigeonhole principle,Pigeonhole principle,54217,Popular candidates,No supported seasonality,Daily edit-count screen only
+SQLite,SQLite,244884,Popular candidates,No supported seasonality,Daily edit-count screen only
+Mathematical logic,Mathematical logic,19636,Popular candidates,No supported seasonality,Daily edit-count screen only
+Imaginary unit,Imaginary unit,52358,Popular candidates,Combined excluded,Daily edit-count screen only
+Council of the European Union,Council of the European Union,5866,Popular candidates,No supported seasonality,Daily edit-count screen only
+Parliament of Australia,Parliament of Australia,302298,Popular candidates,No supported seasonality,Daily edit-count screen only
+Politics of China,Politics of China,23239,Popular candidates,No supported seasonality,Daily edit-count screen only
+Abstract algebra,Abstract algebra,19616384,Popular candidates,No supported seasonality,Daily edit-count screen only
+Complex analysis,Complex analysis,5759,Popular candidates,No supported seasonality,Daily edit-count screen only
+Numerical analysis,Numerical analysis,21506,Popular candidates,No supported seasonality,Daily edit-count screen only
+Vaccination,Vaccination,32473,Popular candidates,No supported seasonality,Daily edit-count screen only
+Hang Seng Index,Hang Seng Index,23476353,Popular candidates,No supported seasonality,Daily edit-count screen only
+Cycling,Cycling,5931,Popular candidates,No supported seasonality,Daily edit-count screen only
+Real analysis,Real analysis,26478,Popular candidates,No supported seasonality,Daily edit-count screen only
+Commodity market,Commodity market,48190,Popular candidates,No supported seasonality,Daily edit-count screen only
+Money market,Money market,236999,Popular candidates,No supported seasonality,Daily edit-count screen only
+Government bond,Government bond,93768,Popular candidates,No supported seasonality,Daily edit-count screen only
+Federal Assembly (Russia),Federal Assembly (Russia),1268571,Popular candidates,No supported seasonality,Daily edit-count screen only
+Weightlifting,Weightlifting,37894764,Popular candidates,No supported seasonality,Daily edit-count screen only
+Bank of Japan,Bank of Japan,188155,Popular candidates,No supported seasonality,Daily edit-count screen only
+People's Bank of China,People's Bank of China,48906,Popular candidates,No supported seasonality,Daily edit-count screen only
+General-purpose computing on graphics processing units,General-purpose computing on graphics processing units,1268939,Popular candidates,No supported seasonality,Daily edit-count screen only
+Yield curve,Yield curve,547742,Popular candidates,No supported seasonality,Daily edit-count screen only
+International finance,International finance,1799316,Popular candidates,No supported seasonality,Daily edit-count screen only
+Golden Globes,Golden Globes,142724,Popular candidates,Combined excluded,Daily edit-count screen only
+2008 financial crisis,2008 financial crisis,32005855,Popular candidates,Annual,Daily edit-count screen only
+Competitive swimming,Competitive swimming,22425760,Popular candidates,No supported seasonality,Daily edit-count screen only
+State Council of China,State Council of China,44498,Popular candidates,No supported seasonality,Daily edit-count screen only
+Luxembourg,Luxembourg,17515,Countries in Europe,Annual,Daily edit-count screen only
+Senegal,Senegal,27278,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Guatemala,Guatemala,17238567,Countries in North America,Weekly,Verified: Weekly
+Paraguay,Paraguay,23420,Countries in South America,No supported seasonality,Daily edit-count screen only
+Bank of Israel,Bank of Israel,736051,Central banks,Within-month,Verified: Within-month
+Congress of the Union,Congress of the Union,411694,National legislatures,No supported seasonality,Daily edit-count screen only
+Direction générale de la statistique et des études économiques,Direction générale de la statistique et des études économiques,43244690,National statistical services,No supported seasonality,Daily edit-count screen only
+Price-weighted index,Price-weighted index,2582922,Stock market indices,No supported seasonality,Daily edit-count screen only
+Global Retirement Index,Global Retirement Index,54956793,Economic indicators,No supported seasonality,Daily edit-count screen only
+Harmonised Index of Consumer Prices,Harmonised Index of Consumer Prices,2427655,Price indices,No supported seasonality,Daily edit-count screen only
+List of sovereign states by male to female income ratio,List of sovereign states by male to female income ratio,59431747,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries by access to clean water,List of countries by access to clean water,74135021,Lists of countries,No supported seasonality,Daily edit-count screen only
+Inclusive Development Index,Inclusive Development Index,56434022,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Adjustable-rate mortgage,Adjustable-rate mortgage,538284,Banking,No supported seasonality,Daily edit-count screen only
+Discount policy,Discount policy,42894999,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget support,Budget support,5734076,Government budgets,No supported seasonality,Daily edit-count screen only
+Elections by country,Elections by country,23612780,Elections by country,No supported seasonality,Daily edit-count screen only
+Parliament of Cambodia,Parliament of Cambodia,4497382,Parliaments by country,No supported seasonality,Daily edit-count screen only
+100 Top Pops,Record World,6222375,Record charts,No supported seasonality,Daily edit-count screen only
+Turkey Songs,Hits of the World,70086289,Billboard charts,No supported seasonality,Daily edit-count screen only
+Music informatics,Music informatics,17025056,Music industry,No supported seasonality,Daily edit-count screen only
+UK Independent Singles and Albums Charts,UK Independent Singles and Albums Charts,13049824,British record charts,No supported seasonality,Daily edit-count screen only
+NWSL Player of the Month,NWSL Player of the Month,42027565,Association football player of the month awards,Annual,Daily edit-count screen only
+L'Observateur de Monaco,L'Observateur de Monaco,46768636,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Aegis of Earth: Protonovus Assault,Aegis of Earth: Protonovus Assault,50102924,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Ace Combat 7: Skies Unknown,Ace Combat 7: Skies Unknown,48739159,Xbox One games,No supported seasonality,Daily edit-count screen only
+Lancashire style,Lancashire wrestling,1825133,Professional wrestling,No supported seasonality,Daily edit-count screen only
+Wolverhampton Wanderers F.C.,Wolverhampton Wanderers F.C.,217730,English Football League clubs,Annual,Daily edit-count screen only
+Swansea City A.F.C.,Swansea City A.F.C.,451169,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Philadelphia Phillies,Philadelphia Phillies,23741,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Minnesota United FC,Minnesota United FC,9114759,Major League Soccer teams,Weekly,Verified: Weekly
+Arizona Coyotes,Arizona Coyotes,73138,National Hockey League teams,Weekly,Verified: Weekly
+Indian Chess Championship,Indian Chess Championship,13888986,National chess championships,No supported seasonality,Daily edit-count screen only
+GasHole,GasHole,31424530,Energy economics,No supported seasonality,Daily edit-count screen only
+Incentive,Incentive,422023,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Energy,United States Department of Energy,62866,United States federal executive departments,Annual,Daily edit-count screen only
+List of electronic trading platforms,List of electronic trading platforms,82516035,Financial markets,No supported seasonality,Daily edit-count screen only
+Belarus,Belarus,3457,Countries in Europe,Within-month,Verified: Within-month
+Uzbekistan,Uzbekistan,31853,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Burkina Faso,Burkina Faso,3470,Countries in Africa,No supported seasonality,Daily edit-count screen only
+The Bahamas,The Bahamas,3451,Countries in North America,Annual,Daily edit-count screen only
+Bolivia,Bolivia,3462,Countries in South America,No supported seasonality,Daily edit-count screen only
+Hungarian National Bank,Hungarian National Bank,2395098,Central banks,No supported seasonality,Daily edit-count screen only
+Parliament of Zimbabwe,Parliament of Zimbabwe,3394393,National legislatures,No supported seasonality,Daily edit-count screen only
+National Institute of Statistics (Guatemala),National Institute of Statistics (Guatemala),57803268,National statistical services,No supported seasonality,Daily edit-count screen only
+Fundamentally based indexes,Fundamentally based indexes,8842700,Stock market indices,No supported seasonality,Daily edit-count screen only
+Asia Power Index,Asia Power Index,65621797,Economic indicators,No supported seasonality,Daily edit-count screen only
+Two Dishes One Soup Index,Two Dishes One Soup Index,44320774,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by gross national savings,List of countries by gross national savings,59265585,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of minimum driving ages,List of minimum driving ages,28538097,Lists of countries,No supported seasonality,Daily edit-count screen only
+Civilian noninstitutional population,Civilian noninstitutional population,22707932,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Eonia,Eonia,667117,Banking,No supported seasonality,Daily edit-count screen only
+Debt monetization,Debt monetization,2795388,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget of Kraków,Local government in Kraków,23764565,Government budgets,No supported seasonality,Daily edit-count screen only
+Electoral threshold by country,Electoral threshold by country,84828230,Elections by country,No supported seasonality,Daily edit-count screen only
+Tynwald,Tynwald,302430,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Íslenski listinn,Íslenski listinn,58108651,Record charts,No supported seasonality,Daily edit-count screen only
+Latin Airplay,Latin Airplay,42952476,Billboard charts,Within-month,Verified: Within-month
+List of music recording certifications,List of music recording certifications,17627213,Music industry,No supported seasonality,Daily edit-count screen only
+Pepsi Chart,Pepsi Chart,4475866,British record charts,No supported seasonality,Daily edit-count screen only
+Serie A Rising Star of the Month,Serie A Rising Star of the Month,81063228,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+HaKarmel,HaKarmel,71356186,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Amazing Princess Sarah,Amazing Princess Sarah,46835863,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Badland (video game),Badland (video game),42396707,Xbox One games,Annual,Daily edit-count screen only
+WME Group,WME Group,16692635,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Zubaz,Zubaz,927814,Professional wrestling,No supported seasonality,Daily edit-count screen only
+Walsall F.C.,Walsall F.C.,359501,English Football League clubs,Annual,Daily edit-count screen only
+Blackpool F.C.,Blackpool F.C.,245357,Premier League clubs,Within-month,Verified: Within-month
+Colorado Rockies,Colorado Rockies,6669,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+FC Cincinnati,FC Cincinnati,59038812,Major League Soccer teams,Weekly,Verified: Weekly
+Edmonton Oilers,Edmonton Oilers,73129,National Hockey League teams,Annual,Daily edit-count screen only
+African Grand Prix,African Grand Prix,84489982,Formula One Grands Prix,No supported seasonality,Daily edit-count screen only
+Vietnamese Chess Championship,Vietnamese Chess Championship,51805159,National chess championships,No supported seasonality,Daily edit-count screen only
+Energy saving module,Energy saving module,8418197,Energy economics,No supported seasonality,Daily edit-count screen only
+Indirect inference,Indirect inference,43104837,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Justice,United States Department of Justice,52563,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Trading band,Trading band,36642138,Financial markets,No supported seasonality,Daily edit-count screen only
+Lancashire wrestling,Lancashire wrestling,1825133,Professional wrestling,,Previously screened
+Latvia,Latvia,17514,Countries in Europe,No supported seasonality,Daily edit-count screen only
+Syria,Syria,7515849,Countries in Asia,Annual,Daily edit-count screen only
+Namibia,Namibia,21292,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Grenada,Grenada,17238662,Countries in North America,Within-month,Verified: Within-month
+Venezuela,Venezuela,32374,Countries in South America,No supported seasonality,Daily edit-count screen only
+Bank of Zambia,Bank of Zambia,8359220,Central banks,Annual,Daily edit-count screen only
+Parliament of Albania,Parliament of Albania,3142309,National legislatures,No supported seasonality,Daily edit-count screen only
+National Institute of Statistics and Geography,National Institute of Statistics and Geography,4070894,National statistical services,No supported seasonality,Daily edit-count screen only
+S-Network Global Indexes,S-Network Global Indexes,34504830,Stock market indices,No supported seasonality,Daily edit-count screen only
+Rental vacancy rate,Rental vacancy rate,39843868,Economic indicators,No supported seasonality,Daily edit-count screen only
+Indexation,Indexation,1298629,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by 4G LTE penetration,List of countries by 4G LTE penetration,42614860,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of national capitals,List of national capitals,33728,Lists of countries,No supported seasonality,Daily edit-count screen only
+Per capita income,Per capita income,23893,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Tier 1 capital ratio,Tier 1 capital,1608048,Banking,No supported seasonality,Daily edit-count screen only
+The Great Debasement,The Great Debasement,30258366,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget theory,Budget theory,4866560,Government budgets,No supported seasonality,Daily edit-count screen only
+List of the most recent elections by country,List of the most recent elections by country,30247658,Elections by country,No supported seasonality,Daily edit-count screen only
+Nationale Top 40 Suriname,Nationale Top 40 Suriname,62859043,Record charts,No supported seasonality,Daily edit-count screen only
+List of Billboard Mexico Airplay number ones,List of Billboard Mexico Airplay number ones,50161947,Billboard charts,No supported seasonality,Daily edit-count screen only
+Vinyl revival,Vinyl revival,39099845,Music industry,No supported seasonality,Daily edit-count screen only
+UKHot40,UKHot40,30714773,British record charts,No supported seasonality,Daily edit-count screen only
+Premiership Player of the Month,Premiership Player of the Month,84411108,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+Layla (magazine),Layla (magazine),39523665,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Bound (video game),Bound (video game),51415764,PlayStation 4 games,Annual,Daily edit-count screen only
+Cartoon Network: Battle Crashers,Cartoon Network: Battle Crashers,52207007,Xbox One games,No supported seasonality,Daily edit-count screen only
+Zuffa,Zuffa,6104770,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Barnet F.C.,Barnet F.C.,451173,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Hull City A.F.C.,Hull City A.F.C.,451358,Premier League clubs,Annual,Daily edit-count screen only
+Pittsburgh Pirates,Pittsburgh Pirates,24270,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Houston Dynamo FC,Houston Dynamo FC,3441277,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Philadelphia Flyers,Philadelphia Flyers,66941,National Hockey League teams,Annual,Daily edit-count screen only
+Sakhir Grand Prix,2020 Sakhir Grand Prix,65133607,Formula One Grands Prix,No supported seasonality,Daily edit-count screen only
+Montenegrin Chess Championship,Montenegrin Chess Championship,44169302,National chess championships,No supported seasonality,Daily edit-count screen only
+Electricity Directive 2019,Electricity Directive 2019,11066704,Energy economics,No supported seasonality,Daily edit-count screen only
+Macroeconomics,Macroeconomics,18820,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Agriculture,United States Department of Agriculture,70896,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Equity-linked note,Equity-linked note,6126731,Financial markets,No supported seasonality,Daily edit-count screen only
+Palestine,Palestine,241405,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Sudan,Sudan,27421,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Saint Lucia,Saint Lucia,27208,Countries in North America,No supported seasonality,Daily edit-count screen only
+Uruguay,Uruguay,31843,Countries in South America,No supported seasonality,Daily edit-count screen only
+National Bank of Poland,National Bank of Poland,1239605,Central banks,Annual,Daily edit-count screen only
+People's Assembly of Syria,People's Assembly of Syria,4504009,National legislatures,No supported seasonality,Daily edit-count screen only
+Statistics Estonia,Statistics Estonia,31090617,National statistical services,No supported seasonality,Daily edit-count screen only
+List of stock market indices,List of stock market indices,169365,Stock market indices,No supported seasonality,Daily edit-count screen only
+Cyclically adjusted price-to-earnings ratio,Cyclically adjusted price-to-earnings ratio,37605656,Economic indicators,No supported seasonality,Daily edit-count screen only
+Cost-weighted activity index,Cost-weighted activity index,5093693,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by leading trade partners,List of countries by leading trade partners,30815978,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+Stockpiling antiviral medications for pandemic influenza,Stockpiling antiviral medications for pandemic influenza,22612651,Lists of countries,No supported seasonality,Daily edit-count screen only
+Labor share,Labor share,4295537,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Variance risk premium,Variance risk premium,23020761,Banking,No supported seasonality,Daily edit-count screen only
+Coin base weight,Coin base weight,71230433,Monetary policy,No supported seasonality,Daily edit-count screen only
+Federal budget (economics),Federal budget (economics),21484372,Government budgets,No supported seasonality,Daily edit-count screen only
+Nigeria Electoral Act,Nigeria Electoral Act,84365117,Elections by country,No supported seasonality,Daily edit-count screen only
+Parliament of the Chechen Republic of Ichkeria,Parliament of the Chechen Republic of Ichkeria,50291891,Parliaments by country,No supported seasonality,Daily edit-count screen only
+FDR Media,FDR Media,81965930,Record charts,No supported seasonality,Daily edit-count screen only
+List of Billboard number one Holiday Songs 2010–2019,List of Billboard number one Holiday Songs 2010–2019,72272644,Billboard charts,No supported seasonality,Daily edit-count screen only
+Triller Inc.,Triller Inc.,69574153,Music industry,No supported seasonality,Daily edit-count screen only
+PC Chip,PC Chip,4954890,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Ace Attorney Investigations Collection,Ace Attorney Investigations Collection,77177986,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Call of Duty: Vanguard,Call of Duty: Vanguard,68495997,Xbox One games,No supported seasonality,Daily edit-count screen only
+UFC Fight Pass,UFC Fight Pass,49339367,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Professional wrestling,Professional wrestling,24864,Professional wrestling,Annual,Daily edit-count screen only
+Newport County A.F.C.,Newport County A.F.C.,285880,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Bradford City A.F.C.,Bradford City A.F.C.,431144,Premier League clubs,Within-month,Verified: Within-month
+Cleveland Guardians,Cleveland Guardians,6652,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Orlando City SC,Orlando City SC,41135481,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Vegas Golden Knights,Vegas Golden Knights,47712000,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Tuscan Grand Prix,2020 Tuscan Grand Prix,64510388,Formula One Grands Prix,No supported seasonality,Daily edit-count screen only
+Venezuelan Chess Championship,Venezuelan Chess Championship,21716941,National chess championships,No supported seasonality,Daily edit-count screen only
+Energy economics,Energy economics,177696,Energy economics,No supported seasonality,Daily edit-count screen only
+Central bank independence,Central bank independence,73016969,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Veterans Affairs,United States Department of Veterans Affairs,70922,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Grand supercycle,Grand supercycle,4864036,Financial markets,No supported seasonality,Daily edit-count screen only
+Malta,Malta,19137,Countries in Europe,No supported seasonality,Daily edit-count screen only
+Bangladesh,Bangladesh,3454,Countries in Asia,Annual,Daily edit-count screen only
+Niger,Niger,21373,Countries in Africa,Within-month,Verified: Within-month
+El Salvador,El Salvador,9356,Countries in North America,Within-month,Verified: Within-month
+List of South American countries by GDP (PPP) per capita,List of South American countries by GDP (PPP) per capita,2249087,Countries in South America,Annual,Daily edit-count screen only
+Central Bank of Iran,Central Bank of Iran,3961876,Central banks,No supported seasonality,Daily edit-count screen only
+National Assembly (Guinea),National Assembly (Guinea),3623664,National legislatures,No supported seasonality,Daily edit-count screen only
+General Register Office (Northern Ireland),General Register Office (Northern Ireland),19718789,National statistical services,No supported seasonality,Daily edit-count screen only
+Capital Markets Index,Capital Markets Index,5289369,Stock market indices,No supported seasonality,Daily edit-count screen only
+Corisk Index,Corisk Index,71630560,Economic indicators,No supported seasonality,Daily edit-count screen only
+Prices paid index,Prices paid index,23617071,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by price level,List of countries by price level,77068046,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries by dependency ratio,List of countries by dependency ratio,58549268,Lists of countries,No supported seasonality,Daily edit-count screen only
+Effective unemployment rate,Effective unemployment rate,20581952,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Frederick S. Holmes,Frederick S. Holmes,70694899,Banking,Weekly,No pre-window revision
+Münzherr,Münzherr,70843203,Monetary policy,No supported seasonality,Daily edit-count screen only
+Office of the Controller of Budget (Kenya),Office of the Controller of Budget (Kenya),38104917,Government budgets,No supported seasonality,Daily edit-count screen only
+National Assembly of People's Power,National Assembly of People's Power,2865735,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Sociedad de Gestión de Productores Fonográficos del Paraguay,Sociedad de Gestión de Productores Fonográficos del Paraguay,67476549,Record charts,No supported seasonality,Daily edit-count screen only
+Rap Streaming Songs,Billboard charts,1290194,Billboard charts,No supported seasonality,Daily edit-count screen only
+Fan-funded music,Fan-funded music,20521150,Music industry,No supported seasonality,Daily edit-count screen only
+List of best-selling albums of the 21st century in the United Kingdom,List of best-selling albums of the 21st century in the United Kingdom,45715601,British record charts,No supported seasonality,Daily edit-count screen only
+AAOS Now,American Academy of Orthopaedic Surgeons,15433789,Monthly magazines,No supported seasonality,Daily edit-count screen only
+100ft Robot Golf,100ft Robot Golf,53768021,PlayStation 4 games,Annual,Daily edit-count screen only
+Arcade Archives,Arcade Archives,44996710,Xbox One games,No supported seasonality,Daily edit-count screen only
+Noche UFC,Noche UFC,74676181,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Let's get ready to rumble,Michael Buffer,715217,Professional wrestling,No supported seasonality,Daily edit-count screen only
+Plymouth Argyle F.C.,Plymouth Argyle F.C.,23857,English Football League clubs,Weekly,Verified: Weekly
+Queens Park Rangers F.C.,Queens Park Rangers F.C.,84588,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Washington Nationals,Washington Nationals,885151,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+St. Louis City SC,St. Louis City SC,61566261,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+New York Islanders,New York Islanders,66880,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+70th Anniversary Grand Prix,70th Anniversary Grand Prix,64154996,Formula One Grands Prix,No supported seasonality,Daily edit-count screen only
+Croatian Chess Championship,Croatian Chess Championship,15555761,National chess championships,No supported seasonality,Daily edit-count screen only
+ECOCITIES (software),ECOCITIES (software),49680032,Energy economics,No supported seasonality,Daily edit-count screen only
+History of macroeconomic thought,History of macroeconomic thought,22785026,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Housing and Urban Development,United States Department of Housing and Urban Development,70914,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Big Bang (financial markets),Big Bang (financial markets),2849414,Financial markets,No supported seasonality,Daily edit-count screen only
+Cambodia,Cambodia,334751,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Seychelles,Seychelles,27288,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Dominica,Dominica,11898195,Countries in North America,No supported seasonality,Daily edit-count screen only
+Chile,Chile,5489,Countries in South America,Annual,Daily edit-count screen only
+Central Bank of the Democratic People's Republic of Korea,Central Bank of the Democratic People's Republic of Korea,6442955,Central banks,No supported seasonality,Daily edit-count screen only
+Hellenic Parliament,Hellenic Parliament,2449826,National legislatures,No supported seasonality,Daily edit-count screen only
+National Institute of Statistics (Cameroon),National Institute of Statistics (Cameroon),39365638,National statistical services,No supported seasonality,Daily edit-count screen only
+PHLX Semiconductor Sector,PHLX Semiconductor Sector,1879928,Stock market indices,No supported seasonality,Daily edit-count screen only
+Solow residual,Solow residual,1827716,Economic indicators,No supported seasonality,Daily edit-count screen only
+Monetary Union Index of Consumer Prices,Monetary Union Index of Consumer Prices,17272429,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by labour force,List of countries by labour force,17797269,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries by access to improved sanitation facilities,List of countries by access to improved sanitation facilities,42834599,Lists of countries,No supported seasonality,Daily edit-count screen only
+External debt,External debt,535650,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Delegation theory,Delegation theory,37203342,Banking,No supported seasonality,Daily edit-count screen only
+Liquidity preference,Liquidity preference,3059780,Monetary policy,No supported seasonality,Daily edit-count screen only
+List of countries with highest military expenditure per capita,List of countries with highest military expenditure per capita,27582294,Government budgets,No supported seasonality,Daily edit-count screen only
+Parliament of Montenegro,Parliament of Montenegro,5264591,Parliaments by country,Weekly,Verified: Weekly
+The Official MENA Chart,The Official MENA Chart,74886399,Record charts,No supported seasonality,Daily edit-count screen only
+Adult R&B Songs,Adult R&B Songs,43188998,Billboard charts,No supported seasonality,Daily edit-count screen only
+Rock music,Rock music,25423,Music industry,Annual,Daily edit-count screen only
+NME,NME,156699,British record charts,No supported seasonality,Daily edit-count screen only
+Avto Plus,Avto Plus,57358924,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Anima: Gate of Memories,Anima: Gate of Memories,50859415,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Ashes Cricket,Ashes Cricket,57677903,Xbox One games,No supported seasonality,Daily edit-count screen only
+Backyard wrestling,Backyard wrestling,1529261,Professional wrestling,No supported seasonality,Daily edit-count screen only
+Southport F.C.,Southport F.C.,1239131,English Football League clubs,Annual,Daily edit-count screen only
+Wimbledon F.C.,Wimbledon F.C.,740757,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Minnesota Twins,Minnesota Twins,20050,Major League Baseball teams,Weekly,Daily edit-count screen only
+Sporting Kansas City,Sporting Kansas City,16857,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Washington Capitals,Washington Capitals,73125,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Eifel Grand Prix,2020 Eifel Grand Prix,64635673,Formula One Grands Prix,No supported seasonality,Daily edit-count screen only
+USSR Women's Chess Championship,USSR Women's Chess Championship,25768138,National chess championships,No supported seasonality,Daily edit-count screen only
+Energy Regulators Regional Association,Energy Regulators Regional Association,29946214,Energy economics,No supported seasonality,Daily edit-count screen only
+Inflation in Brazil,Inflation in Brazil,78820814,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Homeland Security,United States Department of Homeland Security,58236,United States federal executive departments,Annual,Daily edit-count screen only
+Noisy market hypothesis,Noisy market hypothesis,20958178,Financial markets,No supported seasonality,Daily edit-count screen only
+Scotland,Scotland,26994,Countries in Europe,No supported seasonality,Daily edit-count screen only
+Algeria,Algeria,358,Countries in Africa,No supported seasonality,Daily edit-count screen only
+List of North American countries by GDP (nominal) per capita,List of North American countries by GDP (nominal) per capita,43001602,Countries in North America,No supported seasonality,Daily edit-count screen only
+List of central banks of Africa,List of central banks of Africa,6736066,Central banks,No supported seasonality,Daily edit-count screen only
+Althing,Althing,118477,National legislatures,No supported seasonality,Daily edit-count screen only
+Lao Statistics Bureau,Lao Statistics Bureau,53194084,National statistical services,No supported seasonality,Daily edit-count screen only
+Capitalization-weighted index,Capitalization-weighted index,4614696,Stock market indices,No supported seasonality,Daily edit-count screen only
+Mean of Platts Singapore,Mean of Platts Singapore,17129374,Economic indicators,No supported seasonality,Daily edit-count screen only
+Food prices,Food prices,50745280,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by trade-to-GDP ratio,List of countries by trade-to-GDP ratio,58576610,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+Number of terrorist incidents by country,Number of terrorist incidents by country,51033153,Lists of countries,No supported seasonality,Daily edit-count screen only
+Misery index (economics),Misery index (economics),3313376,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Sales and trading,Sales and trading,28707082,Banking,No supported seasonality,Daily edit-count screen only
+Money supply,Money supply,168706,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budgetary policy,Budgetary policy,16830607,Government budgets,No supported seasonality,Daily edit-count screen only
+Parliament of Tunisia,Parliament of Tunisia,17501338,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Albums – Top 100 (Czech Republic),Albums – Top 100 (Czech Republic),63764802,Record charts,No supported seasonality,Daily edit-count screen only
+List of Hot 100 Airplay number-one singles of the 2000s,List of Hot 100 Airplay number-one singles of the 2000s,38808746,Billboard charts,No supported seasonality,Daily edit-count screen only
+Record sales,Record sales,57740729,Music industry,No supported seasonality,Daily edit-count screen only
+List of albums which have spent the most weeks on the UK Albums Chart,List of albums which have spent the most weeks on the UK Albums Chart,32833874,British record charts,Weekly,Daily edit-count screen only
+NWSL Rookie of the Month,NWSL Rookie of the Month,71277549,Association football player of the month awards,Combined excluded,Daily edit-count screen only
+Zamane,Zamane,60912312,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Apotheon,Apotheon,45335863,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Castlevania Advance Collection,Castlevania Advance Collection,77208709,Xbox One games,No supported seasonality,Daily edit-count screen only
+List of UFC bonus award recipients,List of UFC bonus award recipients,21114902,Ultimate Fighting Championship,Weekly,Daily edit-count screen only
+Kingdom Pro Wrestling,Kingdom Pro Wrestling,79498804,Professional wrestling,No supported seasonality,Daily edit-count screen only
+Scunthorpe United F.C.,Scunthorpe United F.C.,451167,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Newcastle United F.C.,Newcastle United F.C.,57802,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Houston Astros,Houston Astros,13894,Major League Baseball teams,Annual,Daily edit-count screen only
+Toronto FC,Toronto FC,4677863,Major League Soccer teams,Annual,Daily edit-count screen only
+Anaheim Ducks,Anaheim Ducks,73134,National Hockey League teams,Annual,Daily edit-count screen only
+Indianapolis 500,Indianapolis 500,159018,Formula One Grands Prix,Annual,Daily edit-count screen only
+Australian Correspondence Chess Championship,Australian Correspondence Chess Championship,3965507,National chess championships,No supported seasonality,Daily edit-count screen only
+Apollo's Fire (book),Apollo's Fire (book),37139601,Energy economics,No supported seasonality,Daily edit-count screen only
+Devaluation,Devaluation,603353,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Education,United States Department of Education,70919,United States federal executive departments,Annual,Daily edit-count screen only
+Nexo (company),Nexo (company),83229400,Financial markets,No supported seasonality,Daily edit-count screen only
+Ethiopia,Ethiopia,187749,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Guyana,Guyana,17238691,Countries in South America,No supported seasonality,Daily edit-count screen only
+Central Bank of Suriname,Central Bank of Suriname,8540431,Central banks,No supported seasonality,Daily edit-count screen only
+Parliament of Egypt,Parliament of Egypt,1913567,National legislatures,No supported seasonality,Daily edit-count screen only
+Institute of Statistical Mathematics,Institute of Statistical Mathematics,4744135,National statistical services,No supported seasonality,Daily edit-count screen only
+Stock market index,Stock market index,23408957,Stock market indices,No supported seasonality,Daily edit-count screen only
+Tax buoyancy,Tax buoyancy,37686518,Economic indicators,No supported seasonality,Daily edit-count screen only
+Measurement in economics,Measurement in economics,15197669,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by public sector size,List of countries by public sector size,48301237,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries by first MLB player,List of countries by first MLB player,21844774,Lists of countries,No supported seasonality,Daily edit-count screen only
+Household income,Household income,5888869,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Net interest spread,Net interest spread,11871466,Banking,No supported seasonality,Daily edit-count screen only
+Ewiger Pfennig,Ewiger Pfennig,71121089,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget process,Budget process,446456,Government budgets,No supported seasonality,Daily edit-count screen only
+Riksdag,Riksdag,158651,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Hit FM Top 100 Singles of the Year,Hit FM Top 100 Singles of the Year,60715545,Record charts,No supported seasonality,Daily edit-count screen only
+Heatseekers Albums,Heatseekers charts,2898379,Billboard charts,No supported seasonality,Daily edit-count screen only
+Mastering (audio),Mastering (audio),254878,Music industry,No supported seasonality,Daily edit-count screen only
+UK Country Airplay,UK Country Airplay,76413539,British record charts,No supported seasonality,Daily edit-count screen only
+MLS Player of the Month,MLS Player of the Month,21224337,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+Hi!!,Hi!!,70428311,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Battleborn (video game),Battleborn (video game),43246686,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Anna's Quest,Anna's Quest,62372930,Xbox One games,No supported seasonality,Daily edit-count screen only
+UFC Performance Institute,UFC Performance Institute,64222016,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Wrestling ring,Wrestling ring,5160881,Professional wrestling,No supported seasonality,Daily edit-count screen only
+Northampton Town F.C.,Northampton Town F.C.,425750,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Norwich City F.C.,Norwich City F.C.,248083,Premier League clubs,No supported seasonality,Daily edit-count screen only
+New York Yankees,New York Yankees,4848143,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Los Angeles FC,Los Angeles FC,44255607,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Toronto Maple Leafs,Toronto Maple Leafs,70155,National Hockey League teams,Within-month,Verified: Within-month
+Pescara Grand Prix,Coppa Acerbo,1222904,Formula One Grands Prix,No supported seasonality,Daily edit-count screen only
+Lebanese Chess Championship,Lebanese Chess Championship,13897149,National chess championships,No supported seasonality,Daily edit-count screen only
+Household electricity approach,Household electricity approach,11647747,Energy economics,No supported seasonality,Daily edit-count screen only
+Price mechanism,Price mechanism,2028306,Macroeconomics,Weekly,Daily edit-count screen only
+United States federal executive departments,United States federal executive departments,274238,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Digital banking,Digital banking,52920035,Financial markets,No supported seasonality,Daily edit-count screen only
+Myanmar,Myanmar,19457,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Ivory Coast,Ivory Coast,57744,Countries in Africa,Within-month,Verified: Within-month
+List of North American countries by GDP (nominal),List of North American countries by GDP (nominal),42982272,Countries in North America,No supported seasonality,Daily edit-count screen only
+Suriname,Suriname,26828,Countries in South America,No supported seasonality,Daily edit-count screen only
+Reserve Bank of India,Reserve Bank of India,277069,Central banks,Annual,Daily edit-count screen only
+Legislative Assembly of Samoa,Legislative Assembly of Samoa,4493493,National legislatures,No supported seasonality,Daily edit-count screen only
+Syrian Planning and Statistics Commission,Syrian Planning and Statistics Commission,83385665,National statistical services,No supported seasonality,Daily edit-count screen only
+UBS 100 Index,UBS 100 Index,71772589,Stock market indices,No supported seasonality,Daily edit-count screen only
+Divisia index,Divisia index,14511439,Economic indicators,No supported seasonality,Daily edit-count screen only
+Internet Domain Name Index,Internet Domain Name Index,33343461,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by mobile banking usage,List of countries by mobile banking usage,42643602,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries with alcohol prohibition,List of countries with alcohol prohibition,22932657,Lists of countries,No supported seasonality,Daily edit-count screen only
+Bribe Payers Index,Bribe Payers Index,7931633,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Conservation banking,Conservation banking,51910723,Banking,No supported seasonality,Daily edit-count screen only
+Shadow rate,Shadow rate,67130162,Monetary policy,No supported seasonality,Daily edit-count screen only
+Output budgeting,Output budgeting,215565,Government budgets,No supported seasonality,Daily edit-count screen only
+Parliament of Georgia,Parliament of Georgia,3471146,Parliaments by country,No supported seasonality,Daily edit-count screen only
+IMI International Top 20 Singles,IMI International Top 20 Singles,68775116,Record charts,Combined excluded,Daily edit-count screen only
+Billboard Year-End Global 200 singles of 2021,Billboard Year-End Global 200 singles of 2021,70321587,Billboard charts,No supported seasonality,Daily edit-count screen only
+LyricFind,LyricFind,81640496,Music industry,No supported seasonality,Daily edit-count screen only
+Official Progressive Albums Chart,Official Progressive Albums Chart,47717211,British record charts,No supported seasonality,Daily edit-count screen only
+Al Jamila,Al Jamila,35964889,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Anonymous;Code,Anonymous;Code,49341913,PlayStation 4 games,Annual,Daily edit-count screen only
+Boyfriend Dungeon,Boyfriend Dungeon,61648866,Xbox One games,No supported seasonality,Daily edit-count screen only
+Fulham F.C.,Fulham F.C.,11228,English Football League clubs,Within-month,Verified: Within-month
+Reading F.C.,Reading F.C.,168007,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Kansas City Royals,Kansas City Royals,16883,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+San Diego FC,San Diego FC,73821145,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Winnipeg Jets,Winnipeg Jets,31876081,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Bangladeshi Chess Championship,Bangladeshi Chess Championship,14350181,National chess championships,No supported seasonality,Daily edit-count screen only
+Energy return on investment,Energy return on investment,1228320,Energy economics,No supported seasonality,Daily edit-count screen only
+Price index,Price index,1355939,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of the Interior,United States Department of the Interior,70904,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Private electronic market,Private electronic market,15356047,Financial markets,No supported seasonality,Daily edit-count screen only
+Armenia,Armenia,10918072,Countries in Europe,No supported seasonality,Daily edit-count screen only
+Azerbaijan,Azerbaijan,746,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Zimbabwe,Zimbabwe,34399,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Dominican Republic,Dominican Republic,8060,Countries in North America,Annual,Daily edit-count screen only
+Peru,Peru,170691,Countries in South America,No supported seasonality,Daily edit-count screen only
+Bank of Spain,Bank of Spain,604654,Central banks,No supported seasonality,Daily edit-count screen only
+Palestinian Legislative Council,Palestinian Legislative Council,40067464,National legislatures,No supported seasonality,Daily edit-count screen only
+Bureau of Economic Analysis,Bureau of Economic Analysis,218330,National statistical services,No supported seasonality,Daily edit-count screen only
+List of countries by stock market capitalization,List of countries by stock market capitalization,68774894,Stock market indices,No supported seasonality,Daily edit-count screen only
+Market Systems Resilience Index,Market Systems Resilience Index,69093659,Economic indicators,No supported seasonality,Daily edit-count screen only
+C Series Index,C Series Index,30849310,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by exports,List of countries by exports,3001081,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of entities and changes in The World Factbook,List of entities and changes in The World Factbook,8216255,Lists of countries,No supported seasonality,Daily edit-count screen only
+List of countries by external debt,List of countries by external debt,3001143,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Depository bank,Depository bank,2890385,Banking,No supported seasonality,Daily edit-count screen only
+Market monetarism,Market monetarism,33382732,Monetary policy,No supported seasonality,Daily edit-count screen only
+Black budget,Black budget,704368,Government budgets,No supported seasonality,Daily edit-count screen only
+House of Representatives (Cyprus),House of Representatives (Cyprus),4497460,Parliaments by country,Annual,Daily edit-count screen only
+Muzooka Radio Chart,Muzooka Radio Chart,64089045,Record charts,No supported seasonality,Daily edit-count screen only
+K-pop Hot 100,K-pop Hot 100,32872125,Billboard charts,Annual,Daily edit-count screen only
+Galleria del Corso,Galleria del Corso,67565551,Music industry,No supported seasonality,Daily edit-count screen only
+Scottish Singles and Albums Charts,Scottish Singles and Albums Charts,26905588,British record charts,Weekly,Daily edit-count screen only
+Eredivisie Player of the Month,Eredivisie Player of the Month,72227147,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+Srpska zora (magazine),Srpska zora (magazine),82750903,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Blacklight: Retribution,Blacklight: Retribution,31985739,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+A Boy and His Blob,A Boy and His Blob,21833180,Xbox One games,No supported seasonality,Daily edit-count screen only
+Steven Cheung,Steven Cheung,70094344,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Rotherham Town F.C. (1878),Rotherham Town F.C. (1878),2329054,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Sheffield Wednesday F.C.,Sheffield Wednesday F.C.,177538,Premier League clubs,Combined excluded,Daily edit-count screen only
+Milwaukee Brewers,Milwaukee Brewers,20152,Major League Baseball teams,Within-month,Verified: Within-month
+Portland Timbers,Portland Timbers,22065337,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Buffalo Sabres,Buffalo Sabres,69918,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Icelandic Chess Championship,Icelandic Chess Championship,13364017,National chess championships,No supported seasonality,Daily edit-count screen only
+Curtailment in Chile,Curtailment in Chile,82571744,Energy economics,No supported seasonality,Daily edit-count screen only
+Marginal propensity to save,Marginal propensity to save,570963,Macroeconomics,No supported seasonality,Daily edit-count screen only
+List of federal agencies in the United States,List of federal agencies in the United States,58232,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Fundo de Investimento em Direitos Creditórios,Fundo de Investimento em Direitos Creditórios,12735113,Financial markets,No supported seasonality,Daily edit-count screen only
+Republic of Ireland,Republic of Ireland,14560,Countries in Europe,No supported seasonality,Daily edit-count screen only
+Gabon,Gabon,12027,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Barbados,Barbados,3455,Countries in North America,No supported seasonality,Daily edit-count screen only
+Colombia,Colombia,5222,Countries in South America,No supported seasonality,Daily edit-count screen only
+Bank of Latvia,Bank of Latvia,897371,Central banks,No supported seasonality,Daily edit-count screen only
+Oireachtas,Oireachtas,148746,National legislatures,Annual,Daily edit-count screen only
+National Statistics Institute (Spain),National Statistics Institute (Spain),3540931,National statistical services,Annual,Daily edit-count screen only
+SPI Extra,SPI Extra,60526620,Stock market indices,No supported seasonality,Daily edit-count screen only
+Value of Earth,Value of Earth,57617473,Economic indicators,No supported seasonality,Daily edit-count screen only
+RPIX,RPIX,8952732,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by gross fixed capital formation,List of countries by gross fixed capital formation,75655215,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries by annual cannabis use,List of countries by annual cannabis use,10925089,Lists of countries,No supported seasonality,Daily edit-count screen only
+Ease of doing business index,Ease of doing business index,6866136,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Liquidity coverage ratio,Basel III,27403620,Banking,No supported seasonality,Daily edit-count screen only
+Reserve requirement,Reserve requirement,911658,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget Memorandum (Netherlands),Budget Memorandum (Netherlands),47695281,Government budgets,No supported seasonality,Daily edit-count screen only
+National Assembly (Mauritius),National Assembly (Mauritius),4502169,Parliaments by country,Annual,Daily edit-count screen only
+Ultratop 50 Singles (Flanders),Ultratop 50 Singles (Flanders),81846626,Record charts,No supported seasonality,Daily edit-count screen only
+Timeline of K-pop at Billboard in the 2020s,Timeline of K-pop at Billboard in the 2020s,62882205,Billboard charts,No supported seasonality,Daily edit-count screen only
+"Record Store Day in Portland, Oregon","Record Store Day in Portland, Oregon",84764735,Music industry,No supported seasonality,Daily edit-count screen only
+2001 in British music charts,2001 in British music charts,22741083,British record charts,No supported seasonality,Daily edit-count screen only
+Bahrain Confidential,Bahrain Confidential,21788526,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Assault Suit Leynos 2,Assault Suit Leynos 2,59318930,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Blair Witch (video game),Blair Witch (video game),61614643,Xbox One games,No supported seasonality,Daily edit-count screen only
+List of UFC champions,List of UFC champions,2430098,Ultimate Fighting Championship,Weekly,Daily edit-count screen only
+Cheltenham Town F.C.,Cheltenham Town F.C.,451158,English Football League clubs,Combined excluded,Daily edit-count screen only
+Southampton F.C.,Southampton F.C.,81576,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Chicago White Sox,Chicago White Sox,5945,Major League Baseball teams,Annual,Daily edit-count screen only
+FC Dallas,FC Dallas,5117020,Major League Soccer teams,Annual,Daily edit-count screen only
+Vancouver Canucks,Vancouver Canucks,73133,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Japanese Chess Championship,Japanese Chess Championship,13978859,National chess championships,No supported seasonality,Daily edit-count screen only
+Energy balance (energy economics),Energy balance (energy economics),38317591,Energy economics,No supported seasonality,Daily edit-count screen only
+Law On State Enterprise (Soviet),Law On State Enterprise (Soviet),82565457,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of the Treasury,United States Department of the Treasury,53667,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Financial market,Financial market,41916,Financial markets,No supported seasonality,Daily edit-count screen only
+Kuwait,Kuwait,7515890,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Cape Verde,Cape Verde,18962637,Countries in Africa,Weekly,Daily edit-count screen only
+List of North American countries by GDP (PPP),List of North American countries by GDP (PPP),2248878,Countries in North America,Annual,Daily edit-count screen only
+Panama,Panama,22997,Countries in South America,Within-month,Verified: Within-month
+Bank of Botswana,Bank of Botswana,8087992,Central banks,No supported seasonality,Daily edit-count screen only
+Parliament of Poland,Parliament of Poland,2986705,National legislatures,No supported seasonality,Daily edit-count screen only
+Instituto Nacional de Estadística e Informática,Instituto Nacional de Estadística e Informática,1601336,National statistical services,No supported seasonality,Daily edit-count screen only
+SPI 20,SPI 20,60471504,Stock market indices,No supported seasonality,Daily edit-count screen only
+Global Gender Gap Report,Global Gender Gap Report,20299676,Economic indicators,Within-month,Verified: Within-month
+Consumer price index by country,Consumer price index by country,17532768,Price indices,No supported seasonality,Daily edit-count screen only
+Financial Development Index,Financial Development Index,42974629,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries with KFC franchises,List of countries with KFC franchises,36299046,Lists of countries,No supported seasonality,Daily edit-count screen only
+Net material product,Net material product,19188931,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+TARGET2-Securities,TARGET2-Securities,11814933,Banking,No supported seasonality,Daily edit-count screen only
+Money multiplier,Money multiplier,1290319,Monetary policy,No supported seasonality,Daily edit-count screen only
+Dependency ratio,Dependency ratio,591931,Government budgets,No supported seasonality,Daily edit-count screen only
+Parliament of the Central African Republic,Parliament of the Central African Republic,39199665,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Rádio – Top 100 (Slovakia),Rádio – Top 100 (Slovakia),33523904,Record charts,No supported seasonality,Daily edit-count screen only
+Billboard Top Country Singles of 1964,Billboard Top Country Singles of 1964,68223564,Billboard charts,No supported seasonality,Daily edit-count screen only
+Christian music industry,Christian music industry,159939,Music industry,No supported seasonality,Daily edit-count screen only
+List of best-selling albums of the 2010s in the United Kingdom,List of best-selling albums of the 2010s in the United Kingdom,45715957,British record charts,Annual,Daily edit-count screen only
+Football League Second Division Player of the Month,Football League Second Division Player of the Month,54063071,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+Looming (magazine),Looming (magazine),24141015,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Abyss Odyssey,Abyss Odyssey,43500402,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Apocalipsis (video game),Apocalipsis (video game),73166649,Xbox One games,No supported seasonality,Daily edit-count screen only
+Rochdale A.F.C.,Rochdale A.F.C.,451166,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Luton Town F.C.,Luton Town F.C.,18367,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Toronto Blue Jays,Toronto Blue Jays,30847,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+LA Galaxy,LA Galaxy,241880,Major League Soccer teams,Annual,Daily edit-count screen only
+Tampa Bay Lightning,Tampa Bay Lightning,73124,National Hockey League teams,Annual,Daily edit-count screen only
+Nicaraguan Chess Championship,Nicaraguan Chess Championship,65431869,National chess championships,No supported seasonality,Daily edit-count screen only
+Malthusianism,Malthusianism,1454728,Energy economics,Within-month,Verified: Within-month
+Military Keynesianism,Military Keynesianism,1181401,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Labor,United States Department of Labor,44273,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Market (economics),Market (economics),3736784,Financial markets,No supported seasonality,Daily edit-count screen only
+Andorra,Andorra,600,Countries in Europe,No supported seasonality,Daily edit-count screen only
+Laos,Laos,17752,Countries in Asia,No supported seasonality,Daily edit-count screen only
+São Tomé and Príncipe,São Tomé and Príncipe,20026306,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Honduras,Honduras,13394,Countries in North America,No supported seasonality,Daily edit-count screen only
+Ecuador,Ecuador,9334,Countries in South America,Within-month,Verified: Within-month
+Bank of Guatemala,Bank of Guatemala,9510886,Central banks,No supported seasonality,Daily edit-count screen only
+Parliament of Bhutan,Parliament of Bhutan,16573089,National legislatures,No supported seasonality,Daily edit-count screen only
+Ethiopian Statistical Service,Ethiopian Statistical Service,4242861,National statistical services,No supported seasonality,Daily edit-count screen only
+Total return index,Total return index,19883982,Stock market indices,No supported seasonality,Daily edit-count screen only
+Responsible Investment Brand Index,Responsible Investment Brand Index,68129724,Economic indicators,No supported seasonality,Daily edit-count screen only
+Quality bias,Quality bias,1477065,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by current account balance,List of countries by current account balance,1569826,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries with overseas military bases,List of countries with overseas military bases,38583341,Lists of countries,Annual,Daily edit-count screen only
+ISM Report On Business,ISM Report On Business,49397439,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Cash out refinancing,Cash out refinancing,4435550,Banking,No supported seasonality,Daily edit-count screen only
+Deficit hawk,Deficit hawk,1413329,Government budgets,No supported seasonality,Daily edit-count screen only
+State Great Khural,State Great Khural,2226080,Parliaments by country,No supported seasonality,Daily edit-count screen only
+HR Top 100,HR Top 100,44839449,Record charts,No supported seasonality,Daily edit-count screen only
+List of K-pop albums on the Billboard charts,List of K-pop albums on the Billboard charts,52210107,Billboard charts,Weekly,Daily edit-count screen only
+Impact of the COVID-19 pandemic on the music industry,Impact of the COVID-19 pandemic on the music industry,63550143,Music industry,No supported seasonality,Daily edit-count screen only
+Record Mirror,Record Mirror,2300282,British record charts,Annual,Daily edit-count screen only
+Football League Third Division Player of the Month,Football League Third Division Player of the Month,54064205,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+Hia (magazine),Hia (magazine),40652198,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Arcadian Atlas,Arcadian Atlas,74485077,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Backpack Hero,Backpack Hero,74303586,Xbox One games,Annual,Daily edit-count screen only
+UFC BJJ,UFC BJJ,80405503,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Rushden & Diamonds F.C.,Rushden & Diamonds F.C.,445776,English Football League clubs,Annual,Daily edit-count screen only
+AFC Bournemouth,AFC Bournemouth,451121,Premier League clubs,Annual,Daily edit-count screen only
+Miami Marlins,Miami Marlins,11278,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Real Salt Lake,Real Salt Lake,1053453,Major League Soccer teams,Annual,Daily edit-count screen only
+Dallas Stars,Dallas Stars,73135,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Luxembourg Chess Championship,Luxembourg Chess Championship,51730070,National chess championships,No supported seasonality,Daily edit-count screen only
+Earth Economics,Earth Economics,28437161,Energy economics,No supported seasonality,Daily edit-count screen only
+Ex-ante,Ex-ante,12232846,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Commerce,United States Department of Commerce,70243,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Market profile,Market profile,26454521,Financial markets,No supported seasonality,Daily edit-count screen only
+Liechtenstein,Liechtenstein,17810,Countries in Europe,Combined excluded,Daily edit-count screen only
+Pakistan,Pakistan,23235,Countries in Asia,No supported seasonality,Daily edit-count screen only
+List of South American countries and dependencies by GDP (PPP),List of South American countries and dependencies by GDP (PPP),2248901,Countries in South America,No supported seasonality,Daily edit-count screen only
+National Bank of Slovakia,National Bank of Slovakia,7400067,Central banks,No supported seasonality,Daily edit-count screen only
+Federal Parliament of Somalia,Federal Parliament of Somalia,36817385,National legislatures,No supported seasonality,Daily edit-count screen only
+Office for National Statistics,Office for National Statistics,324029,National statistical services,No supported seasonality,Daily edit-count screen only
+Swiss Performance Index,Swiss Performance Index,9668046,Stock market indices,No supported seasonality,Daily edit-count screen only
+Skyscraper Index,Skyscraper Index,20929142,Economic indicators,No supported seasonality,Daily edit-count screen only
+Cost-of-living index,Cost-of-living index,523113,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by number of billionaires,List of countries by number of billionaires,2998827,Lists of countries by economic indicator,Annual,Daily edit-count screen only
+List of countries by exchange rate regime,List of countries by exchange rate regime,1412377,Lists of countries,No supported seasonality,Daily edit-count screen only
+Social Progress Index,Social Progress Index,39174052,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Asset-based lending,Asset-based lending,1024226,Banking,No supported seasonality,Daily edit-count screen only
+Redenomination of the Azerbaijani manat,Redenomination of the Azerbaijani manat,74625868,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget freeze,Budget freeze,22684686,Government budgets,No supported seasonality,Daily edit-count screen only
+Parliament of Trinidad and Tobago,Parliament of Trinidad and Tobago,1460781,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Ultratop 50 Singles (Wallonia),Ultratop 50 Singles (Wallonia),81846697,Record charts,No supported seasonality,Daily edit-count screen only
+List of Radio & Records number-one adult alternative singles of the 1990s,List of Radio & Records number-one adult alternative singles of the 1990s,68396048,Billboard charts,No supported seasonality,Daily edit-count screen only
+How Music Works,How Music Works,37535206,Music industry,No supported seasonality,Daily edit-count screen only
+Media Research Information Bureau,Media Research Information Bureau,64194144,British record charts,No supported seasonality,Daily edit-count screen only
+Monthly magazine,Magazine,21001,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Brawlhalla,Brawlhalla,52596132,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Broforce,Broforce,39870194,Xbox One games,No supported seasonality,Daily edit-count screen only
+List of Pride Fighting Championships records,List of Pride Fighting Championships records,84456472,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+West Ham United F.C.,West Ham United F.C.,46417,English Football League clubs,Annual,Daily edit-count screen only
+Huddersfield Town A.F.C.,Huddersfield Town A.F.C.,236211,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Baltimore Orioles,Baltimore Orioles,4340,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Charlotte FC,Charlotte FC,62603062,Major League Soccer teams,Annual,Daily edit-count screen only
+Ottawa Senators,Ottawa Senators,22705,National Hockey League teams,No supported seasonality,Daily edit-count screen only
+Faroese Chess Championship,Faroese Chess Championship,53693158,National chess championships,No supported seasonality,Daily edit-count screen only
+"Human Ecology, Human Economy","Human Ecology, Human Economy",20078879,Energy economics,No supported seasonality,Daily edit-count screen only
+Beveridge curve,Beveridge curve,1485108,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Health and Human Services,United States Department of Health and Human Services,58250,United States federal executive departments,Within-month,Verified: Within-month
+Margin (finance),Margin (finance),2736859,Financial markets,No supported seasonality,Daily edit-count screen only
+Bahrain,Bahrain,18933277,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Mali,Mali,19127,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Jamaica,Jamaica,15660,Countries in North America,No supported seasonality,Daily edit-count screen only
+Central Bank of the Turkish Republic of Northern Cyprus,Central Bank of the Turkish Republic of Northern Cyprus,28719613,Central banks,No supported seasonality,Daily edit-count screen only
+National Assembly (Benin),National Assembly (Benin),4458651,National legislatures,No supported seasonality,Daily edit-count screen only
+List of statistical offices in Germany,List of statistical offices in Germany,27075127,National statistical services,Annual,Daily edit-count screen only
+Magazine cover indicator,Magazine cover indicator,23681514,Economic indicators,No supported seasonality,Daily edit-count screen only
+Fastmarkets MB,Fastmarkets MB,11376996,Price indices,No supported seasonality,Daily edit-count screen only
+Trillion dollar club (macroeconomics),Trillion dollar club (macroeconomics),18238359,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+Jewish population by country,Jewish population by country,1264936,Lists of countries,No supported seasonality,Daily edit-count screen only
+Jobless claims,Jobless claims,9124894,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Tax on cash withdrawal,Tax on cash withdrawal,6155109,Banking,No supported seasonality,Daily edit-count screen only
+List of monetary policy journals,List of monetary policy journals,81679912,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget Day,Budget Day,8950916,Government budgets,No supported seasonality,Daily edit-count screen only
+Italian Parliament,Italian Parliament,1417859,Parliaments by country,Annual,Daily edit-count screen only
+Chart hit,Record chart,1795886,Record charts,No supported seasonality,Daily edit-count screen only
+Hot Rap Songs,Hot Rap Songs,2528662,Billboard charts,Weekly,Daily edit-count screen only
+Oahu Music Company,Oahu Music Company,67579641,Music industry,No supported seasonality,Daily edit-count screen only
+2009 in British music charts,2009 in British music charts,21447332,British record charts,No supported seasonality,Daily edit-count screen only
+List of Scottish Professional Football League monthly award winners,List of Scottish Professional Football League monthly award winners,40749126,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+Ziligurti,Ziligurti,8889316,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Abzû,Abzû,43013404,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Call of Duty: Modern Warfare Remastered,Call of Duty: Modern Warfare Remastered,50401093,Xbox One games,No supported seasonality,Daily edit-count screen only
+World Extreme Cagefighting,World Extreme Cagefighting,6250151,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Manchester United F.C.,Manchester United F.C.,19961,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Cardiff City F.C.,Cardiff City F.C.,5624949,Premier League clubs,Annual,Daily edit-count screen only
+New York Mets,New York Mets,21728,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Columbus Crew,Columbus Crew,245695,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Nashville Predators,Nashville Predators,73140,National Hockey League teams,Weekly,Daily edit-count screen only
+Slovak Chess Championship,Slovak Chess Championship,20084463,National chess championships,No supported seasonality,Daily edit-count screen only
+Luminous efficacy,Luminous efficacy,1843931,Energy economics,No supported seasonality,Daily edit-count screen only
+Evolutionary economics,Evolutionary economics,162791,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of Transportation,United States Department of Transportation,58235,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+Low-volatility anomaly,Low-volatility anomaly,35761468,Financial markets,No supported seasonality,Daily edit-count screen only
+Central African Republic,Central African Republic,5478,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,27228,Countries in North America,No supported seasonality,Daily edit-count screen only
+Bolivarian countries,Bolivarian countries,44597105,Countries in South America,No supported seasonality,Daily edit-count screen only
+National Bank of Ukraine,National Bank of Ukraine,1567452,Central banks,No supported seasonality,Daily edit-count screen only
+Nitijela,Nitijela,4502133,National legislatures,No supported seasonality,Daily edit-count screen only
+Instituto Nacional de Estatística (Cape Verde),Instituto Nacional de Estatística (Cape Verde),52012867,National statistical services,No supported seasonality,Daily edit-count screen only
+Research quotient,Research quotient,65920230,Economic indicators,No supported seasonality,Daily edit-count screen only
+Historic Automobile Group,Historic Automobile Group,29002124,Price indices,No supported seasonality,Daily edit-count screen only
+List of sovereign states by number of broadband internet subscriptions,List of sovereign states by number of broadband internet subscriptions,16368217,Lists of countries by economic indicator,No supported seasonality,Daily edit-count screen only
+List of countries by guns and homicide,List of countries by guns and homicide,37932460,Lists of countries,No supported seasonality,Daily edit-count screen only
+Gross National Happiness,Gross National Happiness,1433722,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+High quality liquid assets,Liquidity regulation,55922118,Banking,No supported seasonality,Daily edit-count screen only
+Heatseekers charts,Heatseekers charts,2898379,Billboard charts,,Previously screened
+Record World,Record World,6222375,Record charts,,Previously screened
+Central bank put,Central bank put,72280588,Monetary policy,No supported seasonality,Daily edit-count screen only
+Rainy day fund,Rainy day fund,22154169,Government budgets,No supported seasonality,Daily edit-count screen only
+Northern Ireland Assembly,Northern Ireland Assembly,321991,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Contemporary hit radio,Contemporary hit radio,1428793,Record charts,No supported seasonality,Daily edit-count screen only
+TikTok Billboard Top 50,TikTok Billboard Top 50,74828384,Billboard charts,No supported seasonality,Daily edit-count screen only
+Sout El-Hob Records,Sout El-Hob Records,59818996,Music industry,No supported seasonality,Daily edit-count screen only
+2004 in British music charts,2004 in British music charts,22865770,British record charts,No supported seasonality,Daily edit-count screen only
+USL Super League Team of the Month,USL Super League Team of the Month,80144891,Association football player of the month awards,No supported seasonality,Daily edit-count screen only
+The Spektator,The Spektator,25991351,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Akai Katana,Akai Katana,35876108,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Butcher (video game),Butcher (video game),73498834,Xbox One games,No supported seasonality,Daily edit-count screen only
+UFC Hall of Fame,UFC Hall of Fame,22270081,Ultimate Fighting Championship,Combined excluded,Daily edit-count screen only
+Chelsea F.C.,Chelsea F.C.,7473,English Football League clubs,Annual,Daily edit-count screen only
+Detroit Tigers,Detroit Tigers,8579,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+Inter Miami CF,Inter Miami CF,41853326,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Colorado Avalanche,Colorado Avalanche,70948,National Hockey League teams,Annual,Daily edit-count screen only
+Lithuanian Chess Championship,Lithuanian Chess Championship,13657419,National chess championships,No supported seasonality,Daily edit-count screen only
+Net smelter return,Net smelter return,32430563,Energy economics,No supported seasonality,Daily edit-count screen only
+The Data Economy: Tools and Applications,The Data Economy: Tools and Applications,80475787,Macroeconomics,No supported seasonality,Daily edit-count screen only
+United States Department of State,United States Department of State,31975,United States federal executive departments,No supported seasonality,Daily edit-count screen only
+List of public corporations by market capitalization,List of public corporations by market capitalization,14094649,Financial markets,No supported seasonality,Daily edit-count screen only
+Cyprus,Cyprus,5593,Countries in Europe,Annual,Daily edit-count screen only
+Mongolia,Mongolia,19271,Countries in Asia,No supported seasonality,Daily edit-count screen only
+Eritrea,Eritrea,17238590,Countries in Africa,Annual,Daily edit-count screen only
+Sveriges Riksbank,Sveriges Riksbank,18932345,Central banks,No supported seasonality,Daily edit-count screen only
+Parliament of Saint Lucia,Parliament of Saint Lucia,4503828,National legislatures,No supported seasonality,Daily edit-count screen only
+National Statistics Office of Vietnam,National Statistics Office of Vietnam,48898174,National statistical services,No supported seasonality,Daily edit-count screen only
+S&P Leveraged Loan Index,S&P Leveraged Loan Index,26615353,Economic indicators,Annual,Daily edit-count screen only
+United States Chained Consumer Price Index,United States Chained Consumer Price Index,37984139,Price indices,No supported seasonality,Daily edit-count screen only
+List of countries by minimum wage,List of countries by minimum wage,4470657,Lists of countries by economic indicator,Annual,Daily edit-count screen only
+List of countries by total length of pipelines,List of countries by total length of pipelines,17907684,Lists of countries,No supported seasonality,Daily edit-count screen only
+Index of Economic Freedom,Index of Economic Freedom,345414,Macroeconomic indicators,No supported seasonality,Daily edit-count screen only
+Interest-free economy,Interest-free economy,33728114,Banking,No supported seasonality,Daily edit-count screen only
+Statutory liquidity ratio,Statutory liquidity ratio,4229712,Monetary policy,No supported seasonality,Daily edit-count screen only
+Budget crisis,Budget crisis,335082,Government budgets,No supported seasonality,Daily edit-count screen only
+Parliament of Eswatini,Parliament of Eswatini,3664676,Parliaments by country,No supported seasonality,Daily edit-count screen only
+G-Music,G-Music,35549786,Record charts,No supported seasonality,Daily edit-count screen only
+Australian music industry,Australian music industry,74652569,Music industry,Annual,Daily edit-count screen only
+List of best-selling albums of the 1960s in the United Kingdom,List of best-selling albums of the 1960s in the United Kingdom,33024976,British record charts,No supported seasonality,Daily edit-count screen only
+Première Ligue Player of the Month,Première Ligue Player of the Month,67413640,Association football player of the month awards,Combined excluded,Daily edit-count screen only
+Literary Club (magazine),Literary Club (magazine),35888916,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Angry Birds Star Wars,Angry Birds Star Wars,37260998,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+Bus Simulator 18,Bus Simulator 18,63944934,Xbox One games,No supported seasonality,Daily edit-count screen only
+List of UFC encyclopedia award recipients,List of UFC encyclopedia award recipients,78748763,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Darlington F.C.,Darlington F.C.,451159,English Football League clubs,Within-month,Verified: Within-month
+Manchester City F.C.,Manchester City F.C.,165813,Premier League clubs,No supported seasonality,Daily edit-count screen only
+San Francisco Giants,San Francisco Giants,28416,Major League Baseball teams,Annual,Daily edit-count screen only
+New England Revolution,New England Revolution,245711,Major League Soccer teams,No supported seasonality,Daily edit-count screen only
+Minnesota Wild,Minnesota Wild,73132,National Hockey League teams,Annual,Daily edit-count screen only
+Chilean Chess Championship,Chilean Chess Championship,1010313,National chess championships,No supported seasonality,Daily edit-count screen only
+Energy law,Energy law,18668456,Energy economics,No supported seasonality,Daily edit-count screen only
+Mesoeconomics,Mesoeconomics,3355693,Macroeconomics,No supported seasonality,Daily edit-count screen only
+Green trading,Green trading,4835156,Financial markets,No supported seasonality,Daily edit-count screen only
+Equatorial Guinea,Equatorial Guinea,9366,Countries in Africa,No supported seasonality,Daily edit-count screen only
+Antigua and Barbuda,Antigua and Barbuda,951,Countries in North America,No supported seasonality,Daily edit-count screen only
+National Bank of the Republic of Belarus,National Bank of the Republic of Belarus,14074666,Central banks,No supported seasonality,Daily edit-count screen only
+Parliament of Morocco,Parliament of Morocco,3681092,National legislatures,No supported seasonality,Daily edit-count screen only
+Bureau of Justice Statistics,Bureau of Justice Statistics,7185441,National statistical services,No supported seasonality,Daily edit-count screen only
+Kakwani index,Kakwani index,42604171,Economic indicators,No supported seasonality,Daily edit-count screen only
+Christmas Price Index,Christmas Price Index,14814890,Price indices,Annual,Daily edit-count screen only
+List of sovereign wealth funds by country,List of sovereign wealth funds by country,15410513,Lists of countries by economic indicator,Within-month,Daily edit-count screen only
+List of countries by metro rail network size,List of countries by metro rail network size,83774646,Lists of countries,No supported seasonality,Daily edit-count screen only
+Capitalism,Capitalism,5416,Banking,No supported seasonality,Daily edit-count screen only
+Negative interest on excess reserves,Negative interest on excess reserves,39102457,Monetary policy,No supported seasonality,Daily edit-count screen only
+Zimbabwe national budget,Zimbabwe national budget,75496843,Government budgets,Annual,Daily edit-count screen only
+Assembly of North Macedonia,Assembly of North Macedonia,4503223,Parliaments by country,No supported seasonality,Daily edit-count screen only
+Brazil Songs,Brazil Songs,72427849,Billboard charts,No supported seasonality,Daily edit-count screen only
+Professional audio store,Professional audio store,49278562,Music industry,No supported seasonality,Daily edit-count screen only
+UK singles chart records and statistics,UK singles chart records and statistics,1477679,British record charts,Weekly,Daily edit-count screen only
+EFL Young Player of the Month,EFL Young Player of the Month,34433978,Association football player of the month awards,Annual,Daily edit-count screen only
+Drvo znanja,Drvo znanja,4950690,Monthly magazines,No supported seasonality,Daily edit-count screen only
+Blade Arcus from Shining,Blade Arcus from Shining,48240234,PlayStation 4 games,No supported seasonality,Daily edit-count screen only
+The Ascent (video game),The Ascent (video game),65893567,Xbox One games,Annual,Daily edit-count screen only
+Acquisition of WWE by Endeavor,Acquisition of WWE by Endeavor,73454698,Ultimate Fighting Championship,No supported seasonality,Daily edit-count screen only
+Northwich Victoria F.C.,Northwich Victoria F.C.,19430905,English Football League clubs,No supported seasonality,Daily edit-count screen only
+Derby County F.C.,Derby County F.C.,4721303,Premier League clubs,No supported seasonality,Daily edit-count screen only
+Atlanta Braves,Atlanta Braves,2140,Major League Baseball teams,No supported seasonality,Daily edit-count screen only
+San Jose Earthquakes,San Jose Earthquakes,241873,Major League Soccer teams,Annual,Daily edit-count screen only

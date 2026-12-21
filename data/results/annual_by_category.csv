@@ -1,0 +1,21 @@
+policy,constraint,category,freshness_pct,mean_age_hours,crawls
+Constant Poisson,Fixed daily,sports,78.04191875951295,3.8878242355583845,437
+Constant Poisson,Fixed daily,finance,80.01210521308982,4.4083007600198485,310
+Constant Poisson,Fixed daily,politics,79.10636098427194,4.206986941956108,392
+Constant Poisson,Fixed daily,mathematics,91.03961187214612,2.5873488910204836,229
+Constant Poisson,Fixed daily,technology,70.64401477676303,5.151316633263484,457
+Constant Poisson,Flexible annual,sports,78.04191875951295,3.8878242355583845,437
+Constant Poisson,Flexible annual,finance,80.01210521308982,4.4083007600198485,310
+Constant Poisson,Flexible annual,politics,79.10636098427194,4.206986941956108,392
+Constant Poisson,Flexible annual,mathematics,91.03961187214612,2.5873488910204836,229
+Constant Poisson,Flexible annual,technology,70.64401477676303,5.151316633263484,457
+Weekday NHPP,Fixed daily,sports,77.51360350076106,4.031259738323744,436
+Weekday NHPP,Fixed daily,finance,79.5486459918823,4.479460464698193,311
+Weekday NHPP,Fixed daily,politics,80.24271308980215,3.760919079350231,393
+Weekday NHPP,Fixed daily,mathematics,90.44263698630138,3.018519930784551,228
+Weekday NHPP,Fixed daily,technology,70.27246163115169,5.393521512792697,457
+Weekday NHPP,Flexible annual,sports,75.87765093860986,4.443529785241029,430
+Weekday NHPP,Flexible annual,finance,80.6789542110604,4.117930493558503,311
+Weekday NHPP,Flexible annual,politics,81.34894089294777,3.3935661126745718,394
+Weekday NHPP,Flexible annual,mathematics,90.54369292237445,2.9178453845032424,230
+Weekday NHPP,Flexible annual,technology,70.01816971080669,5.5585029082415405,460

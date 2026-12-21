@@ -1,0 +1,474 @@
+requested_title,article,category,page_id,views_2024,months,status,selected,prewindow_revision_timestamp
+Game of Thrones,Game of Thrones,entertainment,20715044,5454774,12,rankable,True,2021-12-15T12:15:00Z
+Netflix,Netflix,entertainment,175537,4721157,12,rankable,True,2021-12-31T04:48:44Z
+Marvel Cinematic Universe,Marvel Cinematic Universe,entertainment,27306717,4662036,12,rankable,True,2021-12-30T02:11:15Z
+Minecraft,Minecraft,entertainment,27815578,3799069,12,rankable,True,2021-12-30T20:51:39Z
+Stranger Things,Stranger Things,entertainment,46301800,3667443,12,rankable,True,2021-12-29T22:44:54Z
+Academy Awards,Academy Awards,entertainment,324,3661106,12,rankable,True,2021-12-27T20:11:14Z
+Harry Potter,Harry Potter,entertainment,2387806,3566215,12,rankable,True,2021-12-24T20:42:47Z
+Breaking Bad,Breaking Bad,entertainment,14426270,3536786,12,rankable,True,2021-12-21T13:01:15Z
+The Sopranos,The Sopranos,entertainment,78242,3470812,12,rankable,True,2021-12-28T12:53:16Z
+Doctor Who,Doctor Who,entertainment,8209,3252719,12,rankable,True,2021-12-29T21:28:36Z
+The Walking Dead (TV series),The Walking Dead (TV series),entertainment,27676616,3242451,12,rankable,True,2021-12-13T09:15:20Z
+The Godfather,The Godfather,entertainment,2466773,3200054,12,rankable,True,2021-12-31T05:24:46Z
+Titanic (1997 film),Titanic (1997 film),entertainment,52371,3101295,12,rankable,True,2021-12-29T03:40:54Z
+Star Wars,Star Wars,entertainment,26678,3091461,12,rankable,True,2021-12-30T00:22:52Z
+The Office (American TV series),The Office (American TV series),entertainment,2995553,3032677,12,rankable,True,2021-12-31T02:05:57Z
+The Simpsons,The Simpsons,entertainment,29838,2849511,12,rankable,True,2021-12-31T02:38:46Z
+Friends,Friends,entertainment,11315,2556555,12,rankable,True,2021-12-29T03:59:18Z
+The Shawshank Redemption,The Shawshank Redemption,entertainment,30625,2519087,12,rankable,True,2021-12-29T12:12:07Z
+The Lord of the Rings,The Lord of the Rings,entertainment,29798,2394572,12,rankable,True,2021-12-28T10:35:48Z
+Saturday Night Live,Saturday Night Live,entertainment,763013,2360142,12,rankable,True,2021-12-30T04:20:10Z
+Better Call Saul,Better Call Saul,entertainment,32262767,2297334,12,rankable,False,
+The Matrix,The Matrix,entertainment,30007,2273739,12,rankable,False,
+The Dark Knight,The Dark Knight,entertainment,4276475,2224931,12,rankable,False,
+Spider-Man,Spider-Man,entertainment,27936,2139265,12,rankable,False,
+BBC,BBC,entertainment,19344654,2118222,12,rankable,False,
+Studio Ghibli,Studio Ghibli,entertainment,148415,2008273,12,rankable,False,
+Pulp Fiction,Pulp Fiction,entertainment,54173,1991096,12,rankable,False,
+Family Guy,Family Guy,entertainment,187586,1976064,12,rankable,False,
+The Crown (TV series),The Crown (TV series),entertainment,47048067,1946715,12,rankable,False,
+The Walt Disney Company,The Walt Disney Company,entertainment,37398,1941432,12,rankable,False,
+Batman,Batman,entertainment,4335,1898779,12,rankable,False,
+Avatar (2009 film),Avatar (2009 film),entertainment,4273140,1844744,12,rankable,False,
+South Park,South Park,entertainment,27977,1776737,12,rankable,False,
+Pokémon,Pokémon,entertainment,23745,1746961,12,rankable,False,
+Grand Theft Auto,Grand Theft Auto,entertainment,1355448,1716691,12,rankable,False,
+Seinfeld,Seinfeld,entertainment,28606,1663156,12,rankable,False,
+Star Trek,Star Trek,entertainment,17157886,1607232,12,rankable,False,
+The Wire,The Wire,entertainment,1102458,1528255,12,rankable,False,
+Rick and Morty,Rick and Morty,entertainment,41185040,1516452,12,rankable,False,
+Billboard Hot 100,Billboard Hot 100,entertainment,423161,1509774,12,rankable,False,
+Jurassic Park (film),Jurassic Park,entertainment,68485,1481373,12,rankable,False,
+Superman,Superman,entertainment,28381,1433875,12,rankable,False,
+Grammy Awards,Grammy Awards,entertainment,44635,1376654,12,rankable,False,
+Eurovision Song Contest,Eurovision Song Contest,entertainment,9954,1321346,12,rankable,False,
+Universal Pictures,Universal Pictures,entertainment,170326,1277571,12,rankable,False,
+Paramount Pictures,Paramount Pictures,entertainment,22918,1215412,12,rankable,False,
+Warner Bros.,Warner Bros.,entertainment,81891182,1119222,12,rankable,False,
+Disney+,Disney+,entertainment,57014419,1115061,12,rankable,False,
+HBO,HBO,entertainment,4765530,860105,12,rankable,False,
+Sesame Street,Sesame Street,entertainment,48064,850438,12,rankable,False,
+Billboard 200,Billboard 200,entertainment,730350,824761,12,rankable,False,
+Primetime Emmy Awards,Primetime Emmy Awards,entertainment,6579025,767839,12,rankable,False,
+Cannes Film Festival,Cannes Film Festival,entertainment,101460,547197,12,rankable,False,
+Tony Awards,Tony Awards,entertainment,54741,490082,12,rankable,False,
+British Academy Film Awards,British Academy Film Awards,entertainment,150200,473552,12,rankable,False,
+MTV Video Music Awards,MTV Video Music Awards,entertainment,295217,395043,12,rankable,False,
+Sundance Film Festival,Sundance Film Festival,entertainment,23943448,382229,12,rankable,False,
+Venice Film Festival,Venice Film Festival,entertainment,32497,201284,12,rankable,False,
+Golden Globe Awards,Golden Globes,entertainment,142724,15142,12,rankable,False,
+Bitcoin,Bitcoin,finance,28249265,2651608,12,rankable,True,2021-12-29T02:38:10Z
+United States dollar,United States dollar,finance,18717338,2056660,12,rankable,True,2021-12-20T16:50:51Z
+Great Depression,Great Depression,finance,19283335,1842840,12,rankable,True,2021-12-28T23:02:29Z
+Gross domestic product,Gross domestic product,finance,12594,1706656,12,rankable,True,2021-12-29T03:32:39Z
+Euro,Euro,finance,9472,1649969,12,rankable,True,2021-12-29T04:37:48Z
+Cryptocurrency,Cryptocurrency,finance,36662188,1586359,12,rankable,True,2021-12-23T14:25:39Z
+S&P 500,S&P 500,finance,170992,1336317,12,rankable,True,2021-12-27T03:24:11Z
+Dow Jones Industrial Average,Dow Jones Industrial Average,finance,47361,1136914,12,rankable,True,2021-12-16T05:23:04Z
+International Monetary Fund,International Monetary Fund,finance,15251,1005194,12,rankable,True,2021-12-30T14:47:29Z
+NASDAQ,Nasdaq,finance,21559,971743,12,rankable,True,2021-12-31T14:05:01Z
+Blockchain,Blockchain,finance,44065971,929186,12,rankable,True,2021-12-30T22:32:06Z
+Federal Reserve,Federal Reserve,finance,10819,849478,12,rankable,True,2021-12-29T04:57:00Z
+Hedge fund,Hedge fund,finance,14412,676636,12,rankable,True,2021-12-10T20:46:24Z
+Japanese yen,Japanese yen,finance,34392,666910,12,rankable,True,2021-12-28T02:39:33Z
+New York Stock Exchange,New York Stock Exchange,finance,21560,662428,12,rankable,True,2021-12-04T03:20:54Z
+Great Recession,Great Recession,finance,19337279,657879,12,rankable,True,2021-12-24T17:49:13Z
+Ethereum,Ethereum,finance,41754003,601503,12,rankable,True,2021-12-24T02:16:15Z
+Bretton Woods system,Bretton Woods system,finance,395888,564685,12,rankable,True,2021-12-16T13:33:40Z
+Inflation,Inflation,finance,38286,550446,12,rankable,True,2021-12-26T08:07:20Z
+Stock market,Stock market,finance,52328,502719,12,rankable,True,2021-12-29T10:58:07Z
+Foreign exchange market,Foreign exchange market,finance,648277,486808,12,rankable,False,
+Exchange-traded fund,Exchange-traded fund,finance,538170,459334,12,rankable,False,
+Gold standard,Gold standard,finance,37412,458073,12,rankable,False,
+Venture capital,Venture capital,finance,257210,437454,12,rankable,False,
+Mutual fund,Mutual fund,finance,226597,435464,12,rankable,False,
+Private equity,Private equity,finance,191280,406357,12,rankable,False,
+FTSE 100 Index,FTSE 100 Index,finance,497717,350457,12,rankable,False,
+Initial public offering,Initial public offering,finance,63879,341100,12,rankable,False,
+Bond (finance),Bond (finance),finance,60737,312090,12,rankable,False,
+Recession,Recession,finance,25382,310201,12,rankable,False,
+Investment banking,Investment banking,finance,163118,307888,12,rankable,False,
+Stock exchange,Stock exchange,finance,28168,304184,12,rankable,False,
+Bank of England,Bank of England,finance,4484,296000,12,rankable,False,
+Market capitalization,Market capitalization,finance,58829,282531,12,rankable,False,
+Nasdaq-100,Nasdaq-100,finance,479587,277363,12,rankable,False,
+Central bank,Central bank,finance,5666,246994,12,rankable,False,
+Interest rate,Interest rate,finance,163115,229159,12,rankable,False,
+Monetary policy,Monetary policy,finance,297032,216791,12,rankable,False,
+Dividend,Dividend,finance,41930,208616,12,rankable,False,
+European Central Bank,European Central Bank,finance,9474,207065,12,rankable,False,
+Index fund,Index fund,finance,106012,195019,12,rankable,False,
+Commercial bank,Commercial bank,finance,195493,191841,12,rankable,False,
+Bank for International Settlements,Bank for International Settlements,finance,38055,181752,12,rankable,False,
+Nikkei 225,Nikkei 225,finance,40293,178629,12,rankable,False,
+World Bank,World Bank Group,finance,36752,178009,12,rankable,False,
+Deflation,Deflation,finance,48847,177366,12,rankable,False,
+DAX,DAX,finance,34153,167860,12,rankable,False,
+Fiscal policy,Fiscal policy,finance,132645,143045,12,rankable,False,
+Capital market,Capital market,finance,41914,138733,12,rankable,False,
+Credit rating,Credit rating,finance,1194146,133006,12,rankable,False,
+Hang Seng Index,Hang Seng Index,finance,23476353,117859,12,rankable,False,
+Commodity market,Commodity market,finance,48190,102658,12,rankable,False,
+Money market,Money market,finance,236999,101230,12,rankable,False,
+Government bond,Government bond,finance,93768,92927,12,rankable,False,
+Bank of Japan,Bank of Japan,finance,188155,78323,12,rankable,False,
+People's Bank of China,People's Bank of China,finance,48906,74352,12,rankable,False,
+Yield curve,Yield curve,finance,547742,54287,12,rankable,False,
+International finance,International finance,finance,1799316,24852,12,rankable,False,
+Financial crisis of 2007–2008,2008 financial crisis,finance,32005855,5538,12,rankable,False,
+United States,United States,geography,3434750,16464150,12,rankable,True,2021-12-31T12:19:08Z
+India,India,geography,14533,11381076,12,rankable,True,2021-12-31T18:35:08Z
+United Kingdom,United Kingdom,geography,31717,8447108,12,rankable,True,2021-12-31T16:47:02Z
+Israel,Israel,geography,9282173,7495050,12,rankable,True,2021-12-28T06:37:36Z
+Australia,Australia,geography,4689264,6958958,12,rankable,True,2021-12-30T05:29:20Z
+Russia,Russia,geography,25391,6758604,12,rankable,True,2021-12-31T20:37:20Z
+China,China,geography,5405,6403011,12,rankable,True,2021-12-31T22:11:30Z
+Japan,Japan,geography,15573,6183068,12,rankable,True,2021-12-30T11:59:00Z
+Iran,Iran,geography,14653,6146240,12,rankable,True,2021-12-31T12:36:31Z
+New York City,New York City,geography,645042,6096938,12,rankable,True,2021-12-29T02:23:38Z
+Singapore,Singapore,geography,27318,5813350,12,rankable,True,2021-12-22T23:31:28Z
+Canada,Canada,geography,5042916,5775469,12,rankable,True,2021-12-29T01:35:05Z
+Turkey,Turkey,geography,11125639,5436868,12,rankable,True,2021-12-31T09:07:37Z
+Germany,Germany,geography,11867,5379114,12,rankable,True,2021-12-30T19:50:10Z
+Taiwan,Taiwan,geography,25734,4958491,12,rankable,True,2021-12-30T22:23:04Z
+France,France,geography,5843419,4779627,12,rankable,True,2021-12-27T06:54:57Z
+Philippines,Philippines,geography,23440,4746464,12,rankable,True,2021-12-31T03:30:18Z
+Indonesia,Indonesia,geography,14579,4578852,12,rankable,True,2021-12-29T06:58:00Z
+Netherlands,Netherlands,geography,21148,4433164,12,rankable,True,2021-12-31T00:22:13Z
+United Arab Emirates,United Arab Emirates,geography,69328,4303509,12,rankable,True,2021-12-31T04:42:15Z
+South Africa,South Africa,geography,17416221,4270992,12,rankable,False,
+Saudi Arabia,Saudi Arabia,geography,349303,4181184,12,rankable,False,
+New Zealand,New Zealand,geography,4913064,4113342,12,rankable,False,
+Switzerland,Switzerland,geography,26748,3951681,12,rankable,False,
+Mexico,Mexico,geography,3966054,3947216,12,rankable,False,
+Ukraine,Ukraine,geography,31750,3936206,12,rankable,False,
+South Korea,South Korea,geography,27019,3886531,12,rankable,False,
+Hong Kong,Hong Kong,geography,13404,3856471,12,rankable,False,
+Brazil,Brazil,geography,3383,3842992,12,rankable,False,
+London,London,geography,17867,3750408,12,rankable,False,
+North Korea,North Korea,geography,21255,3724192,12,rankable,False,
+Italy,Italy,geography,14532,3704823,12,rankable,False,
+Spain,Spain,geography,26667,3677649,12,rankable,False,
+Vietnam,Vietnam,geography,202354,3665363,12,rankable,False,
+Thailand,Thailand,geography,30128,3534318,12,rankable,False,
+Mount Everest,Mount Everest,geography,42179,3421971,12,rankable,False,
+Poland,Poland,geography,22936,3403956,12,rankable,False,
+Argentina,Argentina,geography,18951905,3288172,12,rankable,False,
+Los Angeles,Los Angeles,geography,18110,3274247,12,rankable,False,
+Nigeria,Nigeria,geography,21383,3101186,12,rankable,False,
+Egypt,Egypt,geography,8087628,3014565,12,rankable,False,
+Portugal,Portugal,geography,23033,2964337,12,rankable,False,
+Sweden,Sweden,geography,5058739,2919930,12,rankable,False,
+Dubai,Dubai,geography,211583,2836919,12,rankable,False,
+Austria,Austria,geography,26964606,2746605,12,rankable,False,
+Belgium,Belgium,geography,3343,2728841,12,rankable,False,
+Denmark,Denmark,geography,76972,2719049,12,rankable,False,
+Greece,Greece,geography,12108,2718368,12,rankable,False,
+Norway,Norway,geography,21241,2627868,12,rankable,False,
+Finland,Finland,geography,10577,2575491,12,rankable,False,
+Iceland,Iceland,geography,14531,2565833,12,rankable,False,
+Tokyo,Tokyo,geography,30057,2460185,12,rankable,False,
+Paris,Paris,geography,22989,2408397,12,rankable,False,
+Iraq,Iraq,geography,7515928,2354340,12,rankable,False,
+Rome,Rome,geography,25458,1872229,12,rankable,False,
+Kenya,Kenya,geography,188171,1809405,12,rankable,False,
+Mediterranean Sea,Mediterranean Sea,geography,19006,1292391,12,rankable,False,
+Sahara,Sahara,geography,325363,865514,12,rankable,False,
+Kyoto,Kyoto,geography,37652,824002,12,rankable,False,
+Amazon River,Amazon River,geography,1701,680630,12,rankable,False,
+Zero,0,mathematics,34513,1954800,12,rankable,True,2021-12-29T20:54:48Z
+Fibonacci sequence,Fibonacci sequence,mathematics,10918,1921485,12,rankable,True,2021-12-24T14:10:15Z
+Pi,Pi,mathematics,23601,1906143,12,rankable,True,2021-12-25T23:39:44Z
+Normal distribution,Normal distribution,mathematics,21462,1860818,12,rankable,True,2021-11-30T13:57:00Z
+Standard deviation,Standard deviation,mathematics,27590,1793727,12,rankable,True,2021-11-23T14:52:35Z
+Mathematics,Mathematics,mathematics,18831,1705658,12,rankable,True,2021-12-24T10:52:53Z
+Prime number,Prime number,mathematics,23666,1377679,12,rankable,True,2021-12-27T22:26:30Z
+Euler's number,E (mathematical constant),mathematics,9633,1248065,12,rankable,True,2021-12-28T02:10:40Z
+Golden ratio,Golden ratio,mathematics,12386,1231752,12,rankable,True,2021-12-29T05:18:03Z
+Bayes' theorem,Bayes' theorem,mathematics,49569,1165965,12,rankable,True,2021-12-27T07:03:31Z
+Poisson distribution,Poisson distribution,mathematics,23009144,1154373,12,rankable,True,2021-12-28T22:00:15Z
+Fourier transform,Fourier transform,mathematics,52247,1007336,12,rankable,True,2021-12-12T20:13:29Z
+Pythagorean theorem,Pythagorean theorem,mathematics,26513034,1004594,12,rankable,True,2021-12-27T18:08:45Z
+Calculus,Calculus,mathematics,5176,844894,12,rankable,True,2021-12-24T16:29:34Z
+Game theory,Game theory,mathematics,11924,822338,12,rankable,True,2021-12-27T13:58:22Z
+Exponential distribution,Exponential distribution,mathematics,45906,793738,12,rankable,True,2021-12-16T18:08:00Z
+Matrix (mathematics),Matrix (mathematics),mathematics,20556859,669253,12,rankable,True,2021-12-31T07:32:12Z
+Eigenvalues and eigenvectors,Eigenvalues and eigenvectors,mathematics,2161429,664874,12,rankable,True,2021-12-18T08:20:30Z
+Riemann hypothesis,Riemann hypothesis,mathematics,19344125,657673,12,rankable,True,2021-12-31T06:58:15Z
+Monte Carlo method,Monte Carlo method,mathematics,56098,651559,12,rankable,True,2021-11-12T03:44:48Z
+Algebra,Algebra,mathematics,18716923,617638,12,rankable,False,
+Natural number,Natural number,mathematics,21474,600551,12,rankable,False,
+Central limit theorem,Central limit theorem,mathematics,39406,590172,12,rankable,False,
+Fermat's Last Theorem,Fermat's Last Theorem,mathematics,19021953,556046,12,rankable,False,
+Integer,Integer,mathematics,14563,540917,12,rankable,False,
+Markov chain,Markov chain,mathematics,60876,540156,12,rankable,False,
+Laplace transform,Laplace transform,mathematics,18610,538762,12,rankable,False,
+Determinant,Determinant,mathematics,8468,536881,12,rankable,False,
+Complex number,Complex number,mathematics,5826,526490,12,rankable,False,
+Collatz conjecture,Collatz conjecture,mathematics,37895,523315,12,rankable,False,
+Statistics,Statistics,mathematics,26685,522411,12,rankable,False,
+P versus NP problem,P versus NP problem,mathematics,6115,486996,12,rankable,False,
+Geometry,Geometry,mathematics,18973446,480365,12,rankable,False,
+Rational number,Rational number,mathematics,19727024,474721,12,rankable,False,
+Real number,Real number,mathematics,20646438,464283,12,rankable,False,
+Infinity,Infinity,mathematics,20110824,438205,12,rankable,False,
+Topology,Topology,mathematics,29954,402335,12,rankable,False,
+Graph theory,Graph theory,mathematics,12401,395170,12,rankable,False,
+Euler's identity,Euler's identity,mathematics,46740,381893,12,rankable,False,
+Law of large numbers,Law of large numbers,mathematics,157055,379467,12,rankable,False,
+Vector space,Vector space,mathematics,32370,373518,12,rankable,False,
+Trigonometry,Trigonometry,mathematics,18717261,353488,12,rankable,False,
+Differential equation,Differential equation,mathematics,1424309,347976,12,rankable,False,
+Linear algebra,Linear algebra,mathematics,18422,345801,12,rankable,False,
+Set theory,Set theory,mathematics,27553,342856,12,rankable,False,
+Probability,Probability,mathematics,22934,338739,12,rankable,False,
+Discrete mathematics,Discrete mathematics,mathematics,8492,303352,12,rankable,False,
+Number theory,Number theory,mathematics,21527,302468,12,rankable,False,
+Partial differential equation,Partial differential equation,mathematics,52564,280779,12,rankable,False,
+Goldbach's conjecture,Goldbach's conjecture,mathematics,44758,276555,12,rankable,False,
+Euclidean geometry,Euclidean geometry,mathematics,9417,276241,12,rankable,False,
+Combinatorics,Combinatorics,mathematics,5170,206033,12,rankable,False,
+Pigeonhole principle,Pigeonhole principle,mathematics,54217,190464,12,rankable,False,
+Mathematical logic,Mathematical logic,mathematics,19636,189000,12,rankable,False,
+Imaginary unit,Imaginary unit,mathematics,52358,186941,12,rankable,False,
+Abstract algebra,Abstract algebra,mathematics,19616384,153725,12,rankable,False,
+Complex analysis,Complex analysis,mathematics,5759,149773,12,rankable,False,
+Numerical analysis,Numerical analysis,mathematics,21506,138960,12,rankable,False,
+Real analysis,Real analysis,mathematics,26478,114339,12,rankable,False,
+Lok Sabha,Lok Sabha,politics,275456,5036186,12,rankable,True,2021-12-24T12:58:04Z
+President of the United States,President of the United States,politics,24113,4958561,12,rankable,True,2021-12-31T04:32:59Z
+Republican Party (United States),Republican Party (United States),politics,32070,4314340,12,rankable,True,2021-12-30T11:57:24Z
+Democratic Party (United States),Democratic Party (United States),politics,5043544,3983895,12,rankable,True,2021-12-30T16:30:07Z
+NATO,NATO,politics,21133,3901426,12,rankable,True,2021-12-25T21:29:36Z
+Electoral College (United States),United States Electoral College,politics,85533,3338835,12,rankable,True,2021-12-21T21:27:32Z
+European Union,European Union,politics,9317,3278563,12,rankable,True,2021-12-31T07:30:17Z
+United States House of Representatives,United States House of Representatives,politics,19468510,2976019,12,rankable,True,2021-12-27T17:48:35Z
+United Nations,United Nations,politics,31769,2820113,12,rankable,True,2021-12-31T16:55:57Z
+Prime Minister of the United Kingdom,Prime Minister of the United Kingdom,politics,24150,2594261,12,rankable,True,2021-12-31T22:56:05Z
+Labour Party (UK),Labour Party (UK),politics,19279158,2404370,12,rankable,True,2021-12-30T22:49:37Z
+United States Senate,United States Senate,politics,24909346,2257577,12,rankable,True,2021-12-07T20:10:33Z
+Rajya Sabha,Rajya Sabha,politics,232210,2198034,12,rankable,True,2021-12-29T08:07:37Z
+Prime Minister of India,Prime Minister of India,politics,24452,2179697,12,rankable,True,2021-12-31T16:19:01Z
+Conservative Party (UK),Conservative Party (UK),politics,32113,1856829,12,rankable,True,2021-12-24T12:58:45Z
+Supreme Court of the United States,Supreme Court of the United States,politics,31737,1680242,12,rankable,True,2021-12-22T23:00:41Z
+G7,G7,politics,1196634,1570486,12,rankable,True,2021-12-31T17:10:52Z
+Vice President of the United States,Vice President of the United States,politics,32759,1523248,12,rankable,True,2021-12-28T02:51:32Z
+United States Congress,United States Congress,politics,31756,1344940,12,rankable,True,2021-12-31T10:19:30Z
+G20,G20,politics,2206608,1333151,12,rankable,True,2021-12-30T09:16:47Z
+House of Commons of the United Kingdom,House of Commons of the United Kingdom,politics,13828,1229359,12,rankable,False,
+Chinese Communist Party,Chinese Communist Party,politics,7175,1190016,12,rankable,False,
+Democracy,Democracy,politics,7959,1184935,12,rankable,False,
+House of Lords,House of Lords,politics,13658,1094438,12,rankable,False,
+Parliament of India,Parliament of India,politics,410238,1058477,12,rankable,False,
+European Parliament,European Parliament,politics,9581,1017899,12,rankable,False,
+Government of India,Government of India,politics,553883,880209,12,rankable,False,
+Parliament of the United Kingdom,Parliament of the United Kingdom,politics,13964,837920,12,rankable,False,
+United Nations Security Council,United Nations Security Council,politics,31956,817562,12,rankable,False,
+Constitutional monarchy,Constitutional monarchy,politics,5649,794687,12,rankable,False,
+President of France,President of France,politics,24899,770298,12,rankable,False,
+National Assembly (France),National Assembly (France),politics,299616,729486,12,rankable,False,
+Chancellor of Germany,Chancellor of Germany,politics,20890626,664482,12,rankable,False,
+Republic,Republic,politics,25536,653321,12,rankable,False,
+Bundestag,Bundestag,politics,3768,651828,12,rankable,False,
+President of Russia,President of Russia,politics,239646,633089,12,rankable,False,
+Parliamentary system,Parliamentary system,politics,182113,544669,12,rankable,False,
+Prime Minister of Japan,Prime Minister of Japan,politics,24833,527530,12,rankable,False,
+African Union,African Union,politics,10634933,526958,12,rankable,False,
+Presidential system,Presidential system,politics,206578,460350,12,rankable,False,
+Prime Minister of Canada,Prime Minister of Canada,politics,24135,457514,12,rankable,False,
+Political party,Political party,politics,23996,455327,12,rankable,False,
+Federalism,Federalism,politics,11542,453148,12,rankable,False,
+Prime Minister of Australia,Prime Minister of Australia,politics,24117,395049,12,rankable,False,
+United Nations General Assembly,United Nations General Assembly,politics,31957,379042,12,rankable,False,
+Political spectrum,Political spectrum,politics,23490,375721,12,rankable,False,
+European Commission,European Commission,politics,9974,374965,12,rankable,False,
+State Duma,State Duma,politics,1010187,334277,12,rankable,False,
+National Diet,National Diet,politics,163847,331778,12,rankable,False,
+National People's Congress,National People's Congress,politics,38878740,314248,12,rankable,False,
+Parliament of Canada,Parliament of Canada,politics,87446,256539,12,rankable,False,
+House of Representatives (Japan),House of Representatives (Japan),politics,217778,252798,12,rankable,False,
+European Council,European Council,politics,9582,229998,12,rankable,False,
+President of the People's Republic of China,President of China,politics,47747524,207152,12,rankable,False,
+Council of the European Union,Council of the European Union,politics,5866,182792,12,rankable,False,
+Parliament of Australia,Parliament of Australia,politics,302298,159442,12,rankable,False,
+Government of China,Politics of China,politics,23239,156415,12,rankable,False,
+Federal Assembly (Russia),Federal Assembly (Russia),politics,1268571,89198,12,rankable,False,
+State Council of the People's Republic of China,State Council of China,politics,44498,1297,12,rankable,False,
+Earth,Earth,science,9228,5071368,12,rankable,True,2021-12-31T01:39:48Z
+Periodic table,Periodic table,science,23053,4702042,12,rankable,True,2021-12-23T13:55:31Z
+Sun,Sun,science,26751,2855551,12,rankable,True,2021-12-30T20:40:41Z
+Moon,Moon,science,19331,2385132,12,rankable,True,2021-12-30T06:15:29Z
+Black hole,Black hole,science,4650,2307614,12,rankable,True,2021-12-29T03:06:57Z
+Solar System,Solar System,science,26903,2285353,12,rankable,True,2021-12-28T20:28:35Z
+Jupiter,Jupiter,science,38930,2014214,12,rankable,True,2021-12-30T06:16:02Z
+Apollo 11,Apollo 11,science,662,1995467,12,rankable,True,2021-12-21T04:23:43Z
+International Space Station,International Space Station,science,15043,1872896,12,rankable,True,2021-12-30T14:52:34Z
+Mars,Mars,science,14640471,1789892,12,rankable,True,2021-12-31T13:27:13Z
+Dinosaur,Dinosaur,science,8311,1760207,12,rankable,True,2021-12-30T17:54:24Z
+Venus,Venus,science,32745,1678066,12,rankable,True,2021-12-30T06:15:08Z
+Water,Water,science,33306,1628970,12,rankable,True,2021-12-30T17:59:13Z
+Milky Way,Milky Way,science,2589714,1574683,12,rankable,True,2021-12-28T20:10:10Z
+Saturn,Saturn,science,44474,1554418,12,rankable,True,2021-12-30T06:16:12Z
+Pluto,Pluto,science,44469,1545837,12,rankable,True,2021-12-31T09:56:26Z
+Quantum mechanics,Quantum mechanics,science,25202,1449599,12,rankable,True,2021-12-27T11:51:07Z
+Voyager 1,Voyager 1,science,32781,1446986,12,rankable,True,2021-12-15T13:20:34Z
+NASA,NASA,science,18426568,1409661,12,rankable,True,2021-12-27T04:48:38Z
+Big Bang,Big Bang,science,4116,1403176,12,rankable,True,2021-12-20T06:09:19Z
+Mercury (planet),Mercury (planet),science,19694,1374193,12,rankable,False,
+Neptune,Neptune,science,19003265,1264310,12,rankable,False,
+Tyrannosaurus,Tyrannosaurus,science,30467,1223127,12,rankable,False,
+Universe,Universe,science,31880,1168683,12,rankable,False,
+Climate change,Climate change,science,5042951,1152175,12,rankable,False,
+Uranus,Uranus,science,44475,1149896,12,rankable,False,
+Earthquake,Earthquake,science,10106,1138991,12,rankable,False,
+Dark matter,Dark matter,science,8651,1089587,12,rankable,False,
+Hydrogen,Hydrogen,science,13255,1010628,12,rankable,False,
+DNA,DNA,science,7955,998265,12,rankable,False,
+Higgs boson,Higgs boson,science,20556903,992710,12,rankable,False,
+Volcano,Volcano,science,32571,935927,12,rankable,False,
+Andromeda Galaxy,Andromeda Galaxy,science,74331,851551,12,rankable,False,
+James Webb Space Telescope,James Webb Space Telescope,science,434221,814417,12,rankable,False,
+Oxygen,Oxygen,science,22303,809481,12,rankable,False,
+Plate tectonics,Plate tectonics,science,24944,797855,12,rankable,False,
+Virus,Virus,science,19167679,767064,12,rankable,False,
+Photosynthesis,Photosynthesis,science,24544,762801,12,rankable,False,
+Space Shuttle,Space Shuttle,science,28189,709994,12,rankable,False,
+Atom,Atom,science,902,698911,12,rankable,False,
+Bacterium,Bacteria,science,9028799,685356,12,rankable,False,
+Carbon,Carbon,science,5299,663211,12,rankable,False,
+Hubble Space Telescope,Hubble Space Telescope,science,40203,615682,12,rankable,False,
+General relativity,General relativity,science,12024,581688,12,rankable,False,
+Evolution,Evolution,science,9236,577989,12,rankable,False,
+Cell (biology),Cell (biology),science,4230,551995,12,rankable,False,
+Chemical element,Chemical element,science,5659,549007,12,rankable,False,
+Neutrino,Neutrino,science,21485,469112,12,rankable,False,
+Standard Model,Standard Model,science,47641,434848,12,rankable,False,
+Dark energy,Dark energy,science,19604228,412178,12,rankable,False,
+Special relativity,Special relativity,science,26962,405872,12,rankable,False,
+Genetics,Genetics,science,12266,367092,12,rankable,False,
+Ozone layer,Ozone layer,science,22834,353879,12,rankable,False,
+Natural selection,Natural selection,science,21147,314577,12,rankable,False,
+RNA,RNA,science,25758,307943,12,rankable,False,
+European Space Agency,European Space Agency,science,10363,262896,12,rankable,False,
+Immune system,Immune system,science,14958,254076,12,rankable,False,
+Human genome,Human genome,science,42888,215601,12,rankable,False,
+Vaccination,Vaccination,science,32473,137859,12,rankable,False,
+Indian Premier League,Indian Premier League,sports,13260340,24735041,12,rankable,True,2021-12-29T12:34:46Z
+Premier League,Premier League,sports,11250,9971879,12,rankable,True,2021-12-24T08:35:36Z
+UEFA Champions League,UEFA Champions League,sports,44220,9272526,12,rankable,True,2021-12-31T20:42:52Z
+UEFA European Championship,UEFA European Championship,sports,249510,6352510,12,rankable,True,2021-12-18T21:23:22Z
+FIFA World Cup,FIFA World Cup,sports,11370,5138372,12,rankable,True,2021-12-25T03:52:33Z
+Olympic Games,Olympic Games,sports,22576,4011549,12,rankable,True,2021-12-10T11:14:09Z
+Super Bowl,Super Bowl,sports,27718,3778361,12,rankable,True,2021-12-31T02:41:38Z
+National Basketball Association,National Basketball Association,sports,22093,3570230,12,rankable,True,2021-12-30T20:36:39Z
+Copa América,Copa América,sports,250675,3484575,12,rankable,True,2021-12-14T16:15:45Z
+Australian Open,Australian Open,sports,97851,3285251,12,rankable,True,2021-12-29T14:34:27Z
+La Liga,La Liga,sports,37981,3218669,12,rankable,True,2021-12-29T01:06:37Z
+Formula One,Formula One,sports,10854,2924390,12,rankable,True,2021-12-31T22:31:30Z
+National Football League,National Football League,sports,21211,2859324,12,rankable,True,2021-12-24T04:21:06Z
+Association football,Association football,sports,10568,2452471,12,rankable,True,2021-12-31T12:17:32Z
+Bundesliga,Bundesliga,sports,686142,2373800,12,rankable,True,2021-12-31T01:21:52Z
+Summer Olympic Games,Summer Olympic Games,sports,27566,2279274,12,rankable,True,2021-12-24T20:37:30Z
+Chess,Chess,sports,5134,2184003,12,rankable,True,2021-12-30T00:07:40Z
+Cricket,Cricket,sports,25675557,2178254,12,rankable,True,2021-12-23T16:44:13Z
+Serie A,Serie A,sports,15496,2162685,12,rankable,True,2021-12-26T19:45:05Z
+Ultimate Fighting Championship,Ultimate Fighting Championship,sports,169660,2143130,12,rankable,True,2021-12-31T08:48:39Z
+Cricket World Cup,Cricket World Cup,sports,7239,2025761,12,rankable,False,
+National Hockey League,National Hockey League,sports,21809,1765661,12,rankable,False,
+Major League Baseball,Major League Baseball,sports,38776,1711751,12,rankable,False,
+Basketball,Basketball,sports,3921,1594521,12,rankable,False,
+Wimbledon Championships,Wimbledon Championships,sports,91195,1426922,12,rankable,False,
+Stanley Cup,Stanley Cup,sports,66968,1302096,12,rankable,False,
+Volleyball,Volleyball,sports,32558,1236813,12,rankable,False,
+Winter Olympic Games,Winter Olympic Games,sports,34069,1224720,12,rankable,False,
+Badminton,Badminton,sports,3956,1219968,12,rankable,False,
+French Open,French Open,sports,147724,1201004,12,rankable,False,
+Ligue 1,Ligue 1,sports,1082929,1181483,12,rankable,False,
+World Series,World Series,sports,23489161,1068830,12,rankable,False,
+US Open (tennis),US Open (tennis),sports,82729,1059578,12,rankable,False,
+Marathon,Marathon,sports,49132,1056584,12,rankable,False,
+Baseball,Baseball,sports,3850,945511,12,rankable,False,
+Six Nations Championship,Six Nations Championship,sports,26547,939537,12,rankable,False,
+Masters Tournament,Masters Tournament,sports,157211,917012,12,rankable,False,
+Paralympic Games,Paralympic Games,sports,67537,904300,12,rankable,False,
+Tour de France,Tour de France,sports,30498,900028,12,rankable,False,
+Tennis,Tennis,sports,29773,816707,12,rankable,False,
+Rugby union,Rugby union,sports,25405,784992,12,rankable,False,
+The Open Championship,The Open Championship,sports,176725,755667,12,rankable,False,
+Mixed martial arts,Mixed martial arts,sports,228344,710450,12,rankable,False,
+Boxing,Boxing,sports,4243,710167,12,rankable,False,
+Ice hockey,Ice hockey,sports,14790,703453,12,rankable,False,
+Track and field,Track and field,sports,194904,639069,12,rankable,False,
+Snooker,Snooker,sports,27378,617361,12,rankable,False,
+Table tennis,Table tennis,sports,30589,584904,12,rankable,False,
+College football,College football,sports,6771,548655,12,rankable,False,
+Golf,Golf,sports,19568112,507474,12,rankable,False,
+Rugby World Cup,Rugby World Cup,sports,25406,500446,12,rankable,False,
+Wrestling,Wrestling,sports,735092,421343,12,rankable,False,
+The Ashes,The Ashes,sports,1132,388336,12,rankable,False,
+Darts,Darts,sports,397713,340375,12,rankable,False,
+Rugby league,Rugby league,sports,25735,280855,12,rankable,False,
+Figure skating,Figure skating,sports,11152,227488,12,rankable,False,
+Cycling,Cycling,sports,5931,116692,12,rankable,False,
+Weightlifting,Weightlifting,sports,37894764,80312,12,rankable,False,
+Swimming (sport),Competitive swimming,sports,22425760,1508,12,rankable,False,
+YouTube,YouTube,technology,3524766,42160548,12,rankable,True,2021-12-31T18:15:15Z
+Wikipedia,Wikipedia,technology,5043734,12835106,12,rankable,True,2021-12-28T15:37:14Z
+Artificial intelligence,Artificial intelligence,technology,1164,4749769,12,rankable,True,2021-12-29T04:21:24Z
+World Wide Web,World Wide Web,technology,33139,2730846,12,rankable,True,2021-12-28T10:21:57Z
+C (programming language),C (programming language),technology,6021,2596365,12,rankable,True,2021-12-24T23:00:09Z
+GitHub,GitHub,technology,18545292,2276037,12,rankable,True,2021-12-31T12:05:46Z
+Computer,Computer,technology,7878457,2149895,12,rankable,True,2021-12-22T11:07:01Z
+macOS,MacOS,technology,20640,2124696,12,rankable,True,2021-12-25T01:31:52Z
+Android (operating system),Android (operating system),technology,12610483,2050506,12,rankable,True,2021-12-23T12:52:18Z
+Python (programming language),Python (programming language),technology,23862,2048447,12,rankable,True,2021-12-30T18:55:29Z
+iPhone,IPhone,technology,8841749,1902697,12,rankable,True,2021-12-28T05:15:06Z
+Internet,Internet,technology,14539,1765397,12,rankable,True,2021-12-30T07:19:04Z
+Microsoft Windows,Microsoft Windows,technology,18890,1702579,12,rankable,True,2021-12-30T18:51:53Z
+Google Search,Google Search,technology,12431,1552092,12,rankable,True,2021-12-24T17:02:48Z
+HTML,HTML,technology,13191,1377176,12,rankable,True,2021-12-25T06:31:28Z
+Machine learning,Machine learning,technology,233488,1314217,12,rankable,True,2021-12-31T19:13:49Z
+Operating system,Operating system,technology,22194,1301614,12,rankable,True,2021-12-10T00:27:30Z
+Linux,Linux,technology,6097297,1263892,12,rankable,True,2021-12-29T02:14:33Z
+Wi-Fi,Wi-Fi,technology,63973,1211181,12,rankable,True,2021-12-31T15:26:15Z
+Java (programming language),Java (programming language),technology,15881,1130373,12,rankable,True,2021-12-30T03:02:47Z
+Bluetooth,Bluetooth,technology,3742,1116930,12,rankable,False,
+iOS,IOS,technology,16161443,1057346,12,rankable,False,
+JavaScript,JavaScript,technology,9845,1004804,12,rankable,False,
+C++,C++,technology,72038,972989,12,rankable,False,
+Cloud computing,Cloud computing,technology,19541494,971054,12,rankable,False,
+Firefox,Firefox,technology,210892,967856,12,rankable,False,
+Go (programming language),Go (programming language),technology,25039021,909030,12,rankable,False,
+Rust (programming language),Rust (programming language),technology,29414838,878788,12,rankable,False,
+Amazon Web Services,Amazon Web Services,technology,1691376,867291,12,rankable,False,
+Smartphone,Smartphone,technology,167079,809723,12,rankable,False,
+USB,USB,technology,32073,769365,12,rankable,False,
+Computer network,Computer network,technology,4122592,762150,12,rankable,False,
+SQL,SQL,technology,29004,713434,12,rankable,False,
+5G,5G,technology,23475353,708360,12,rankable,False,
+Git,Git,technology,1771747,658523,12,rankable,False,
+Ubuntu,Ubuntu,technology,990298,637096,12,rankable,False,
+CSS,CSS,technology,23290197,621011,12,rankable,False,
+Kubernetes,Kubernetes,technology,43291963,566093,12,rankable,False,
+Hypertext Transfer Protocol,HTTP,technology,13443,540338,12,rankable,False,
+Neural network (machine learning),Neural network (machine learning),technology,21523,528840,11,incomplete_pageviews,False,
+Deep learning,Deep learning,technology,32472154,509356,12,rankable,False,
+Database,Database,technology,8377,506462,12,rankable,False,
+PHP,PHP,technology,24131,497273,12,rankable,False,
+C Sharp (programming language),C Sharp (programming language),technology,2356196,490834,12,rankable,False,
+Docker (software),Docker (software),technology,40149201,490428,12,rankable,False,
+Personal computer,Personal computer,technology,18457137,487638,12,rankable,False,
+Microsoft Azure,Microsoft Azure,technology,19961416,484959,12,rankable,False,
+PostgreSQL,PostgreSQL,technology,23824,446437,12,rankable,False,
+MySQL,MySQL,technology,19545,439042,12,rankable,False,
+Debian,Debian,technology,8242,424130,12,rankable,False,
+MongoDB,MongoDB,technology,21855450,413863,12,rankable,False,
+Laptop,Laptop,technology,198584,407003,12,rankable,False,
+TypeScript,TypeScript,technology,8157205,389211,12,rankable,False,
+Internet Protocol,Internet Protocol,technology,15323,348149,12,rankable,False,
+Google Cloud Platform,Google Cloud Platform,technology,42411494,332490,12,rankable,False,
+Compiler,Compiler,technology,5739,280887,12,rankable,False,
+Ruby (programming language),Ruby (programming language),technology,25768,256643,12,rankable,False,
+SQLite,SQLite,technology,244884,189473,12,rankable,False,
+GPGPU,General-purpose computing on graphics processing units,technology,1268939,59161,12,rankable,False,

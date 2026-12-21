@@ -1,0 +1,41 @@
+requested_title,article,category,page_id,start_utc,end_exclusive_utc,status,revision_count
+Premier League,Premier League,sports,11250,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,1492
+Wimbledon Championships,Wimbledon Championships,sports,91195,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,577
+S&P 500,S&P 500,finance,170992,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,281
+Federal Reserve,Federal Reserve,finance,10819,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,251
+United States Congress,United States Congress,politics,31756,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,519
+European Parliament,European Parliament,politics,9581,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,371
+Prime number,Prime number,mathematics,23666,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,144
+Graph theory,Graph theory,mathematics,12401,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,86
+Linux,Linux,technology,6097297,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,635
+Python (programming language),Python (programming language),technology,23862,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,1025
+Tour de France,Tour de France,sports,30498,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,371
+Major League Baseball,Major League Baseball,sports,38776,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,926
+UEFA Champions League,UEFA Champions League,sports,44220,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,577
+NASDAQ-100,Nasdaq-100,finance,479587,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,371
+European Central Bank,European Central Bank,finance,9474,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,236
+International Monetary Fund,International Monetary Fund,finance,15251,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,449
+House of Commons of the United Kingdom,House of Commons of the United Kingdom,politics,13828,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,586
+United Nations General Assembly,United Nations General Assembly,politics,31957,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,226
+European Commission,European Commission,politics,9974,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,120
+Bayes' theorem,Bayes' theorem,mathematics,49569,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,318
+Euler's identity,Euler's identity,mathematics,46740,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,111
+Pythagorean theorem,Pythagorean theorem,mathematics,26513034,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,188
+Rust (programming language),Rust (programming language),technology,29414838,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,949
+Git,Git,technology,1771747,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,193
+Firefox,Firefox,technology,210892,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,631
+Mars,Mars,science,14640471,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,630
+James Webb Space Telescope,James Webb Space Telescope,science,434221,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,521
+Hubble Space Telescope,Hubble Space Telescope,science,40203,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,265
+Plate tectonics,Plate tectonics,science,24944,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,227
+Photosynthesis,Photosynthesis,science,24544,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,139
+Academy Awards,Academy Awards,entertainment,324,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,1042
+Grammy Awards,Grammy Awards,entertainment,44635,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,438
+Eurovision Song Contest,Eurovision Song Contest,entertainment,9954,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,793
+The Simpsons,The Simpsons,entertainment,29838,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,598
+Studio Ghibli,Studio Ghibli,entertainment,148415,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,603
+Kyoto,Kyoto,geography,37652,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,267
+New Zealand,New Zealand,geography,4913064,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,824
+Mount Everest,Mount Everest,geography,42179,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,443
+Mediterranean Sea,Mediterranean Sea,geography,19006,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,570
+Iceland,Iceland,geography,14531,2023-01-01T00:00:00Z,2026-01-01T00:00:00Z,complete,395

@@ -1,0 +1,481 @@
+article,category,model,log_likelihood,article_days
+Game of Thrones,entertainment,Constant Poisson,-262.54411849957995,334
+Netflix,entertainment,Constant Poisson,-883.9891864733206,334
+Marvel Cinematic Universe,entertainment,Constant Poisson,-328.87622990532407,334
+Minecraft,entertainment,Constant Poisson,-775.9499034117423,334
+Stranger Things,entertainment,Constant Poisson,-825.1407662973005,334
+Academy Awards,entertainment,Constant Poisson,-448.5440430339074,334
+Harry Potter,entertainment,Constant Poisson,-274.6205657495344,334
+Breaking Bad,entertainment,Constant Poisson,-433.6680476981012,334
+The Sopranos,entertainment,Constant Poisson,-337.7795761224203,334
+Doctor Who,entertainment,Constant Poisson,-469.59728552507306,334
+The Walking Dead (TV series),entertainment,Constant Poisson,-161.6766864010915,334
+The Godfather,entertainment,Constant Poisson,-343.0810881698543,334
+Titanic (1997 film),entertainment,Constant Poisson,-363.0536523791608,334
+Star Wars,entertainment,Constant Poisson,-314.40809695129155,334
+The Office (American TV series),entertainment,Constant Poisson,-263.9052909460681,334
+The Simpsons,entertainment,Constant Poisson,-367.5323136426139,334
+Friends,entertainment,Constant Poisson,-197.86360659748783,334
+The Shawshank Redemption,entertainment,Constant Poisson,-341.1513782282634,334
+The Lord of the Rings,entertainment,Constant Poisson,-339.8646920873447,334
+Saturday Night Live,entertainment,Constant Poisson,-413.09186573259177,334
+Bitcoin,finance,Constant Poisson,-231.2126739637903,334
+United States dollar,finance,Constant Poisson,-360.23525179243006,334
+Great Depression,finance,Constant Poisson,-185.19383196981804,334
+Gross domestic product,finance,Constant Poisson,-192.77479041031484,334
+Euro,finance,Constant Poisson,-402.3552912104022,334
+Cryptocurrency,finance,Constant Poisson,-232.22868731318874,334
+S&P 500,finance,Constant Poisson,-286.4223819918824,334
+Dow Jones Industrial Average,finance,Constant Poisson,-202.88273123251912,334
+International Monetary Fund,finance,Constant Poisson,-219.1408666606992,334
+Nasdaq,finance,Constant Poisson,-265.97499134024287,334
+Blockchain,finance,Constant Poisson,-157.0732410707082,334
+Federal Reserve,finance,Constant Poisson,-210.83603988910153,334
+Hedge fund,finance,Constant Poisson,-110.40689641065224,334
+Japanese yen,finance,Constant Poisson,-189.9947939858164,334
+New York Stock Exchange,finance,Constant Poisson,-138.29508875058494,334
+Great Recession,finance,Constant Poisson,-151.3278549853874,334
+Ethereum,finance,Constant Poisson,-205.64808398293025,334
+Bretton Woods system,finance,Constant Poisson,-129.24385790768406,334
+Inflation,finance,Constant Poisson,-274.26435876265117,334
+Stock market,finance,Constant Poisson,-160.47232807367817,334
+United States,geography,Constant Poisson,-1387.337327814124,334
+India,geography,Constant Poisson,-2630.6499226926285,334
+United Kingdom,geography,Constant Poisson,-690.0921464885117,334
+Israel,geography,Constant Poisson,-726.027396572114,334
+Australia,geography,Constant Poisson,-619.4982242397928,334
+Russia,geography,Constant Poisson,-695.4727287148976,334
+China,geography,Constant Poisson,-1772.4811182747824,334
+Japan,geography,Constant Poisson,-494.1360830410739,334
+Iran,geography,Constant Poisson,-973.9482498531963,334
+New York City,geography,Constant Poisson,-720.9719982974334,334
+Singapore,geography,Constant Poisson,-387.6183324388794,334
+Canada,geography,Constant Poisson,-580.5153293799243,334
+Turkey,geography,Constant Poisson,-834.3474579263952,334
+Germany,geography,Constant Poisson,-622.1645314502715,334
+Taiwan,geography,Constant Poisson,-360.9103227087769,334
+France,geography,Constant Poisson,-503.1062546383679,334
+Philippines,geography,Constant Poisson,-412.2432297562037,334
+Indonesia,geography,Constant Poisson,-917.0635818915223,334
+Netherlands,geography,Constant Poisson,-481.42319021547445,334
+United Arab Emirates,geography,Constant Poisson,-335.71742309877754,334
+0,mathematics,Constant Poisson,-191.97641878092685,334
+Fibonacci sequence,mathematics,Constant Poisson,-303.6677136132433,334
+Pi,mathematics,Constant Poisson,-499.2780473064212,334
+Normal distribution,mathematics,Constant Poisson,-480.8814292027579,334
+Standard deviation,mathematics,Constant Poisson,-150.1959224602054,334
+Mathematics,mathematics,Constant Poisson,-560.066707582093,334
+Prime number,mathematics,Constant Poisson,-280.6765113221706,334
+E (mathematical constant),mathematics,Constant Poisson,-311.35714075341025,334
+Golden ratio,mathematics,Constant Poisson,-558.766748316818,334
+Bayes' theorem,mathematics,Constant Poisson,-294.72524372695614,334
+Poisson distribution,mathematics,Constant Poisson,-97.99805846689122,334
+Fourier transform,mathematics,Constant Poisson,-279.839661816154,334
+Pythagorean theorem,mathematics,Constant Poisson,-181.4446385218914,334
+Calculus,mathematics,Constant Poisson,-336.9058001065242,334
+Game theory,mathematics,Constant Poisson,-436.73980458112624,334
+Exponential distribution,mathematics,Constant Poisson,-84.16204594060434,334
+Matrix (mathematics),mathematics,Constant Poisson,-249.93728102662945,334
+Eigenvalues and eigenvectors,mathematics,Constant Poisson,-195.83632182792292,334
+Riemann hypothesis,mathematics,Constant Poisson,-2677.1823706113587,334
+Monte Carlo method,mathematics,Constant Poisson,-185.837332528559,334
+Lok Sabha,politics,Constant Poisson,-556.7337466418255,334
+President of the United States,politics,Constant Poisson,-227.20936597156864,334
+Republican Party (United States),politics,Constant Poisson,-1769.9417903125393,334
+Democratic Party (United States),politics,Constant Poisson,-856.4670888472998,334
+NATO,politics,Constant Poisson,-228.45633082334936,334
+United States Electoral College,politics,Constant Poisson,-281.1851743265554,334
+European Union,politics,Constant Poisson,-483.035863962696,334
+United States House of Representatives,politics,Constant Poisson,-461.53244584194636,334
+United Nations,politics,Constant Poisson,-283.3863122024719,334
+Prime Minister of the United Kingdom,politics,Constant Poisson,-459.9634630431948,334
+Labour Party (UK),politics,Constant Poisson,-526.2370539486689,334
+United States Senate,politics,Constant Poisson,-220.4078772707984,334
+Rajya Sabha,politics,Constant Poisson,-1193.7396380023324,334
+Prime Minister of India,politics,Constant Poisson,-212.28211591709913,334
+Conservative Party (UK),politics,Constant Poisson,-377.6509096984513,334
+Supreme Court of the United States,politics,Constant Poisson,-326.6776285292455,334
+G7,politics,Constant Poisson,-317.2653618007354,334
+Vice President of the United States,politics,Constant Poisson,-222.03573446396726,334
+United States Congress,politics,Constant Poisson,-564.103928434087,334
+G20,politics,Constant Poisson,-290.1849136816915,334
+Earth,science,Constant Poisson,-627.4451781572413,334
+Periodic table,science,Constant Poisson,-162.18615197247004,334
+Sun,science,Constant Poisson,-357.3295040380988,334
+Moon,science,Constant Poisson,-824.54357372567,334
+Black hole,science,Constant Poisson,-1400.1930388293965,334
+Solar System,science,Constant Poisson,-392.2022535229442,334
+Jupiter,science,Constant Poisson,-278.65700437713866,334
+Apollo 11,science,Constant Poisson,-308.74986259698403,334
+International Space Station,science,Constant Poisson,-983.8065233920217,334
+Mars,science,Constant Poisson,-263.95045113621796,334
+Dinosaur,science,Constant Poisson,-265.2481591936263,334
+Venus,science,Constant Poisson,-377.8611698087234,334
+Water,science,Constant Poisson,-218.16564962010318,334
+Milky Way,science,Constant Poisson,-320.7432940476838,334
+Saturn,science,Constant Poisson,-230.2136086496216,334
+Pluto,science,Constant Poisson,-258.6746031461838,334
+Quantum mechanics,science,Constant Poisson,-200.3580005298066,334
+Voyager 1,science,Constant Poisson,-586.9968577272298,334
+NASA,science,Constant Poisson,-289.955853979379,334
+Big Bang,science,Constant Poisson,-297.79058961598014,334
+Indian Premier League,sports,Constant Poisson,-666.6774452163132,334
+Premier League,sports,Constant Poisson,-552.0971512732175,334
+UEFA Champions League,sports,Constant Poisson,-285.6183604886164,334
+UEFA European Championship,sports,Constant Poisson,-403.0655441432941,334
+FIFA World Cup,sports,Constant Poisson,-1299.1689741937826,334
+Olympic Games,sports,Constant Poisson,-204.57102401606932,334
+Super Bowl,sports,Constant Poisson,-604.4692422213652,334
+National Basketball Association,sports,Constant Poisson,-430.84706518725983,334
+Copa América,sports,Constant Poisson,-149.16020595745488,334
+Australian Open,sports,Constant Poisson,-264.7369172166669,334
+La Liga,sports,Constant Poisson,-449.62511363407623,334
+Formula One,sports,Constant Poisson,-596.5063901940921,334
+National Football League,sports,Constant Poisson,-397.18551822923274,334
+Association football,sports,Constant Poisson,-317.6380921937268,334
+Bundesliga,sports,Constant Poisson,-294.6907079028746,334
+Summer Olympic Games,sports,Constant Poisson,-305.4107000378664,334
+Chess,sports,Constant Poisson,-621.8448454537569,334
+Cricket,sports,Constant Poisson,-156.8463793983909,334
+Serie A,sports,Constant Poisson,-320.31751699654444,334
+Ultimate Fighting Championship,sports,Constant Poisson,-483.0390334415456,334
+YouTube,technology,Constant Poisson,-530.91685072621,334
+Wikipedia,technology,Constant Poisson,-454.0257753825414,334
+Artificial intelligence,technology,Constant Poisson,-793.9150183600401,334
+World Wide Web,technology,Constant Poisson,-412.95904364601415,334
+C (programming language),technology,Constant Poisson,-355.54797566698835,334
+GitHub,technology,Constant Poisson,-338.5783470789181,334
+Computer,technology,Constant Poisson,-165.51216999306226,334
+MacOS,technology,Constant Poisson,-251.6636785884543,334
+Android (operating system),technology,Constant Poisson,-364.4061741995699,334
+Python (programming language),technology,Constant Poisson,-517.7709090233251,334
+IPhone,technology,Constant Poisson,-300.3197777579126,334
+Internet,technology,Constant Poisson,-192.4068684943487,334
+Microsoft Windows,technology,Constant Poisson,-266.004782586213,334
+Google Search,technology,Constant Poisson,-351.19979604288073,334
+HTML,technology,Constant Poisson,-214.98703275006017,334
+Machine learning,technology,Constant Poisson,-333.3221657701435,334
+Operating system,technology,Constant Poisson,-122.28752515636796,334
+Linux,technology,Constant Poisson,-465.22296939997676,334
+Wi-Fi,technology,Constant Poisson,-199.26975104623625,334
+Java (programming language),technology,Constant Poisson,-140.8730592219597,334
+Game of Thrones,entertainment,Weekday NHPP,-263.3082313686933,334
+Netflix,entertainment,Weekday NHPP,-887.9603647619185,334
+Marvel Cinematic Universe,entertainment,Weekday NHPP,-329.46250697104034,334
+Minecraft,entertainment,Weekday NHPP,-771.1505201580094,334
+Stranger Things,entertainment,Weekday NHPP,-825.7759075103576,334
+Academy Awards,entertainment,Weekday NHPP,-447.00423571510004,334
+Harry Potter,entertainment,Weekday NHPP,-275.5651317273724,334
+Breaking Bad,entertainment,Weekday NHPP,-431.27824482878447,334
+The Sopranos,entertainment,Weekday NHPP,-339.25397019927243,334
+Doctor Who,entertainment,Weekday NHPP,-469.4865008602058,334
+The Walking Dead (TV series),entertainment,Weekday NHPP,-163.20955235532122,334
+The Godfather,entertainment,Weekday NHPP,-344.0197705125781,334
+Titanic (1997 film),entertainment,Weekday NHPP,-364.94377095232824,334
+Star Wars,entertainment,Weekday NHPP,-316.6068513230434,334
+The Office (American TV series),entertainment,Weekday NHPP,-261.5058850573827,334
+The Simpsons,entertainment,Weekday NHPP,-364.08805098156705,334
+Friends,entertainment,Weekday NHPP,-199.07639905233233,334
+The Shawshank Redemption,entertainment,Weekday NHPP,-341.4791542732273,334
+The Lord of the Rings,entertainment,Weekday NHPP,-341.4820475069023,334
+Saturday Night Live,entertainment,Weekday NHPP,-400.9125391867641,334
+Bitcoin,finance,Weekday NHPP,-230.01151575526774,334
+United States dollar,finance,Weekday NHPP,-357.7524203042301,334
+Great Depression,finance,Weekday NHPP,-186.02992995891793,334
+Gross domestic product,finance,Weekday NHPP,-190.29507741428102,334
+Euro,finance,Weekday NHPP,-404.61704178458024,334
+Cryptocurrency,finance,Weekday NHPP,-237.3771242475356,334
+S&P 500,finance,Weekday NHPP,-286.78937094360646,334
+Dow Jones Industrial Average,finance,Weekday NHPP,-200.61437558560317,334
+International Monetary Fund,finance,Weekday NHPP,-219.52582171467364,334
+Nasdaq,finance,Weekday NHPP,-267.67075749532137,334
+Blockchain,finance,Weekday NHPP,-156.65893468407143,334
+Federal Reserve,finance,Weekday NHPP,-215.46119510540208,334
+Hedge fund,finance,Weekday NHPP,-110.90142997527816,334
+Japanese yen,finance,Weekday NHPP,-187.5288946529431,334
+New York Stock Exchange,finance,Weekday NHPP,-136.69787087475953,334
+Great Recession,finance,Weekday NHPP,-151.61533435357424,334
+Ethereum,finance,Weekday NHPP,-205.03866500518623,334
+Bretton Woods system,finance,Weekday NHPP,-126.13430786813956,334
+Inflation,finance,Weekday NHPP,-273.7650288969132,334
+Stock market,finance,Weekday NHPP,-166.88411513550616,334
+United States,geography,Weekday NHPP,-1388.6109698327025,334
+India,geography,Weekday NHPP,-2633.6367008227703,334
+United Kingdom,geography,Weekday NHPP,-686.2140542007967,334
+Israel,geography,Weekday NHPP,-725.9212497059543,334
+Australia,geography,Weekday NHPP,-618.4767656523919,334
+Russia,geography,Weekday NHPP,-698.4372582362362,334
+China,geography,Weekday NHPP,-1770.799660166331,334
+Japan,geography,Weekday NHPP,-501.406540515514,334
+Iran,geography,Weekday NHPP,-968.206527848151,334
+New York City,geography,Weekday NHPP,-720.5625887760576,334
+Singapore,geography,Weekday NHPP,-388.5583101664278,334
+Canada,geography,Weekday NHPP,-583.3529718489788,334
+Turkey,geography,Weekday NHPP,-832.7274129819672,334
+Germany,geography,Weekday NHPP,-622.9299575007844,334
+Taiwan,geography,Weekday NHPP,-364.7509627125789,334
+France,geography,Weekday NHPP,-504.3659213518898,334
+Philippines,geography,Weekday NHPP,-412.1763381029554,334
+Indonesia,geography,Weekday NHPP,-914.5088839091186,334
+Netherlands,geography,Weekday NHPP,-478.4934394051937,334
+United Arab Emirates,geography,Weekday NHPP,-334.46597484718114,334
+0,mathematics,Weekday NHPP,-192.3739884466533,334
+Fibonacci sequence,mathematics,Weekday NHPP,-301.22446337031886,334
+Pi,mathematics,Weekday NHPP,-503.83112441297345,334
+Normal distribution,mathematics,Weekday NHPP,-475.31396194146214,334
+Standard deviation,mathematics,Weekday NHPP,-151.02867716398768,334
+Mathematics,mathematics,Weekday NHPP,-564.8984959639748,334
+Prime number,mathematics,Weekday NHPP,-279.052769588151,334
+E (mathematical constant),mathematics,Weekday NHPP,-311.1173584721859,334
+Golden ratio,mathematics,Weekday NHPP,-566.0595032744934,334
+Bayes' theorem,mathematics,Weekday NHPP,-300.6702824314879,334
+Poisson distribution,mathematics,Weekday NHPP,-99.15303340307806,334
+Fourier transform,mathematics,Weekday NHPP,-280.80472133034914,334
+Pythagorean theorem,mathematics,Weekday NHPP,-184.26824528036116,334
+Calculus,mathematics,Weekday NHPP,-332.30556762230424,334
+Game theory,mathematics,Weekday NHPP,-431.2110771323622,334
+Exponential distribution,mathematics,Weekday NHPP,-83.08360512323794,334
+Matrix (mathematics),mathematics,Weekday NHPP,-252.21555772795617,334
+Eigenvalues and eigenvectors,mathematics,Weekday NHPP,-194.10541732302684,334
+Riemann hypothesis,mathematics,Weekday NHPP,-2726.0762087513617,334
+Monte Carlo method,mathematics,Weekday NHPP,-187.47147517118196,334
+Lok Sabha,politics,Weekday NHPP,-558.4997239930472,334
+President of the United States,politics,Weekday NHPP,-232.17846946786798,334
+Republican Party (United States),politics,Weekday NHPP,-1779.0248137237284,334
+Democratic Party (United States),politics,Weekday NHPP,-863.329647057419,334
+NATO,politics,Weekday NHPP,-227.0116022365954,334
+United States Electoral College,politics,Weekday NHPP,-277.7456858867016,334
+European Union,politics,Weekday NHPP,-485.99854933622595,334
+United States House of Representatives,politics,Weekday NHPP,-468.51950165038704,334
+United Nations,politics,Weekday NHPP,-290.64313280684394,334
+Prime Minister of the United Kingdom,politics,Weekday NHPP,-461.45645653689166,334
+Labour Party (UK),politics,Weekday NHPP,-526.771931269242,334
+United States Senate,politics,Weekday NHPP,-225.6387537709259,334
+Rajya Sabha,politics,Weekday NHPP,-1193.1695497540065,334
+Prime Minister of India,politics,Weekday NHPP,-212.76558999994765,334
+Conservative Party (UK),politics,Weekday NHPP,-374.71806266055995,334
+Supreme Court of the United States,politics,Weekday NHPP,-327.0065958959573,334
+G7,politics,Weekday NHPP,-316.3885185862249,334
+Vice President of the United States,politics,Weekday NHPP,-220.5396672588758,334
+United States Congress,politics,Weekday NHPP,-583.2727750635794,334
+G20,politics,Weekday NHPP,-290.02582466980175,334
+Earth,science,Weekday NHPP,-627.7875811561642,334
+Periodic table,science,Weekday NHPP,-165.23497142262863,334
+Sun,science,Weekday NHPP,-358.58205112797344,334
+Moon,science,Weekday NHPP,-816.2732754316296,334
+Black hole,science,Weekday NHPP,-1407.8149777432589,334
+Solar System,science,Weekday NHPP,-392.2144100729427,334
+Jupiter,science,Weekday NHPP,-278.27223394786466,334
+Apollo 11,science,Weekday NHPP,-311.8782292216797,334
+International Space Station,science,Weekday NHPP,-1005.2406151435604,334
+Mars,science,Weekday NHPP,-264.6111996989397,334
+Dinosaur,science,Weekday NHPP,-270.1475796543909,334
+Venus,science,Weekday NHPP,-382.63971549669895,334
+Water,science,Weekday NHPP,-219.75727083271687,334
+Milky Way,science,Weekday NHPP,-319.31447407848634,334
+Saturn,science,Weekday NHPP,-232.64295398602346,334
+Pluto,science,Weekday NHPP,-257.21214188311035,334
+Quantum mechanics,science,Weekday NHPP,-205.7019521858314,334
+Voyager 1,science,Weekday NHPP,-586.8052752501784,334
+NASA,science,Weekday NHPP,-292.95498416608797,334
+Big Bang,science,Weekday NHPP,-293.64984983010174,334
+Indian Premier League,sports,Weekday NHPP,-663.5621903840424,334
+Premier League,sports,Weekday NHPP,-565.340622355547,334
+UEFA Champions League,sports,Weekday NHPP,-287.7378373754557,334
+UEFA European Championship,sports,Weekday NHPP,-402.9775380960561,334
+FIFA World Cup,sports,Weekday NHPP,-1308.4771404972894,334
+Olympic Games,sports,Weekday NHPP,-205.69924516054837,334
+Super Bowl,sports,Weekday NHPP,-594.8298316085435,334
+National Basketball Association,sports,Weekday NHPP,-428.87291027018716,334
+Copa América,sports,Weekday NHPP,-149.78200274227748,334
+Australian Open,sports,Weekday NHPP,-261.79906513090236,334
+La Liga,sports,Weekday NHPP,-450.6136675344547,334
+Formula One,sports,Weekday NHPP,-595.7773276641096,334
+National Football League,sports,Weekday NHPP,-400.9336222516485,334
+Association football,sports,Weekday NHPP,-316.4316340170373,334
+Bundesliga,sports,Weekday NHPP,-289.8273712073473,334
+Summer Olympic Games,sports,Weekday NHPP,-305.9063481098951,334
+Chess,sports,Weekday NHPP,-619.2259116871435,334
+Cricket,sports,Weekday NHPP,-161.0310620366633,334
+Serie A,sports,Weekday NHPP,-321.5961883188519,334
+Ultimate Fighting Championship,sports,Weekday NHPP,-470.10972105945837,334
+YouTube,technology,Weekday NHPP,-528.7542536095921,334
+Wikipedia,technology,Weekday NHPP,-456.63079126847424,334
+Artificial intelligence,technology,Weekday NHPP,-799.6927337706688,334
+World Wide Web,technology,Weekday NHPP,-419.9893611782922,334
+C (programming language),technology,Weekday NHPP,-357.1482179223072,334
+GitHub,technology,Weekday NHPP,-337.0420725857646,334
+Computer,technology,Weekday NHPP,-165.99801711517657,334
+MacOS,technology,Weekday NHPP,-256.59699787851304,334
+Android (operating system),technology,Weekday NHPP,-364.53272361292176,334
+Python (programming language),technology,Weekday NHPP,-514.9122392568659,334
+IPhone,technology,Weekday NHPP,-300.0003866215782,334
+Internet,technology,Weekday NHPP,-193.23551816199657,334
+Microsoft Windows,technology,Weekday NHPP,-269.65751363680295,334
+Google Search,technology,Weekday NHPP,-352.166667117467,334
+HTML,technology,Weekday NHPP,-216.89005063179297,334
+Machine learning,technology,Weekday NHPP,-332.28256972807566,334
+Operating system,technology,Weekday NHPP,-125.58958297081773,334
+Linux,technology,Weekday NHPP,-467.48108077152426,334
+Wi-Fi,technology,Weekday NHPP,-200.15209464762347,334
+Java (programming language),technology,Weekday NHPP,-139.50378870589307,334
+Game of Thrones,entertainment,Adaptive Poisson,-266.04231823778036,334
+Netflix,entertainment,Adaptive Poisson,-821.6294951143972,334
+Marvel Cinematic Universe,entertainment,Adaptive Poisson,-315.8095584811169,334
+Minecraft,entertainment,Adaptive Poisson,-759.3210108391037,334
+Stranger Things,entertainment,Adaptive Poisson,-666.6422958817747,334
+Academy Awards,entertainment,Adaptive Poisson,-415.93354392841064,334
+Harry Potter,entertainment,Adaptive Poisson,-276.6059295149239,334
+Breaking Bad,entertainment,Adaptive Poisson,-441.5169491139162,334
+The Sopranos,entertainment,Adaptive Poisson,-342.10845501308427,334
+Doctor Who,entertainment,Adaptive Poisson,-443.1354260122172,334
+The Walking Dead (TV series),entertainment,Adaptive Poisson,-187.40927649461474,334
+The Godfather,entertainment,Adaptive Poisson,-331.7308953015091,334
+Titanic (1997 film),entertainment,Adaptive Poisson,-356.77873275450503,334
+Star Wars,entertainment,Adaptive Poisson,-315.8074195170054,334
+The Office (American TV series),entertainment,Adaptive Poisson,-259.316881170341,334
+The Simpsons,entertainment,Adaptive Poisson,-366.8577935112816,334
+Friends,entertainment,Adaptive Poisson,-205.02193710939193,334
+The Shawshank Redemption,entertainment,Adaptive Poisson,-348.2358540349605,334
+The Lord of the Rings,entertainment,Adaptive Poisson,-349.9017158724796,334
+Saturday Night Live,entertainment,Adaptive Poisson,-410.89011003184595,334
+Bitcoin,finance,Adaptive Poisson,-212.28108571588152,334
+United States dollar,finance,Adaptive Poisson,-323.7762459957611,334
+Great Depression,finance,Adaptive Poisson,-195.05434113414293,334
+Gross domestic product,finance,Adaptive Poisson,-192.24631066612025,334
+Euro,finance,Adaptive Poisson,-397.887425495696,334
+Cryptocurrency,finance,Adaptive Poisson,-230.35596740204164,334
+S&P 500,finance,Adaptive Poisson,-292.4774547692279,334
+Dow Jones Industrial Average,finance,Adaptive Poisson,-210.9625218737996,334
+International Monetary Fund,finance,Adaptive Poisson,-202.08069037676202,334
+Nasdaq,finance,Adaptive Poisson,-272.9185945136197,334
+Blockchain,finance,Adaptive Poisson,-168.2577454126614,334
+Federal Reserve,finance,Adaptive Poisson,-214.41374267066936,334
+Hedge fund,finance,Adaptive Poisson,-115.02585848773178,334
+Japanese yen,finance,Adaptive Poisson,-161.87635249998476,334
+New York Stock Exchange,finance,Adaptive Poisson,-143.30486965934514,334
+Great Recession,finance,Adaptive Poisson,-158.79196079896374,334
+Ethereum,finance,Adaptive Poisson,-192.40387179657458,334
+Bretton Woods system,finance,Adaptive Poisson,-130.73177075051203,334
+Inflation,finance,Adaptive Poisson,-282.93945951296104,334
+Stock market,finance,Adaptive Poisson,-181.02829404369643,334
+United States,geography,Adaptive Poisson,-1217.175340908442,334
+India,geography,Adaptive Poisson,-1632.028240081629,334
+United Kingdom,geography,Adaptive Poisson,-514.4598691969254,334
+Israel,geography,Adaptive Poisson,-588.4268689022448,334
+Australia,geography,Adaptive Poisson,-472.3745023265873,334
+Russia,geography,Adaptive Poisson,-666.9264803073986,334
+China,geography,Adaptive Poisson,-1237.5694713504545,334
+Japan,geography,Adaptive Poisson,-491.628303167856,334
+Iran,geography,Adaptive Poisson,-789.0144067222901,334
+New York City,geography,Adaptive Poisson,-729.2864837207352,334
+Singapore,geography,Adaptive Poisson,-390.05905879221757,334
+Canada,geography,Adaptive Poisson,-585.6112583616577,334
+Turkey,geography,Adaptive Poisson,-441.8092210017475,334
+Germany,geography,Adaptive Poisson,-538.4847314563036,334
+Taiwan,geography,Adaptive Poisson,-372.38563076041476,334
+France,geography,Adaptive Poisson,-498.56787932969615,334
+Philippines,geography,Adaptive Poisson,-400.9232216006367,334
+Indonesia,geography,Adaptive Poisson,-894.8115651174892,334
+Netherlands,geography,Adaptive Poisson,-495.917081348555,334
+United Arab Emirates,geography,Adaptive Poisson,-314.68086072124424,334
+0,mathematics,Adaptive Poisson,-195.7178343972915,334
+Fibonacci sequence,mathematics,Adaptive Poisson,-303.8981687432249,334
+Pi,mathematics,Adaptive Poisson,-485.9856497166518,334
+Normal distribution,mathematics,Adaptive Poisson,-402.60740835839374,334
+Standard deviation,mathematics,Adaptive Poisson,-157.72571361867537,334
+Mathematics,mathematics,Adaptive Poisson,-558.2670151943506,334
+Prime number,mathematics,Adaptive Poisson,-261.1786507679471,334
+E (mathematical constant),mathematics,Adaptive Poisson,-319.44365708364137,334
+Golden ratio,mathematics,Adaptive Poisson,-471.1864937441522,334
+Bayes' theorem,mathematics,Adaptive Poisson,-252.39015868680576,334
+Poisson distribution,mathematics,Adaptive Poisson,-97.73552291764216,334
+Fourier transform,mathematics,Adaptive Poisson,-266.82106253164363,334
+Pythagorean theorem,mathematics,Adaptive Poisson,-180.80212256539846,334
+Calculus,mathematics,Adaptive Poisson,-283.4644994853408,334
+Game theory,mathematics,Adaptive Poisson,-424.8097903452832,334
+Exponential distribution,mathematics,Adaptive Poisson,-77.23173612306803,334
+Matrix (mathematics),mathematics,Adaptive Poisson,-220.5667072133042,334
+Eigenvalues and eigenvectors,mathematics,Adaptive Poisson,-195.11910548657386,334
+Riemann hypothesis,mathematics,Adaptive Poisson,-1156.4095781210685,334
+Monte Carlo method,mathematics,Adaptive Poisson,-187.93247990452758,334
+Lok Sabha,politics,Adaptive Poisson,-451.90645031098234,334
+President of the United States,politics,Adaptive Poisson,-222.04524827913406,334
+Republican Party (United States),politics,Adaptive Poisson,-1626.89769262641,334
+Democratic Party (United States),politics,Adaptive Poisson,-802.757846735245,334
+NATO,politics,Adaptive Poisson,-218.98549277210148,334
+United States Electoral College,politics,Adaptive Poisson,-279.4117121479205,334
+European Union,politics,Adaptive Poisson,-491.04383879145547,334
+United States House of Representatives,politics,Adaptive Poisson,-421.1283855093854,334
+United Nations,politics,Adaptive Poisson,-290.7261062724833,334
+Prime Minister of the United Kingdom,politics,Adaptive Poisson,-417.530207162945,334
+Labour Party (UK),politics,Adaptive Poisson,-440.68753249159806,334
+United States Senate,politics,Adaptive Poisson,-200.22462754954438,334
+Rajya Sabha,politics,Adaptive Poisson,-958.0213535925328,334
+Prime Minister of India,politics,Adaptive Poisson,-217.47067173134786,334
+Conservative Party (UK),politics,Adaptive Poisson,-348.18406031598374,334
+Supreme Court of the United States,politics,Adaptive Poisson,-223.34195253537524,334
+G7,politics,Adaptive Poisson,-296.126870602397,334
+Vice President of the United States,politics,Adaptive Poisson,-192.35798840129775,334
+United States Congress,politics,Adaptive Poisson,-537.1639660176612,334
+G20,politics,Adaptive Poisson,-284.97764841258055,334
+Earth,science,Adaptive Poisson,-545.6671889433004,334
+Periodic table,science,Adaptive Poisson,-143.72922751877343,334
+Sun,science,Adaptive Poisson,-329.46318596734505,334
+Moon,science,Adaptive Poisson,-802.2484745695974,334
+Black hole,science,Adaptive Poisson,-964.8946727486081,334
+Solar System,science,Adaptive Poisson,-313.943533524721,334
+Jupiter,science,Adaptive Poisson,-276.1854750305116,334
+Apollo 11,science,Adaptive Poisson,-286.99803956359375,334
+International Space Station,science,Adaptive Poisson,-912.0963341988282,334
+Mars,science,Adaptive Poisson,-230.25579735276563,334
+Dinosaur,science,Adaptive Poisson,-270.9684440285872,334
+Venus,science,Adaptive Poisson,-350.3018479322624,334
+Water,science,Adaptive Poisson,-227.94076374770552,334
+Milky Way,science,Adaptive Poisson,-324.1543396447956,334
+Saturn,science,Adaptive Poisson,-243.07548725731556,334
+Pluto,science,Adaptive Poisson,-267.5998254307698,334
+Quantum mechanics,science,Adaptive Poisson,-208.97908773846405,334
+Voyager 1,science,Adaptive Poisson,-520.5641649651965,334
+NASA,science,Adaptive Poisson,-293.5513347475362,334
+Big Bang,science,Adaptive Poisson,-305.889415020166,334
+Indian Premier League,sports,Adaptive Poisson,-610.7695708633495,334
+Premier League,sports,Adaptive Poisson,-549.5359713837217,334
+UEFA Champions League,sports,Adaptive Poisson,-275.54943785665023,334
+UEFA European Championship,sports,Adaptive Poisson,-358.39042026262933,334
+FIFA World Cup,sports,Adaptive Poisson,-696.1340008131311,334
+Olympic Games,sports,Adaptive Poisson,-177.93608543289028,334
+Super Bowl,sports,Adaptive Poisson,-505.1443911444226,334
+National Basketball Association,sports,Adaptive Poisson,-411.9551635558628,334
+Copa América,sports,Adaptive Poisson,-103.8214914994056,334
+Australian Open,sports,Adaptive Poisson,-217.0180994334443,334
+La Liga,sports,Adaptive Poisson,-426.72332597725176,334
+Formula One,sports,Adaptive Poisson,-460.22335669781114,334
+National Football League,sports,Adaptive Poisson,-366.8200661639971,334
+Association football,sports,Adaptive Poisson,-319.24388868287997,334
+Bundesliga,sports,Adaptive Poisson,-290.3559261918923,334
+Summer Olympic Games,sports,Adaptive Poisson,-263.83102402095943,334
+Chess,sports,Adaptive Poisson,-582.7665070747524,334
+Cricket,sports,Adaptive Poisson,-156.55022320573588,334
+Serie A,sports,Adaptive Poisson,-305.3311709840522,334
+Ultimate Fighting Championship,sports,Adaptive Poisson,-480.8901953880705,334
+YouTube,technology,Adaptive Poisson,-459.00686885013806,334
+Wikipedia,technology,Adaptive Poisson,-448.3988984560146,334
+Artificial intelligence,technology,Adaptive Poisson,-763.6555981337294,334
+World Wide Web,technology,Adaptive Poisson,-394.1697905431763,334
+C (programming language),technology,Adaptive Poisson,-319.36142567928107,334
+GitHub,technology,Adaptive Poisson,-339.5500304859001,334
+Computer,technology,Adaptive Poisson,-177.67662414669206,334
+MacOS,technology,Adaptive Poisson,-259.1839346198072,334
+Android (operating system),technology,Adaptive Poisson,-370.22526514550646,334
+Python (programming language),technology,Adaptive Poisson,-498.7308635589843,334
+IPhone,technology,Adaptive Poisson,-299.2940489374271,334
+Internet,technology,Adaptive Poisson,-197.889751997804,334
+Microsoft Windows,technology,Adaptive Poisson,-275.16123220901017,334
+Google Search,technology,Adaptive Poisson,-331.3630554215075,334
+HTML,technology,Adaptive Poisson,-212.64519518488945,334
+Machine learning,technology,Adaptive Poisson,-311.9247906418196,334
+Operating system,technology,Adaptive Poisson,-139.03895581270763,334
+Linux,technology,Adaptive Poisson,-446.0262365118586,334
+Wi-Fi,technology,Adaptive Poisson,-177.6011219685962,334
+Java (programming language),technology,Adaptive Poisson,-146.9415449714963,334

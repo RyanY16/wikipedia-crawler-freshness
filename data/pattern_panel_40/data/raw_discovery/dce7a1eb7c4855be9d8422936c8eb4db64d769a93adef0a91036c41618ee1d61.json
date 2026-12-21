@@ -1,0 +1,1 @@
+{"request": ["https://wikimedia.org/api/rest_v1/metrics/edits/per-page/en.wikipedia.org/Bahrain_Confidential/all-editor-types/daily/20220101/20251231", null], "response": {"items": [{"project": "en.wikipedia", "editor-type": "all-editor-types", "page-title": "Bahrain_Confidential", "granularity": "daily", "results": [{"timestamp": "2025-09-21T00:00:00.000Z", "edits": 1}]}]}}

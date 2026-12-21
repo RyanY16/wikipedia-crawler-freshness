@@ -1,0 +1,3 @@
+policy,freshness_pct,mean_age_hours,crawls
+Constant Poisson,80.61082754629629,3.6409402672326205,7300
+Weekday NHPP,80.74553031348826,3.6740117700179695,7300

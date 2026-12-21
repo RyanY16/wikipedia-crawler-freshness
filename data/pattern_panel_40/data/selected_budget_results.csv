@@ -1,0 +1,10 @@
+pattern,policy,crawls,freshness_pct
+Weekly,Homogeneous,4400,70.67489872685185
+Weekly,Weekly,4400,73.68173843285652
+Weekly,Periodic uniform,4400,72.41940034860835
+Within-month,Homogeneous,4400,80.36071598123199
+Within-month,Within-month,4400,80.58036097943003
+Within-month,Periodic uniform,4400,80.47451702497781
+Annual,Homogeneous,4400,76.25103958749169
+Annual,Annual,4400,77.24505875401975
+Annual,Periodic uniform,4400,76.84913263750278

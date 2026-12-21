@@ -1,0 +1,31 @@
+article,category,model,log_likelihood,article_days
+Premier League,sports,Constant Poisson,-649.5411279647104,365
+Wimbledon Championships,sports,Constant Poisson,-529.8670139078547,365
+S&P 500,finance,Constant Poisson,-289.2937895688413,365
+Federal Reserve,finance,Constant Poisson,-253.5826154070936,365
+United States Congress,politics,Constant Poisson,-405.93357038646815,365
+European Parliament,politics,Constant Poisson,-285.93364965116996,365
+Prime number,mathematics,Constant Poisson,-139.99756704866368,365
+Graph theory,mathematics,Constant Poisson,-108.34705009744391,365
+Linux,technology,Constant Poisson,-377.2873864468015,365
+Python (programming language),technology,Constant Poisson,-783.6241388945136,365
+Premier League,sports,Weekday NHPP,-648.3909058889968,365
+Wimbledon Championships,sports,Weekday NHPP,-527.3394448940421,365
+S&P 500,finance,Weekday NHPP,-290.8574411341616,365
+Federal Reserve,finance,Weekday NHPP,-255.96692955903856,365
+United States Congress,politics,Weekday NHPP,-406.59655989110627,365
+European Parliament,politics,Weekday NHPP,-283.67818529859164,365
+Prime number,mathematics,Weekday NHPP,-141.7729453780889,365
+Graph theory,mathematics,Weekday NHPP,-109.61589113664647,365
+Linux,technology,Weekday NHPP,-377.92684718948635,365
+Python (programming language),technology,Weekday NHPP,-787.3373583478683,365
+Premier League,sports,Adaptive Poisson,-501.99680046695164,365
+Wimbledon Championships,sports,Adaptive Poisson,-472.9989081538268,365
+S&P 500,finance,Adaptive Poisson,-289.61014354502777,365
+Federal Reserve,finance,Adaptive Poisson,-260.4820680037632,365
+United States Congress,politics,Adaptive Poisson,-403.16383430432376,365
+European Parliament,politics,Adaptive Poisson,-292.7660585379949,365
+Prime number,mathematics,Adaptive Poisson,-136.00627467221383,365
+Graph theory,mathematics,Adaptive Poisson,-115.54844636773794,365
+Linux,technology,Adaptive Poisson,-371.23017785160033,365
+Python (programming language),technology,Adaptive Poisson,-745.7494802215539,365

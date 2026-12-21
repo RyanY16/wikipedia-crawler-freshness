@@ -1,0 +1,481 @@
+[sports]
+Premier League
+Wimbledon Championships
+Tour de France
+Major League Baseball
+UEFA Champions League
+FIFA World Cup
+National Football League
+National Basketball Association
+Olympic Games
+Summer Olympic Games
+Winter Olympic Games
+Cricket World Cup
+Indian Premier League
+La Liga
+Bundesliga
+Serie A
+Ligue 1
+UEFA European Championship
+Copa América
+Formula One
+Ultimate Fighting Championship
+Super Bowl
+World Series
+College football
+National Hockey League
+Stanley Cup
+The Ashes
+Rugby World Cup
+Six Nations Championship
+Masters Tournament
+The Open Championship
+Australian Open
+French Open
+US Open (tennis)
+Tennis
+Association football
+Basketball
+Cricket
+Baseball
+Golf
+Rugby union
+Rugby league
+Ice hockey
+Boxing
+Mixed martial arts
+Swimming (sport)
+Track and field
+Cycling
+Badminton
+Volleyball
+Table tennis
+Chess
+Snooker
+Darts
+Figure skating
+Weightlifting
+Wrestling
+Marathon
+Paralympic Games
+[finance]
+S&P 500
+Federal Reserve
+Nasdaq-100
+European Central Bank
+International Monetary Fund
+World Bank
+Stock market
+Stock exchange
+NASDAQ
+New York Stock Exchange
+Dow Jones Industrial Average
+FTSE 100 Index
+Nikkei 225
+DAX
+Hang Seng Index
+Bank of England
+Bank of Japan
+People's Bank of China
+Bank for International Settlements
+Central bank
+Interest rate
+Inflation
+Deflation
+Recession
+Great Recession
+Great Depression
+Gross domestic product
+Monetary policy
+Fiscal policy
+Foreign exchange market
+United States dollar
+Euro
+Japanese yen
+Gold standard
+Bitcoin
+Ethereum
+Cryptocurrency
+Blockchain
+Bond (finance)
+Government bond
+Yield curve
+Exchange-traded fund
+Mutual fund
+Index fund
+Hedge fund
+Private equity
+Venture capital
+Investment banking
+Commercial bank
+Financial crisis of 2007–2008
+Bretton Woods system
+International finance
+Capital market
+Money market
+Commodity market
+Credit rating
+Market capitalization
+Initial public offering
+Dividend
+[politics]
+United States Congress
+European Parliament
+House of Commons of the United Kingdom
+United Nations General Assembly
+European Commission
+United States Senate
+United States House of Representatives
+Supreme Court of the United States
+President of the United States
+Vice President of the United States
+Prime Minister of the United Kingdom
+Parliament of the United Kingdom
+House of Lords
+United Nations
+United Nations Security Council
+NATO
+European Union
+Council of the European Union
+European Council
+Government of India
+Parliament of India
+Lok Sabha
+Rajya Sabha
+Prime Minister of India
+Government of China
+National People's Congress
+Chinese Communist Party
+President of the People's Republic of China
+State Council of the People's Republic of China
+Federal Assembly (Russia)
+State Duma
+President of Russia
+Bundestag
+Chancellor of Germany
+National Assembly (France)
+President of France
+National Diet
+Prime Minister of Japan
+House of Representatives (Japan)
+Parliament of Canada
+Prime Minister of Canada
+Parliament of Australia
+Prime Minister of Australia
+Democracy
+Republic
+Federalism
+Constitutional monarchy
+Parliamentary system
+Presidential system
+Electoral College (United States)
+Democratic Party (United States)
+Republican Party (United States)
+Conservative Party (UK)
+Labour Party (UK)
+Political spectrum
+Political party
+G7
+G20
+African Union
+[mathematics]
+Prime number
+Graph theory
+Bayes' theorem
+Euler's identity
+Pythagorean theorem
+Mathematics
+Algebra
+Linear algebra
+Abstract algebra
+Calculus
+Differential equation
+Partial differential equation
+Geometry
+Euclidean geometry
+Trigonometry
+Number theory
+Probability
+Statistics
+Set theory
+Topology
+Combinatorics
+Mathematical logic
+Discrete mathematics
+Real analysis
+Complex analysis
+Numerical analysis
+Game theory
+Pi
+Golden ratio
+Fibonacci sequence
+Euler's number
+Imaginary unit
+Complex number
+Rational number
+Natural number
+Integer
+Real number
+Infinity
+Zero
+Riemann hypothesis
+Collatz conjecture
+Goldbach's conjecture
+Fermat's Last Theorem
+P versus NP problem
+Fourier transform
+Laplace transform
+Matrix (mathematics)
+Eigenvalues and eigenvectors
+Determinant
+Vector space
+Normal distribution
+Poisson distribution
+Exponential distribution
+Central limit theorem
+Law of large numbers
+Standard deviation
+Markov chain
+Monte Carlo method
+Pigeonhole principle
+[technology]
+Linux
+Python (programming language)
+Rust (programming language)
+Git
+Firefox
+Artificial intelligence
+Machine learning
+Deep learning
+GPGPU
+Neural network (machine learning)
+Internet
+World Wide Web
+Computer
+Personal computer
+Laptop
+Smartphone
+iPhone
+Android (operating system)
+iOS
+Microsoft Windows
+macOS
+Ubuntu
+Debian
+C (programming language)
+C++
+C Sharp (programming language)
+Java (programming language)
+JavaScript
+TypeScript
+Go (programming language)
+Ruby (programming language)
+PHP
+HTML
+CSS
+SQL
+MySQL
+PostgreSQL
+SQLite
+MongoDB
+Docker (software)
+Kubernetes
+Cloud computing
+Amazon Web Services
+Google Cloud Platform
+Microsoft Azure
+GitHub
+Google Search
+YouTube
+Wikipedia
+USB
+Bluetooth
+Wi-Fi
+5G
+Internet Protocol
+Hypertext Transfer Protocol
+Operating system
+Compiler
+Database
+Computer network
+[science]
+Mars
+James Webb Space Telescope
+Hubble Space Telescope
+Plate tectonics
+Photosynthesis
+Earth
+Sun
+Moon
+Jupiter
+Saturn
+Venus
+Mercury (planet)
+Uranus
+Neptune
+Pluto
+Solar System
+Milky Way
+Andromeda Galaxy
+Universe
+Big Bang
+Black hole
+Dark matter
+Dark energy
+General relativity
+Special relativity
+Quantum mechanics
+Standard Model
+Higgs boson
+Neutrino
+Atom
+Chemical element
+Periodic table
+Oxygen
+Hydrogen
+Carbon
+Water
+DNA
+RNA
+Evolution
+Natural selection
+Genetics
+Human genome
+Cell (biology)
+Bacterium
+Virus
+Immune system
+Vaccination
+Dinosaur
+Tyrannosaurus
+Climate change
+Ozone layer
+Earthquake
+Volcano
+International Space Station
+Voyager 1
+Apollo 11
+Space Shuttle
+NASA
+European Space Agency
+[entertainment]
+Academy Awards
+Grammy Awards
+Eurovision Song Contest
+The Simpsons
+Studio Ghibli
+Golden Globe Awards
+Primetime Emmy Awards
+Tony Awards
+Cannes Film Festival
+Venice Film Festival
+Sundance Film Festival
+British Academy Film Awards
+MTV Video Music Awards
+Billboard Hot 100
+Billboard 200
+Netflix
+Disney+
+HBO
+BBC
+The Walt Disney Company
+Warner Bros.
+Universal Pictures
+Paramount Pictures
+Marvel Cinematic Universe
+Star Wars
+Star Trek
+The Lord of the Rings
+Harry Potter
+Game of Thrones
+Breaking Bad
+Better Call Saul
+The Walking Dead (TV series)
+Friends
+The Office (American TV series)
+Seinfeld
+South Park
+Family Guy
+Rick and Morty
+Sesame Street
+Saturday Night Live
+Doctor Who
+The Crown (TV series)
+Stranger Things
+The Sopranos
+The Wire
+Avatar (2009 film)
+Titanic (1997 film)
+The Godfather
+Jurassic Park (film)
+The Shawshank Redemption
+Pulp Fiction
+The Dark Knight
+The Matrix
+Spider-Man
+Batman
+Superman
+Pokémon
+Minecraft
+Grand Theft Auto
+[geography]
+Kyoto
+New Zealand
+Mount Everest
+Mediterranean Sea
+Iceland
+United States
+United Kingdom
+China
+India
+Japan
+Russia
+Germany
+France
+Italy
+Spain
+Canada
+Australia
+Brazil
+Mexico
+Argentina
+South Africa
+Egypt
+Nigeria
+Kenya
+Indonesia
+Philippines
+Thailand
+Vietnam
+South Korea
+North Korea
+Taiwan
+Singapore
+Hong Kong
+Saudi Arabia
+United Arab Emirates
+Turkey
+Iran
+Iraq
+Israel
+Ukraine
+Poland
+Sweden
+Norway
+Finland
+Denmark
+Netherlands
+Switzerland
+Austria
+Belgium
+Portugal
+Greece
+New York City
+London
+Paris
+Tokyo
+Los Angeles
+Rome
+Dubai
+Sahara
+Amazon River

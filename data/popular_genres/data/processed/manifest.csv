@@ -1,0 +1,161 @@
+requested_title,article,category,page_id,start_utc,end_exclusive_utc,status,revision_count
+Game of Thrones,Game of Thrones,entertainment,20715044,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,528
+Netflix,Netflix,entertainment,175537,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2539
+Marvel Cinematic Universe,Marvel Cinematic Universe,entertainment,27306717,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1475
+Minecraft,Minecraft,entertainment,27815578,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2126
+Stranger Things,Stranger Things,entertainment,46301800,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1548
+Academy Awards,Academy Awards,entertainment,324,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1530
+Harry Potter,Harry Potter,entertainment,2387806,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,721
+Breaking Bad,Breaking Bad,entertainment,14426270,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1554
+The Sopranos,The Sopranos,entertainment,78242,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,730
+Doctor Who,Doctor Who,entertainment,8209,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1246
+The Walking Dead (TV series),The Walking Dead (TV series),entertainment,27676616,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,398
+The Godfather,The Godfather,entertainment,2466773,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1329
+Titanic (1997 film),Titanic (1997 film),entertainment,52371,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1192
+Star Wars,Star Wars,entertainment,26678,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,935
+The Office (American TV series),The Office (American TV series),entertainment,2995553,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,780
+The Simpsons,The Simpsons,entertainment,29838,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,949
+Friends,Friends,entertainment,11315,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,426
+The Shawshank Redemption,The Shawshank Redemption,entertainment,30625,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,917
+The Lord of the Rings,The Lord of the Rings,entertainment,29798,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,851
+Saturday Night Live,Saturday Night Live,entertainment,763013,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1120
+Bitcoin,Bitcoin,finance,28249265,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1425
+United States dollar,United States dollar,finance,18717338,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1279
+Great Depression,Great Depression,finance,19283335,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,413
+Gross domestic product,Gross domestic product,finance,12594,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,505
+Euro,Euro,finance,9472,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1231
+Cryptocurrency,Cryptocurrency,finance,36662188,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,773
+S&P 500,S&P 500,finance,170992,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,451
+Dow Jones Industrial Average,Dow Jones Industrial Average,finance,47361,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,363
+International Monetary Fund,International Monetary Fund,finance,15251,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,667
+Nasdaq,Nasdaq,finance,21559,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,357
+Blockchain,Blockchain,finance,44065971,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,409
+Federal Reserve,Federal Reserve,finance,10819,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,517
+Hedge fund,Hedge fund,finance,14412,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,186
+Japanese yen,Japanese yen,finance,34392,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,605
+New York Stock Exchange,New York Stock Exchange,finance,21560,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,305
+Great Recession,Great Recession,finance,19337279,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,299
+Ethereum,Ethereum,finance,41754003,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,575
+Bretton Woods system,Bretton Woods system,finance,395888,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,223
+Inflation,Inflation,finance,38286,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,754
+Stock market,Stock market,finance,52328,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,309
+United States,United States,geography,3434750,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,10881
+India,India,geography,14533,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,4116
+United Kingdom,United Kingdom,geography,31717,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,3795
+Israel,Israel,geography,9282173,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,3616
+Australia,Australia,geography,4689264,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2636
+Russia,Russia,geography,25391,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,3549
+China,China,geography,5405,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,3452
+Japan,Japan,geography,15573,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1849
+Iran,Iran,geography,14653,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,3577
+New York City,New York City,geography,645042,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,4237
+Singapore,Singapore,geography,27318,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1347
+Canada,Canada,geography,5042916,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2651
+Turkey,Turkey,geography,11125639,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,4413
+Germany,Germany,geography,11867,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2461
+Taiwan,Taiwan,geography,25734,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1703
+France,France,geography,5843419,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1944
+Philippines,Philippines,geography,23440,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2495
+Indonesia,Indonesia,geography,14579,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2286
+Netherlands,Netherlands,geography,21148,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1357
+United Arab Emirates,United Arab Emirates,geography,69328,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1674
+0,0,mathematics,34513,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,456
+Fibonacci sequence,Fibonacci sequence,mathematics,10918,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,850
+Pi,Pi,mathematics,23601,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,867
+Normal distribution,Normal distribution,mathematics,21462,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,740
+Standard deviation,Standard deviation,mathematics,27590,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,245
+Mathematics,Mathematics,mathematics,18831,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1344
+Prime number,Prime number,mathematics,23666,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,293
+E (mathematical constant),E (mathematical constant),mathematics,9633,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,815
+Golden ratio,Golden ratio,mathematics,12386,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,707
+Bayes' theorem,Bayes' theorem,mathematics,49569,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,549
+Poisson distribution,Poisson distribution,mathematics,23009144,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,288
+Fourier transform,Fourier transform,mathematics,52247,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,877
+Pythagorean theorem,Pythagorean theorem,mathematics,26513034,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,326
+Calculus,Calculus,mathematics,5176,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,387
+Game theory,Game theory,mathematics,11924,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,538
+Exponential distribution,Exponential distribution,mathematics,45906,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,178
+Matrix (mathematics),Matrix (mathematics),mathematics,20556859,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,590
+Eigenvalues and eigenvectors,Eigenvalues and eigenvectors,mathematics,2161429,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,362
+Riemann hypothesis,Riemann hypothesis,mathematics,19344125,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1101
+Monte Carlo method,Monte Carlo method,mathematics,56098,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,167
+Lok Sabha,Lok Sabha,politics,275456,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1937
+President of the United States,President of the United States,politics,24113,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,702
+Republican Party (United States),Republican Party (United States),politics,32070,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,5769
+Democratic Party (United States),Democratic Party (United States),politics,5043544,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,3916
+NATO,NATO,politics,21133,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,929
+United States Electoral College,United States Electoral College,politics,85533,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,778
+European Union,European Union,politics,9317,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1933
+United States House of Representatives,United States House of Representatives,politics,19468510,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,879
+United Nations,United Nations,politics,31769,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,732
+Prime Minister of the United Kingdom,Prime Minister of the United Kingdom,politics,24150,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,909
+Labour Party (UK),Labour Party (UK),politics,19279158,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1511
+United States Senate,United States Senate,politics,24909346,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,718
+Rajya Sabha,Rajya Sabha,politics,232210,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2877
+Prime Minister of India,Prime Minister of India,politics,24452,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,578
+Conservative Party (UK),Conservative Party (UK),politics,32113,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1503
+Supreme Court of the United States,Supreme Court of the United States,politics,31737,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1442
+G7,G7,politics,1196634,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,898
+Vice President of the United States,Vice President of the United States,politics,32759,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,780
+United States Congress,United States Congress,politics,31756,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,935
+G20,G20,politics,2206608,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1514
+Earth,Earth,science,9228,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1758
+Periodic table,Periodic table,science,23053,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1089
+Sun,Sun,science,26751,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1003
+Moon,Moon,science,19331,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2244
+Black hole,Black hole,science,4650,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1568
+Solar System,Solar System,science,26903,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1517
+Jupiter,Jupiter,science,38930,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,956
+Apollo 11,Apollo 11,science,662,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,364
+International Space Station,International Space Station,science,15043,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2512
+Mars,Mars,science,14640471,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1157
+Dinosaur,Dinosaur,science,8311,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,594
+Venus,Venus,science,32745,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1481
+Water,Water,science,33306,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,447
+Milky Way,Milky Way,science,2589714,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,934
+Saturn,Saturn,science,44474,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,370
+Pluto,Pluto,science,44469,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,662
+Quantum mechanics,Quantum mechanics,science,25202,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,301
+Voyager 1,Voyager 1,science,32781,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1040
+NASA,NASA,science,18426568,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,821
+Big Bang,Big Bang,science,4116,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,481
+Indian Premier League,Indian Premier League,sports,13260340,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2824
+Premier League,Premier League,sports,11250,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2385
+UEFA Champions League,UEFA Champions League,sports,44220,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,944
+UEFA European Championship,UEFA European Championship,sports,249510,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1086
+FIFA World Cup,FIFA World Cup,sports,11370,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1334
+Olympic Games,Olympic Games,sports,22576,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,498
+Super Bowl,Super Bowl,sports,27718,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1706
+National Basketball Association,National Basketball Association,sports,22093,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,989
+Copa América,Copa América,sports,250675,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,424
+Australian Open,Australian Open,sports,97851,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,607
+La Liga,La Liga,sports,37981,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1573
+Formula One,Formula One,sports,10854,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2580
+National Football League,National Football League,sports,21211,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,793
+Association football,Association football,sports,10568,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,857
+Bundesliga,Bundesliga,sports,686142,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,702
+Summer Olympic Games,Summer Olympic Games,sports,27566,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,881
+Chess,Chess,sports,5134,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1416
+Cricket,Cricket,sports,25675557,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,367
+Serie A,Serie A,sports,15496,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1054
+Ultimate Fighting Championship,Ultimate Fighting Championship,sports,169660,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1807
+YouTube,YouTube,technology,3524766,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1823
+Wikipedia,Wikipedia,technology,5043734,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1832
+Artificial intelligence,Artificial intelligence,technology,1164,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,2558
+World Wide Web,World Wide Web,technology,33139,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,583
+C (programming language),C (programming language),technology,6021,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1371
+GitHub,GitHub,technology,18545292,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,887
+Computer,Computer,technology,7878457,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,436
+MacOS,MacOS,technology,20640,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,571
+Android (operating system),Android (operating system),technology,12610483,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,737
+Python (programming language),Python (programming language),technology,23862,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1773
+IPhone,IPhone,technology,8841749,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,789
+Internet,Internet,technology,14539,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,385
+Microsoft Windows,Microsoft Windows,technology,18890,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,578
+Google Search,Google Search,technology,12431,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,411
+HTML,HTML,technology,13191,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,249
+Machine learning,Machine learning,technology,233488,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1263
+Operating system,Operating system,technology,22194,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,369
+Linux,Linux,technology,6097297,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1213
+Wi-Fi,Wi-Fi,technology,63973,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,763
+Java (programming language),Java (programming language),technology,15881,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,429

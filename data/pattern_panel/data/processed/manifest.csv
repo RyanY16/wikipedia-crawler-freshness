@@ -1,0 +1,45 @@
+requested_title,article,pattern,page_id,start_utc,end_exclusive_utc,status,revision_count,source,selected_model
+List of Formula One Grand Prix winners,List of Formula One Grand Prix winners,Weekly,6732460,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1312,Targeted calendar candidates,weekly
+Canadian Hot 100,Canadian Hot 100,Weekly,11649034,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,532,Targeted calendar candidates,weekly
+UK Albums Chart,UK Albums Chart,Weekly,2465857,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,468,Targeted calendar candidates,weekly
+List of current UFC fighters,List of current UFC fighters,Weekly,29487240,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,15816,Targeted calendar candidates,weekly
+Hot Country Songs,Hot Country Songs,Weekly,2867196,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,562,Targeted calendar candidates,weekly
+The EE Official Big Top 40 From Global,The EE Official Big Top 40 From Global,Weekly,22911958,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,618,Targeted calendar candidates,weekly
+Billboard 200,Billboard 200,Weekly,730350,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1375,Popular-page cache,weekly
+UK singles chart,UK singles chart,Weekly,3349146,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,675,Targeted calendar candidates,weekly
+Billboard Global 200,Billboard Global 200,Weekly,65313270,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,808,Targeted calendar candidates,weekly
+Billboard Hot 100,Billboard Hot 100,Weekly,423161,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,490,Popular-page cache,weekly
+List of Formula One Grands Prix,List of Formula One Grands Prix,Weekly,622129,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,590,Targeted calendar candidates,weekly
+List of FIDE chess world number ones,List of FIDE chess world number ones,Within-month,25659037,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,576,Targeted calendar candidates,within_month
+Eigenvalues and eigenvectors,Eigenvalues and eigenvectors,Within-month,2161429,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,362,Popular-page cache,within_month
+United Nations Security Council,United Nations Security Council,Within-month,31956,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,598,Popular-page cache,within_month
+UEFA European Championship,UEFA European Championship,Within-month,249510,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1086,Popular-page cache,within_month
+Greece,Greece,Within-month,12108,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1349,Popular-page cache,within_month
+United States Congress,United States Congress,Within-month,31756,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,935,Popular-page cache,within_month
+HBO,HBO,Within-month,4765530,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,801,Popular-page cache,within_month
+Geometry,Geometry,Within-month,18973446,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,169,Popular-page cache,within_month
+National Assembly (France),National Assembly (France),Within-month,299616,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,700,Popular-page cache,within_month
+Set theory,Set theory,Within-month,27553,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,254,Popular-page cache,within_month
+NBA Rookie of the Month Award,NBA Rookie of the Month Award,Within-month,24939794,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,87,Targeted calendar candidates,within_month
+Xbox Game Pass,Xbox Game Pass,Annual,53337942,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,278,Targeted calendar candidates,annual_smooth
+Federalism,Federalism,Annual,11542,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,314,Popular-page cache,annual_blocks
+Internet,Internet,Annual,14539,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,385,Popular-page cache,annual_blocks
+Water,Water,Annual,33306,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,447,Popular-page cache,annual_blocks
+Bayes' theorem,Bayes' theorem,Annual,49569,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,549,Popular-page cache,annual_smooth
+Prime Minister of India,Prime Minister of India,Annual,24452,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,578,Popular-page cache,annual_blocks
+Bundesliga,Bundesliga,Annual,686142,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,702,Popular-page cache,annual_blocks
+Cryptocurrency,Cryptocurrency,Annual,36662188,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,773,Popular-page cache,annual_smooth
+Egypt,Egypt,Annual,8087628,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1152,Popular-page cache,annual_blocks
+Periodic table,Periodic table,Annual,23053,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1089,Popular-page cache,annual_smooth
+New York City,New York City,Annual,645042,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,4237,Popular-page cache,annual_smooth
+President of Russia,President of Russia,No supported seasonality,239646,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,245,Popular-page cache,trend_only
+Markov chain,Markov chain,No supported seasonality,60876,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,317,Popular-page cache,trend_only
+Political party,Political party,No supported seasonality,23996,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,365,Popular-page cache,trend_only
+Real number,Real number,No supported seasonality,20646438,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,432,Popular-page cache,trend_only
+European Parliament,European Parliament,No supported seasonality,9581,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,552,Popular-page cache,trend_only
+Natural number,Natural number,No supported seasonality,21474,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,640,Popular-page cache,trend_only
+Rick and Morty,Rick and Morty,No supported seasonality,41185040,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,687,Popular-page cache,trend_only
+World Chess Championship,World Chess Championship,No supported seasonality,166667,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,793,Targeted calendar candidates,trend_only
+Saturday Night Live,Saturday Night Live,No supported seasonality,763013,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1120,Popular-page cache,trend_only
+New Zealand,New Zealand,No supported seasonality,4913064,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,1206,Popular-page cache,trend_only
+Republican Party (United States),Republican Party (United States),No supported seasonality,32070,2022-01-01T00:00:00Z,2026-12-01T00:00:00Z,complete,5769,Popular-page cache,trend_only

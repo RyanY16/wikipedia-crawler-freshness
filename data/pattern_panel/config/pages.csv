@@ -1,0 +1,45 @@
+article,page_id,source,pretest_edits_per_day,selected_model,pattern,gain_2024,gain_2025
+List of Formula One Grand Prix winners,6732460,Targeted calendar candidates,0.7898699520876112,weekly,Weekly,0.649948926887848,0.4798013999608015
+Canadian Hot 100,11649034,Targeted calendar candidates,0.29568788501026694,weekly,Weekly,0.31955589660665845,0.3805979297745022
+UK Albums Chart,2465857,Targeted calendar candidates,0.26351813826146475,weekly,Weekly,0.2533078611625531,0.24952304651074586
+List of current UFC fighters,29487240,Targeted calendar candidates,9.47501711156742,weekly,Weekly,0.39931432808251,0.1919649059421813
+Hot Country Songs,2867196,Targeted calendar candidates,0.28473648186173856,weekly,Weekly,0.15389385863568938,0.2014895817484954
+The EE Official Big Top 40 From Global,22911958,Targeted calendar candidates,0.3490759753593429,weekly,Weekly,0.15347153896655952,0.19549724372790006
+Billboard 200,730350,Popular-page cache,0.7926078028747433,weekly,Weekly,0.14080980449052438,0.3001878132845659
+UK singles chart,3349146,Targeted calendar candidates,0.36413415468856947,weekly,Weekly,0.11531453287200644,0.1416229159403115
+Billboard Global 200,65313270,Targeted calendar candidates,0.4750171115674196,weekly,Weekly,0.2660788233204583,0.11191239513546825
+Billboard Hot 100,423161,Popular-page cache,0.28473648186173856,weekly,Weekly,0.13802079075732443,0.0992236502180942
+List of Formula One Grands Prix,622129,Targeted calendar candidates,0.3271731690622861,weekly,Weekly,0.0803574823979879,0.12859690448059846
+List of FIDE chess world number ones,25659037,Targeted calendar candidates,0.3483915126625599,within_month,Within-month,0.22152963497727085,0.22573073839958746
+Eigenvalues and eigenvectors,2161429,Popular-page cache,0.20876112251882273,within_month,Within-month,0.017249902527192496,0.01033264436761372
+United Nations Security Council,31956,Popular-page cache,0.32854209445585214,within_month,Within-month,0.020048643008541922,0.009960474033067435
+UEFA European Championship,249510,Popular-page cache,0.6447638603696099,within_month,Within-month,0.0072448151529922455,0.010018243382473146
+Greece,12108,Popular-page cache,0.7967145790554415,within_month,Within-month,0.01166136786245131,0.006396019556540233
+United States Congress,31756,Popular-page cache,0.48254620123203285,within_month,Within-month,0.008068235371317511,0.004477623915217999
+HBO,4765530,Popular-page cache,0.4750171115674196,within_month,Within-month,0.0071892862916753675,0.004304559659474183
+Geometry,18973446,Popular-page cache,0.09787816563997262,within_month,Within-month,0.003838179815868925,0.008775852400989576
+National Assembly (France),299616,Popular-page cache,0.45037645448323066,within_month,Within-month,0.01560070599882879,0.0018539799432802928
+Set theory,27553,Popular-page cache,0.13415468856947296,within_month,Within-month,0.0010143980259415541,0.010624096131011673
+NBA Rookie of the Month Award,24939794,Targeted calendar candidates,0.05065023956194387,within_month,Within-month,0.012152952066584954,0.00012397626534121908
+Xbox Game Pass,53337942,Targeted calendar candidates,0.1512662559890486,annual_smooth,Annual,0.0207561495268197,0.016900978877796347
+Federalism,11542,Popular-page cache,0.1998631074606434,annual_blocks,Annual,0.01045465351572017,0.005222951411262833
+Internet,14539,Popular-page cache,0.21765913757700206,annual_blocks,Annual,0.0032646024831320952,0.016462232134397903
+Water,33306,Popular-page cache,0.24982888432580425,annual_blocks,Annual,0.005849526351197398,0.013333160700633728
+Bayes' theorem,49569,Popular-page cache,0.3080082135523614,annual_smooth,Annual,0.01340508655664252,0.01054667943240084
+Prime Minister of India,24452,Popular-page cache,0.34154688569472963,annual_blocks,Annual,0.07471497227093848,0.05564574444456416
+Bundesliga,686142,Popular-page cache,0.41546885694729635,annual_blocks,Annual,0.08966637206266603,0.015666640469607196
+Cryptocurrency,36662188,Popular-page cache,0.4757015742642026,annual_smooth,Annual,0.04866639820369678,0.010772353277516689
+Egypt,8087628,Popular-page cache,0.6365503080082136,annual_blocks,Annual,0.00173433239530274,0.024664518795053603
+Periodic table,23053,Popular-page cache,0.7173169062286106,annual_smooth,Annual,0.21923317154298738,0.01518870842508746
+New York City,645042,Popular-page cache,2.529774127310062,annual_smooth,Annual,0.4770242465670753,0.1281009599020888
+President of Russia,239646,Popular-page cache,0.15195071868583163,trend_only,No supported seasonality,0.0,0.0
+Markov chain,60876,Popular-page cache,0.18822724161533197,trend_only,No supported seasonality,0.0,0.0
+Political party,23996,Popular-page cache,0.20670773442847365,trend_only,No supported seasonality,0.0,0.0
+Real number,20646438,Popular-page cache,0.25256673511293637,trend_only,No supported seasonality,0.0,0.0
+European Parliament,9581,Popular-page cache,0.32854209445585214,trend_only,No supported seasonality,0.0,0.0
+Natural number,21474,Popular-page cache,0.3483915126625599,trend_only,No supported seasonality,0.0,0.0
+Rick and Morty,41185040,Popular-page cache,0.406570841889117,trend_only,No supported seasonality,0.0,0.0
+World Chess Championship,166667,Targeted calendar candidates,0.47638603696098564,trend_only,No supported seasonality,0.0,0.0
+Saturday Night Live,763013,Popular-page cache,0.6365503080082136,trend_only,No supported seasonality,0.0,0.0
+New Zealand,4913064,Popular-page cache,0.7159479808350445,trend_only,No supported seasonality,0.0,0.0
+Republican Party (United States),32070,Popular-page cache,3.0698151950718686,trend_only,No supported seasonality,0.0,0.0

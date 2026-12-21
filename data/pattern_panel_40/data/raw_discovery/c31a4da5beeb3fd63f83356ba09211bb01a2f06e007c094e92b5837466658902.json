@@ -1,0 +1,1 @@
+{"request": ["https://en.wikipedia.org/w/api.php", {"action": "query", "list": "categorymembers", "cmtitle": "Category:Video game subscription services", "cmnamespace": 0, "cmlimit": 200, "formatversion": 2, "format": "json", "maxlag": 5}], "response": {"batchcomplete": true, "query": {"categorymembers": []}}}

@@ -1,0 +1,375 @@
+article,page_id,source,pretest_edits_per_day,selected_model,pattern,gain_2024,gain_2025,selected
+Game of Thrones,20715044,Popular-page cache,0.2888432580424367,trend_only,No supported seasonality,0.0,0.0,False
+Netflix,175537,Popular-page cache,1.3846680355920602,trend_only,No supported seasonality,0.0,0.0,False
+Marvel Cinematic Universe,27306717,Popular-page cache,0.9144421629021219,trend_only,No supported seasonality,0.0,0.0,False
+Minecraft,27815578,Popular-page cache,1.0937713894592744,trend_only,No supported seasonality,0.0,0.0,False
+Stranger Things,46301800,Popular-page cache,0.7980835044490076,trend_only,No supported seasonality,0.0,0.0,False
+Academy Awards,324,Popular-page cache,0.9130732375085557,trend_only,No supported seasonality,0.0,0.0,False
+Harry Potter,2387806,Popular-page cache,0.4188911704312115,annual_smooth,Annual,0.009549640250289704,0.030260545083947932,False
+Breaking Bad,14426270,Popular-page cache,0.9164955509924709,trend_only,No supported seasonality,0.0,0.0,False
+The Sopranos,78242,Popular-page cache,0.39698836413415467,trend_only,No supported seasonality,0.0,0.0,False
+Doctor Who,8209,Popular-page cache,0.7268993839835729,trend_only,No supported seasonality,0.0,0.0,False
+The Walking Dead (TV series),27676616,Popular-page cache,0.24093086926762491,trend_only,No supported seasonality,0.0,0.0,False
+The Godfather,2466773,Popular-page cache,0.812457221081451,annual_smooth,Annual,0.030828706399234518,0.010346922822500382,False
+Titanic (1997 film),52371,Popular-page cache,0.7097878165639973,trend_only,No supported seasonality,0.0,0.0,False
+Star Wars,26678,Popular-page cache,0.5420944558521561,trend_only,No supported seasonality,0.0,0.0,False
+The Office (American TV series),2995553,Popular-page cache,0.4681724845995893,trend_only,No supported seasonality,0.0,0.0,False
+The Simpsons,29838,Popular-page cache,0.5304585900068446,weekly,Weekly,0.009902515137240497,0.0062901652442184375,False
+Friends,11315,Popular-page cache,0.242984257357974,trend_only,No supported seasonality,0.0,0.0,False
+The Shawshank Redemption,30625,Popular-page cache,0.5297741273100616,trend_only,No supported seasonality,0.0,0.0,False
+The Lord of the Rings,29798,Popular-page cache,0.485968514715948,weekly,Weekly,0.012852037973520414,0.031380727061687264,False
+Saturday Night Live,763013,Popular-page cache,0.6365503080082136,trend_only,No supported seasonality,0.0,0.0,True
+Better Call Saul,32262767,Popular-page cache,1.2012320328542094,trend_only,No supported seasonality,0.0,0.0,False
+The Matrix,30007,Popular-page cache,0.5571526351813826,trend_only,No supported seasonality,0.0,0.0,False
+The Dark Knight,4276475,Popular-page cache,0.675564681724846,trend_only,No supported seasonality,0.0,0.0,False
+Spider-Man,27936,Popular-page cache,0.8439425051334702,trend_only,No supported seasonality,0.0,0.0,False
+BBC,19344654,Popular-page cache,0.46885694729637234,annual_blocks,Annual,0.010605419267573968,0.006415598638609632,False
+Studio Ghibli,148415,Popular-page cache,0.5099247091033539,annual_smooth,Annual,0.08009757629856007,0.004337622175914824,False
+Pulp Fiction,54173,Popular-page cache,0.2669404517453799,trend_only,No supported seasonality,0.0,0.0,False
+Family Guy,187586,Popular-page cache,0.5544147843942505,trend_only,No supported seasonality,0.0,0.0,False
+The Crown (TV series),47048067,Popular-page cache,0.6659822039698836,annual_blocks,Annual,0.4673662454213494,0.05886736127652126,False
+The Walt Disney Company,37398,Popular-page cache,0.9240246406570842,trend_only,No supported seasonality,0.0,0.0,False
+Batman,4335,Popular-page cache,0.3655030800821355,trend_only,No supported seasonality,0.0,0.0,False
+Avatar (2009 film),4273140,Popular-page cache,0.6071184120465435,trend_only,No supported seasonality,0.0,0.0,False
+South Park,27977,Popular-page cache,0.4647501711156742,trend_only,No supported seasonality,0.0,0.0,False
+Pokémon,23745,Popular-page cache,0.7529089664613279,annual_smooth,Annual,1.8818140189808146,0.16111847321799844,False
+Grand Theft Auto,1355448,Popular-page cache,0.27652292950034224,trend_only,No supported seasonality,0.0,0.0,False
+Seinfeld,28606,Popular-page cache,0.43121149897330596,trend_only,No supported seasonality,0.0,0.0,False
+Star Trek,17157886,Popular-page cache,0.36960985626283366,trend_only,No supported seasonality,0.0,0.0,False
+The Wire,1102458,Popular-page cache,0.14784394250513347,trend_only,No supported seasonality,0.0,0.0,False
+Rick and Morty,41185040,Popular-page cache,0.406570841889117,trend_only,No supported seasonality,0.0,0.0,True
+Billboard Hot 100,423161,Popular-page cache,0.28473648186173856,weekly,Weekly,0.13802079075732443,0.0992236502180942,True
+Jurassic Park,68485,Popular-page cache,0.8227241615331964,trend_only,No supported seasonality,0.0,0.0,False
+Superman,28381,Popular-page cache,0.48528405201916497,trend_only,No supported seasonality,0.0,0.0,False
+Grammy Awards,44635,Popular-page cache,0.4394250513347023,annual_smooth,Annual,0.12065479718569816,0.07485069709625303,False
+Eurovision Song Contest,9954,Popular-page cache,0.729637234770705,annual_blocks,Annual,0.16564290637855916,0.07565122391112489,False
+Universal Pictures,170326,Popular-page cache,0.9062286105407256,trend_only,No supported seasonality,0.0,0.0,False
+Paramount Pictures,22918,Popular-page cache,0.70362765229295,trend_only,No supported seasonality,0.0,0.0,False
+Disney+,57014419,Popular-page cache,0.9082819986310746,annual_blocks,Annual,0.08826251191395196,0.057793748039363324,False
+HBO,4765530,Popular-page cache,0.4750171115674196,within_month,Within-month,0.0071892862916753675,0.004304559659474183,True
+Sesame Street,48064,Popular-page cache,0.1841204654346338,trend_only,No supported seasonality,0.0,0.0,False
+Billboard 200,730350,Popular-page cache,0.7926078028747433,weekly,Weekly,0.14080980449052438,0.3001878132845659,True
+Bitcoin,28249265,Popular-page cache,0.9288158795345653,within_month + annual_blocks,Combined excluded,2.209382270789163,0.21679104431641805,False
+United States dollar,18717338,Popular-page cache,0.785763175906913,trend_only,No supported seasonality,0.0,0.0,False
+Great Depression,19283335,Popular-page cache,0.24229979466119098,trend_only,No supported seasonality,0.0,0.0,False
+Gross domestic product,12594,Popular-page cache,0.30116358658453113,trend_only,No supported seasonality,0.0,0.0,False
+Euro,9472,Popular-page cache,0.7241615331964408,annual_blocks,Annual,0.0027258584859157775,0.03241830625548259,False
+Cryptocurrency,36662188,Popular-page cache,0.4757015742642026,annual_smooth,Annual,0.04866639820369678,0.010772353277516689,True
+S&P 500,170992,Popular-page cache,0.23682409308692676,trend_only,No supported seasonality,0.0,0.0,False
+Dow Jones Industrial Average,47361,Popular-page cache,0.20123203285420946,trend_only,No supported seasonality,0.0,0.0,False
+International Monetary Fund,15251,Popular-page cache,0.4086242299794661,trend_only,No supported seasonality,0.0,0.0,False
+Nasdaq,21559,Popular-page cache,0.17796030116358658,trend_only,No supported seasonality,0.0,0.0,False
+Blockchain,44065971,Popular-page cache,0.24777549623545517,trend_only,No supported seasonality,0.0,0.0,False
+Federal Reserve,10819,Popular-page cache,0.30321697467488024,trend_only,No supported seasonality,0.0,0.0,False
+Hedge fund,14412,Popular-page cache,0.10609171800136892,trend_only,No supported seasonality,0.0,0.0,False
+Japanese yen,34392,Popular-page cache,0.3812457221081451,trend_only,No supported seasonality,0.0,0.0,False
+New York Stock Exchange,21560,Popular-page cache,0.18138261464750172,trend_only,No supported seasonality,0.0,0.0,False
+Great Recession,19337279,Popular-page cache,0.17180013689253937,trend_only,No supported seasonality,0.0,0.0,False
+Ethereum,41754003,Popular-page cache,0.34770704996577684,trend_only,No supported seasonality,0.0,0.0,False
+Bretton Woods system,395888,Popular-page cache,0.1273100616016427,trend_only,No supported seasonality,0.0,0.0,False
+Inflation,38286,Popular-page cache,0.44763860369609854,annual_blocks,Annual,0.008998430967202098,0.0022454869303645264,False
+Stock market,52328,Popular-page cache,0.18206707734428473,trend_only,No supported seasonality,0.0,0.0,False
+Foreign exchange market,648277,Popular-page cache,0.0513347022587269,trend_only,No supported seasonality,0.0,0.0,False
+Exchange-traded fund,538170,Popular-page cache,0.1540041067761807,trend_only,No supported seasonality,0.0,0.0,False
+Gold standard,37412,Popular-page cache,0.14236824093086928,trend_only,No supported seasonality,0.0,0.0,False
+Venture capital,257210,Popular-page cache,0.17864476386036962,trend_only,No supported seasonality,0.0,0.0,False
+Mutual fund,226597,Popular-page cache,0.11567419575633128,trend_only,No supported seasonality,0.0,0.0,False
+Private equity,191280,Popular-page cache,0.14168377823408623,weekly,Weekly,0.0007931680308064792,0.01218994163305226,False
+FTSE 100 Index,497717,Popular-page cache,0.3682409308692676,trend_only,No supported seasonality,0.0,0.0,False
+Initial public offering,63879,Popular-page cache,0.12457221081451061,trend_only,No supported seasonality,0.0,0.0,False
+Bond (finance),60737,Popular-page cache,0.08350444900752908,trend_only,No supported seasonality,0.0,0.0,False
+Recession,25382,Popular-page cache,0.4510609171800137,trend_only,No supported seasonality,0.0,0.0,False
+Investment banking,163118,Popular-page cache,0.10130047912388775,trend_only,No supported seasonality,0.0,0.0,False
+Stock exchange,28168,Popular-page cache,0.13826146475017112,annual_blocks,Annual,0.016144202249005923,0.016167437052683642,False
+Bank of England,4484,Popular-page cache,0.162217659137577,trend_only,No supported seasonality,0.0,0.0,False
+Market capitalization,58829,Popular-page cache,0.08213552361396304,trend_only,No supported seasonality,0.0,0.0,False
+Nasdaq-100,479587,Popular-page cache,0.2943189596167009,trend_only,No supported seasonality,0.0,0.0,False
+Central bank,5666,Popular-page cache,0.1457905544147844,trend_only,No supported seasonality,0.0,0.0,False
+Interest rate,163115,Popular-page cache,0.08624229979466119,trend_only,No supported seasonality,0.0,0.0,False
+Monetary policy,297032,Popular-page cache,0.08350444900752908,trend_only,No supported seasonality,0.0,0.0,False
+Dividend,41930,Popular-page cache,0.07049965776865161,trend_only,No supported seasonality,0.0,0.0,False
+European Central Bank,9474,Popular-page cache,0.21149897330595482,trend_only,No supported seasonality,0.0,0.0,False
+Index fund,106012,Popular-page cache,0.06776180698151951,trend_only,No supported seasonality,0.0,0.0,False
+Commercial bank,195493,Popular-page cache,0.04243668720054757,trend_only,No supported seasonality,0.0,0.0,False
+Bank for International Settlements,38055,Popular-page cache,0.12388774811772758,trend_only,No supported seasonality,0.0,0.0,False
+Nikkei 225,40293,Popular-page cache,0.09240246406570841,trend_only,No supported seasonality,0.0,0.0,False
+World Bank Group,36752,Popular-page cache,0.10403832991101986,trend_only,No supported seasonality,0.0,0.0,False
+Deflation,48847,Popular-page cache,0.07186858316221766,trend_only,No supported seasonality,0.0,0.0,False
+DAX,34153,Popular-page cache,0.11978097193702943,trend_only,No supported seasonality,0.0,0.0,False
+Fiscal policy,132645,Popular-page cache,0.03490759753593429,annual_smooth,Annual,0.0037707586480613536,0.006549756409149399,False
+Capital market,41914,Popular-page cache,0.044490075290896644,trend_only,No supported seasonality,0.0,0.0,False
+Credit rating,1194146,Popular-page cache,0.021218343600273786,trend_only,No supported seasonality,0.0,0.0,False
+United States,3434750,Popular-page cache,6.784394250513347,trend_only,No supported seasonality,0.0,0.0,False
+India,14533,Popular-page cache,1.8767967145790554,trend_only,No supported seasonality,0.0,0.0,False
+United Kingdom,31717,Popular-page cache,2.4086242299794662,weekly,Weekly,0.01074275481046838,0.022859430415882898,False
+Israel,9282173,Popular-page cache,2.236824093086927,trend_only,No supported seasonality,0.0,0.0,False
+Australia,4689264,Popular-page cache,1.6344969199178645,trend_only,No supported seasonality,0.0,0.0,False
+Russia,25391,Popular-page cache,2.1437371663244353,annual_blocks,Annual,0.17810985430372694,0.2099702657757221,False
+China,5405,Popular-page cache,1.6611909650924024,trend_only,No supported seasonality,0.0,0.0,False
+Japan,15573,Popular-page cache,1.0704996577686516,trend_only,No supported seasonality,0.0,0.0,False
+Iran,14653,Popular-page cache,2.0403832991101987,trend_only,No supported seasonality,0.0,0.0,False
+New York City,645042,Popular-page cache,2.529774127310062,annual_smooth,Annual,0.4770242465670753,0.1281009599020888,True
+Singapore,27318,Popular-page cache,0.783025325119781,trend_only,No supported seasonality,0.0,0.0,False
+Canada,5042916,Popular-page cache,1.593429158110883,trend_only,No supported seasonality,0.0,0.0,False
+Turkey,11125639,Popular-page cache,2.871321013004791,trend_only,No supported seasonality,0.0,0.0,False
+Germany,11867,Popular-page cache,1.486652977412731,trend_only,No supported seasonality,0.0,0.0,False
+Taiwan,25734,Popular-page cache,1.0588637919233401,trend_only,No supported seasonality,0.0,0.0,False
+France,5843419,Popular-page cache,1.1232032854209446,annual_blocks,Annual,0.019828226222124323,0.01936330568686384,False
+Philippines,23440,Popular-page cache,1.5646817248459959,trend_only,No supported seasonality,0.0,0.0,False
+Indonesia,14579,Popular-page cache,1.1553730321697468,trend_only,No supported seasonality,0.0,0.0,False
+Netherlands,21148,Popular-page cache,0.7885010266940452,trend_only,No supported seasonality,0.0,0.0,False
+United Arab Emirates,69328,Popular-page cache,1.0472279260780288,trend_only,No supported seasonality,0.0,0.0,False
+South Africa,17416221,Popular-page cache,0.9007529089664613,trend_only,No supported seasonality,0.0,0.0,False
+Saudi Arabia,349303,Popular-page cache,0.9425051334702259,trend_only,No supported seasonality,0.0,0.0,False
+New Zealand,4913064,Popular-page cache,0.7159479808350445,trend_only,No supported seasonality,0.0,0.0,True
+Switzerland,26748,Popular-page cache,0.6803559206023272,trend_only,No supported seasonality,0.0,0.0,False
+Mexico,3966054,Popular-page cache,0.9616700889801506,trend_only,No supported seasonality,0.0,0.0,False
+Ukraine,31750,Popular-page cache,1.2313483915126626,annual_blocks,Annual,0.08692175930009882,0.11582265723414698,False
+South Korea,27019,Popular-page cache,0.8261464750171116,trend_only,No supported seasonality,0.0,0.0,False
+Hong Kong,13404,Popular-page cache,0.5838466803559206,trend_only,No supported seasonality,0.0,0.0,False
+Brazil,3383,Popular-page cache,1.242299794661191,trend_only,No supported seasonality,0.0,0.0,False
+London,17867,Popular-page cache,1.0903490759753593,trend_only,No supported seasonality,0.0,0.0,False
+North Korea,21255,Popular-page cache,0.7707049965776865,trend_only,No supported seasonality,0.0,0.0,False
+Italy,14532,Popular-page cache,1.731690622861054,trend_only,No supported seasonality,0.0,0.0,False
+Spain,26667,Popular-page cache,1.3634496919917864,trend_only,No supported seasonality,0.0,0.0,False
+Vietnam,202354,Popular-page cache,0.5359342915811088,trend_only,No supported seasonality,0.0,0.0,False
+Thailand,30128,Popular-page cache,0.809719370294319,trend_only,No supported seasonality,0.0,0.0,False
+Mount Everest,42179,Popular-page cache,0.38466803559206025,trend_only,No supported seasonality,0.0,0.0,False
+Poland,22936,Popular-page cache,1.3949349760438057,trend_only,No supported seasonality,0.0,0.0,False
+Argentina,18951905,Popular-page cache,0.5626283367556468,trend_only,No supported seasonality,0.0,0.0,False
+Los Angeles,18110,Popular-page cache,0.8008213552361396,trend_only,No supported seasonality,0.0,0.0,False
+Nigeria,21383,Popular-page cache,0.9418206707734429,trend_only,No supported seasonality,0.0,0.0,False
+Egypt,8087628,Popular-page cache,0.6365503080082136,annual_blocks,Annual,0.00173433239530274,0.024664518795053603,True
+Portugal,23033,Popular-page cache,1.67419575633128,annual_smooth,Annual,0.018057171040100073,0.06918371662100142,False
+Sweden,5058739,Popular-page cache,0.6365503080082136,trend_only,No supported seasonality,0.0,0.0,False
+Dubai,211583,Popular-page cache,1.218343600273785,trend_only,No supported seasonality,0.0,0.0,False
+Austria,26964606,Popular-page cache,0.9507186858316222,annual_blocks,Annual,0.26204321722892354,0.09573443598059717,False
+Belgium,3343,Popular-page cache,0.432580424366872,trend_only,No supported seasonality,0.0,0.0,False
+Denmark,76972,Popular-page cache,0.44216290212183434,trend_only,No supported seasonality,0.0,0.0,False
+Greece,12108,Popular-page cache,0.7967145790554415,within_month,Within-month,0.01166136786245131,0.006396019556540233,True
+Norway,21241,Popular-page cache,0.5393566050650239,trend_only,No supported seasonality,0.0,0.0,False
+Finland,10577,Popular-page cache,0.8268309377138946,trend_only,No supported seasonality,0.0,0.0,False
+0,34513,Popular-page cache,0.27104722792607805,annual_blocks,Annual,0.32297610747878425,0.04084909153687144,False
+Fibonacci sequence,10918,Popular-page cache,0.5071868583162218,trend_only,No supported seasonality,0.0,0.0,False
+Pi,23601,Popular-page cache,0.47159479808350446,trend_only,No supported seasonality,0.0,0.0,False
+Normal distribution,21462,Popular-page cache,0.39561943874058864,trend_only,No supported seasonality,0.0,0.0,False
+Standard deviation,27590,Popular-page cache,0.13620807665982204,trend_only,No supported seasonality,0.0,0.0,False
+Mathematics,18831,Popular-page cache,0.7433264887063655,trend_only,No supported seasonality,0.0,0.0,False
+Prime number,23666,Popular-page cache,0.14168377823408623,annual_smooth,Annual,0.007370069001538582,0.00988796080245824,False
+E (mathematical constant),9633,Popular-page cache,0.47775496235455167,trend_only,No supported seasonality,0.0,0.0,False
+Golden ratio,12386,Popular-page cache,0.3874058863791923,trend_only,No supported seasonality,0.0,0.0,False
+Bayes' theorem,49569,Popular-page cache,0.3080082135523614,annual_smooth,Annual,0.01340508655664252,0.01054667943240084,True
+Poisson distribution,23009144,Popular-page cache,0.18275154004106775,trend_only,No supported seasonality,0.0,0.0,False
+Fourier transform,52247,Popular-page cache,0.5455167693360712,trend_only,No supported seasonality,0.0,0.0,False
+Pythagorean theorem,26513034,Popular-page cache,0.18754277891854895,weekly,Weekly,0.0010152602764661456,0.013658027195082911,False
+Calculus,5176,Popular-page cache,0.19849418206707733,trend_only,No supported seasonality,0.0,0.0,False
+Game theory,11924,Popular-page cache,0.27173169062286107,trend_only,No supported seasonality,0.0,0.0,False
+Exponential distribution,45906,Popular-page cache,0.108145106091718,trend_only,No supported seasonality,0.0,0.0,False
+Matrix (mathematics),20556859,Popular-page cache,0.3648186173853525,trend_only,No supported seasonality,0.0,0.0,False
+Eigenvalues and eigenvectors,2161429,Popular-page cache,0.20876112251882273,within_month,Within-month,0.017249902527192496,0.01033264436761372,True
+Riemann hypothesis,19344125,Popular-page cache,0.29637234770704995,trend_only,No supported seasonality,0.0,0.0,False
+Monte Carlo method,56098,Popular-page cache,0.08555783709787816,trend_only,No supported seasonality,0.0,0.0,False
+Algebra,18716923,Popular-page cache,0.6016427104722792,trend_only,No supported seasonality,0.0,0.0,False
+Natural number,21474,Popular-page cache,0.3483915126625599,trend_only,No supported seasonality,0.0,0.0,True
+Central limit theorem,39406,Popular-page cache,0.1300479123887748,trend_only,No supported seasonality,0.0,0.0,False
+Fermat's Last Theorem,19021953,Popular-page cache,0.18548939082819987,trend_only,No supported seasonality,0.0,0.0,False
+Integer,14563,Popular-page cache,0.06776180698151951,trend_only,No supported seasonality,0.0,0.0,False
+Markov chain,60876,Popular-page cache,0.18822724161533197,trend_only,No supported seasonality,0.0,0.0,True
+Laplace transform,18610,Popular-page cache,0.19507186858316222,trend_only,No supported seasonality,0.0,0.0,False
+Determinant,8468,Popular-page cache,0.16153319644079397,trend_only,No supported seasonality,0.0,0.0,False
+Complex number,5826,Popular-page cache,0.2813141683778234,trend_only,No supported seasonality,0.0,0.0,False
+Collatz conjecture,37895,Popular-page cache,0.2778918548939083,trend_only,No supported seasonality,0.0,0.0,False
+Statistics,26685,Popular-page cache,0.2053388090349076,trend_only,No supported seasonality,0.0,0.0,False
+P versus NP problem,6115,Popular-page cache,0.1943874058863792,trend_only,No supported seasonality,0.0,0.0,False
+Geometry,18973446,Popular-page cache,0.09787816563997262,within_month,Within-month,0.003838179815868925,0.008775852400989576,True
+Rational number,19727024,Popular-page cache,0.15811088295687886,trend_only,No supported seasonality,0.0,0.0,False
+Real number,20646438,Popular-page cache,0.25256673511293637,trend_only,No supported seasonality,0.0,0.0,True
+Infinity,20110824,Popular-page cache,0.30390143737166325,trend_only,No supported seasonality,0.0,0.0,False
+Topology,29954,Popular-page cache,0.12251882272416154,trend_only,No supported seasonality,0.0,0.0,False
+Graph theory,12401,Popular-page cache,0.07529089664613278,trend_only,No supported seasonality,0.0,0.0,False
+Euler's identity,46740,Popular-page cache,0.11019849418206708,trend_only,No supported seasonality,0.0,0.0,False
+Law of large numbers,157055,Popular-page cache,0.1136208076659822,weekly + annual_blocks,Combined excluded,0.06610824655170466,0.005780244720180516,False
+Vector space,32370,Popular-page cache,0.19164955509924708,trend_only,No supported seasonality,0.0,0.0,False
+Trigonometry,18717261,Popular-page cache,0.05065023956194387,trend_only,No supported seasonality,0.0,0.0,False
+Differential equation,1424309,Popular-page cache,0.06707734428473648,trend_only,No supported seasonality,0.0,0.0,False
+Linear algebra,18422,Popular-page cache,0.11225188227241616,trend_only,No supported seasonality,0.0,0.0,False
+Set theory,27553,Popular-page cache,0.13415468856947296,within_month,Within-month,0.0010143980259415541,0.010624096131011673,True
+Probability,22934,Popular-page cache,0.108145106091718,trend_only,No supported seasonality,0.0,0.0,False
+Discrete mathematics,8492,Popular-page cache,0.06228610540725531,trend_only,No supported seasonality,0.0,0.0,False
+Number theory,21527,Popular-page cache,0.24503764544832307,trend_only,No supported seasonality,0.0,0.0,False
+Partial differential equation,52564,Popular-page cache,0.11909650924024641,trend_only,No supported seasonality,0.0,0.0,False
+Goldbach's conjecture,44758,Popular-page cache,0.23682409308692676,weekly,Weekly,0.008016852436863009,0.008116071990544982,False
+Lok Sabha,275456,Popular-page cache,1.1909650924024642,trend_only,No supported seasonality,0.0,0.0,False
+President of the United States,24113,Popular-page cache,0.4264202600958248,trend_only,No supported seasonality,0.0,0.0,False
+Republican Party (United States),32070,Popular-page cache,3.0698151950718686,trend_only,No supported seasonality,0.0,0.0,True
+Democratic Party (United States),5043544,Popular-page cache,2.2813141683778233,annual_smooth,Annual,0.04469308190102561,0.11224478925057735,False
+NATO,21133,Popular-page cache,0.5817932922655715,trend_only,No supported seasonality,0.0,0.0,False
+United States Electoral College,85533,Popular-page cache,0.4654346338124572,annual_smooth,Annual,0.03406637245825883,0.05462118255502291,False
+European Union,9317,Popular-page cache,1.1731690622861055,trend_only,No supported seasonality,0.0,0.0,False
+United States House of Representatives,19468510,Popular-page cache,0.46611909650924027,trend_only,No supported seasonality,0.0,0.0,False
+United Nations,31769,Popular-page cache,0.41683778234086244,trend_only,No supported seasonality,0.0,0.0,False
+Prime Minister of the United Kingdom,24150,Popular-page cache,0.5208761122518822,trend_only,No supported seasonality,0.0,0.0,False
+Labour Party (UK),19279158,Popular-page cache,0.8959616700889802,trend_only,No supported seasonality,0.0,0.0,False
+United States Senate,24909346,Popular-page cache,0.44490075290896647,trend_only,No supported seasonality,0.0,0.0,False
+Rajya Sabha,232210,Popular-page cache,1.536618754277892,trend_only,No supported seasonality,0.0,0.0,False
+Prime Minister of India,24452,Popular-page cache,0.34154688569472963,annual_blocks,Annual,0.07471497227093848,0.05564574444456416,True
+Conservative Party (UK),32113,Popular-page cache,0.9219712525667351,annual_blocks,Annual,0.054500087142132614,0.08697574838684297,False
+Supreme Court of the United States,31737,Popular-page cache,0.9322381930184805,trend_only,No supported seasonality,0.0,0.0,False
+G7,1196634,Popular-page cache,0.5420944558521561,annual_blocks,Annual,0.007402036046318061,0.003719268342528448,False
+Vice President of the United States,32759,Popular-page cache,0.49555099247091033,trend_only,No supported seasonality,0.0,0.0,False
+United States Congress,31756,Popular-page cache,0.48254620123203285,within_month,Within-month,0.008068235371317511,0.004477623915217999,True
+G20,2206608,Popular-page cache,0.9774127310061602,annual_smooth,Annual,0.3736251630731493,0.08778242947567705,False
+House of Commons of the United Kingdom,13828,Popular-page cache,0.5359342915811088,trend_only,No supported seasonality,0.0,0.0,False
+Chinese Communist Party,7175,Popular-page cache,0.6865160848733745,annual_smooth,Annual,0.03253078726697023,0.014403852148709761,False
+Democracy,7959,Popular-page cache,0.8343600273785079,trend_only,No supported seasonality,0.0,0.0,False
+House of Lords,13658,Popular-page cache,0.43121149897330596,trend_only,No supported seasonality,0.0,0.0,False
+Parliament of India,410238,Popular-page cache,0.5106091718001369,trend_only,No supported seasonality,0.0,0.0,False
+European Parliament,9581,Popular-page cache,0.32854209445585214,trend_only,No supported seasonality,0.0,0.0,True
+Government of India,553883,Popular-page cache,0.2655715263518138,trend_only,No supported seasonality,0.0,0.0,False
+Parliament of the United Kingdom,13964,Popular-page cache,0.35249828884325807,trend_only,No supported seasonality,0.0,0.0,False
+United Nations Security Council,31956,Popular-page cache,0.32854209445585214,within_month,Within-month,0.020048643008541922,0.009960474033067435,True
+Constitutional monarchy,5649,Popular-page cache,0.29842573579739906,trend_only,No supported seasonality,0.0,0.0,False
+President of France,24899,Popular-page cache,0.20670773442847365,trend_only,No supported seasonality,0.0,0.0,False
+National Assembly (France),299616,Popular-page cache,0.45037645448323066,within_month,Within-month,0.01560070599882879,0.0018539799432802928,True
+Chancellor of Germany,20890626,Popular-page cache,0.46269678302532513,trend_only,No supported seasonality,0.0,0.0,False
+Republic,25536,Popular-page cache,0.2292950034223135,trend_only,No supported seasonality,0.0,0.0,False
+Bundestag,3768,Popular-page cache,0.3531827515400411,trend_only,No supported seasonality,0.0,0.0,False
+President of Russia,239646,Popular-page cache,0.15195071868583163,trend_only,No supported seasonality,0.0,0.0,True
+Parliamentary system,182113,Popular-page cache,0.2799452429842574,annual_smooth,Annual,0.020630712629968073,0.003490073483102263,False
+Prime Minister of Japan,24833,Popular-page cache,0.23887748117727584,trend_only,No supported seasonality,0.0,0.0,False
+African Union,10634933,Popular-page cache,0.42915811088295686,trend_only,No supported seasonality,0.0,0.0,False
+Presidential system,206578,Popular-page cache,0.3080082135523614,annual_smooth,Annual,0.0008537751182310371,0.013859175297310511,False
+Prime Minister of Canada,24135,Popular-page cache,0.4209445585215606,trend_only,No supported seasonality,0.0,0.0,False
+Political party,23996,Popular-page cache,0.20670773442847365,trend_only,No supported seasonality,0.0,0.0,True
+Federalism,11542,Popular-page cache,0.1998631074606434,annual_blocks,Annual,0.01045465351572017,0.005222951411262833,True
+Prime Minister of Australia,24117,Popular-page cache,0.2737850787132101,annual_smooth,Annual,0.028976414884399837,0.0034567083903856988,False
+United Nations General Assembly,31957,Popular-page cache,0.2053388090349076,trend_only,No supported seasonality,0.0,0.0,False
+Political spectrum,23490,Popular-page cache,0.0971937029431896,annual_smooth,Annual,0.008134585686010554,0.010191476522725507,False
+European Commission,9974,Popular-page cache,0.12114989733059549,annual_blocks,Annual,0.008239085431632542,0.001803517326279147,False
+State Duma,1010187,Popular-page cache,0.11498973305954825,trend_only,No supported seasonality,0.0,0.0,False
+National Diet,163847,Popular-page cache,0.16427104722792607,annual_blocks,Annual,0.0036066504118869025,0.007391990063636,False
+National People's Congress,38878740,Popular-page cache,0.31759069130732376,trend_only,No supported seasonality,0.0,0.0,False
+Earth,9228,Popular-page cache,0.9911019849418207,trend_only,No supported seasonality,0.0,0.0,False
+Periodic table,23053,Popular-page cache,0.7173169062286106,annual_smooth,Annual,0.21923317154298738,0.01518870842508746,True
+Sun,26751,Popular-page cache,0.5913757700205339,trend_only,No supported seasonality,0.0,0.0,False
+Moon,19331,Popular-page cache,1.2334017796030117,trend_only,No supported seasonality,0.0,0.0,False
+Black hole,4650,Popular-page cache,0.5941136208076659,within_month + annual_blocks,Combined excluded,0.028524518270249044,0.15739240165337431,False
+Solar System,26903,Popular-page cache,0.9589322381930184,trend_only,No supported seasonality,0.0,0.0,False
+Jupiter,38930,Popular-page cache,0.5845311430527036,trend_only,No supported seasonality,0.0,0.0,False
+Apollo 11,662,Popular-page cache,0.17453798767967146,trend_only,No supported seasonality,0.0,0.0,False
+International Space Station,15043,Popular-page cache,1.4483230663928817,trend_only,No supported seasonality,0.0,0.0,False
+Mars,14640471,Popular-page cache,0.7330595482546202,annual_smooth,Annual,0.13889494349979237,0.04487445608271212,False
+Dinosaur,8311,Popular-page cache,0.3333333333333333,trend_only,No supported seasonality,0.0,0.0,False
+Venus,32745,Popular-page cache,0.9158110882956879,trend_only,No supported seasonality,0.0,0.0,False
+Water,33306,Popular-page cache,0.24982888432580425,annual_blocks,Annual,0.005849526351197398,0.013333160700633728,True
+Milky Way,2589714,Popular-page cache,0.5598904859685148,trend_only,No supported seasonality,0.0,0.0,False
+Saturn,44474,Popular-page cache,0.19917864476386038,trend_only,No supported seasonality,0.0,0.0,False
+Pluto,44469,Popular-page cache,0.3867214236824093,trend_only,No supported seasonality,0.0,0.0,False
+Quantum mechanics,25202,Popular-page cache,0.16358658453114305,annual_blocks,Annual,0.005542213812507746,0.005561335411123136,False
+Voyager 1,32781,Popular-page cache,0.5393566050650239,trend_only,No supported seasonality,0.0,0.0,False
+NASA,18426568,Popular-page cache,0.4784394250513347,trend_only,No supported seasonality,0.0,0.0,False
+Big Bang,4116,Popular-page cache,0.2669404517453799,trend_only,No supported seasonality,0.0,0.0,False
+Indian Premier League,13260340,Popular-page cache,1.7234770704996578,trend_only,No supported seasonality,0.0,0.0,False
+Premier League,11250,Popular-page cache,1.4264202600958247,trend_only,No supported seasonality,0.0,0.0,False
+UEFA Champions League,44220,Popular-page cache,0.5715263518138262,trend_only,No supported seasonality,0.0,0.0,False
+UEFA European Championship,249510,Popular-page cache,0.6447638603696099,within_month,Within-month,0.0072448151529922455,0.010018243382473146,True
+FIFA World Cup,11370,Popular-page cache,0.6132785763175906,trend_only,No supported seasonality,0.0,0.0,False
+Olympic Games,22576,Popular-page cache,0.2997946611909651,trend_only,No supported seasonality,0.0,0.0,False
+Super Bowl,27718,Popular-page cache,1.0047912388774811,annual_blocks,Annual,0.4291013502938097,0.09021892721397484,False
+National Basketball Association,22093,Popular-page cache,0.5708418891170431,trend_only,No supported seasonality,0.0,0.0,False
+Copa América,250675,Popular-page cache,0.27173169062286107,trend_only,No supported seasonality,0.0,0.0,False
+Australian Open,97851,Popular-page cache,0.3545516769336071,within_month + annual_blocks,Combined excluded,0.16535206469479558,0.08065494017889452,False
+La Liga,37981,Popular-page cache,0.9274469541409993,annual_blocks,Annual,0.046184204138234985,0.07593920820144229,False
+Formula One,10854,Popular-page cache,1.5544147843942504,within_month + annual_smooth,Combined excluded,0.14560353926163883,0.05978888214964506,False
+National Football League,21211,Popular-page cache,0.4407939767282683,annual_smooth,Annual,0.007974741516611594,0.004804768309597751,False
+Association football,10568,Popular-page cache,0.4893908281998631,trend_only,No supported seasonality,0.0,0.0,False
+Bundesliga,686142,Popular-page cache,0.41546885694729635,annual_blocks,Annual,0.08966637206266603,0.015666640469607196,True
+Summer Olympic Games,27566,Popular-page cache,0.5400410677618069,trend_only,No supported seasonality,0.0,0.0,False
+Chess,5134,Popular-page cache,0.7754962354551677,trend_only,No supported seasonality,0.0,0.0,False
+Cricket,25675557,Popular-page cache,0.2245037645448323,trend_only,No supported seasonality,0.0,0.0,False
+Serie A,15496,Popular-page cache,0.6317590691307323,within_month + annual_blocks,Combined excluded,0.11750581112756686,0.14470970294011143,False
+Ultimate Fighting Championship,169660,Popular-page cache,1.0821355236139631,weekly,Weekly,0.03813864844369541,0.04404264495211674,False
+YouTube,3524766,Popular-page cache,1.103353867214237,trend_only,No supported seasonality,0.0,0.0,False
+Wikipedia,5043734,Popular-page cache,1.1006160164271048,trend_only,No supported seasonality,0.0,0.0,False
+Artificial intelligence,1164,Popular-page cache,1.3874058863791923,within_month + annual_blocks,Combined excluded,0.38723679348237017,0.07557678746358265,False
+World Wide Web,33139,Popular-page cache,0.2813141683778234,annual_blocks,Annual,0.002555569080527509,0.008016877495694352,False
+C (programming language),6021,Popular-page cache,0.8521560574948666,trend_only,No supported seasonality,0.0,0.0,False
+GitHub,18545292,Popular-page cache,0.5106091718001369,trend_only,No supported seasonality,0.0,0.0,False
+Computer,7878457,Popular-page cache,0.26283367556468173,trend_only,No supported seasonality,0.0,0.0,False
+MacOS,20640,Popular-page cache,0.32306639288158795,trend_only,No supported seasonality,0.0,0.0,False
+Android (operating system),12610483,Popular-page cache,0.3935660506502396,trend_only,No supported seasonality,0.0,0.0,False
+Python (programming language),23862,Popular-page cache,1.0314852840520192,trend_only,No supported seasonality,0.0,0.0,False
+IPhone,8841749,Popular-page cache,0.45927446954141,trend_only,No supported seasonality,0.0,0.0,False
+Internet,14539,Popular-page cache,0.21765913757700206,annual_blocks,Annual,0.0032646024831320952,0.016462232134397903,True
+Microsoft Windows,18890,Popular-page cache,0.3189596167008898,trend_only,No supported seasonality,0.0,0.0,False
+Google Search,12431,Popular-page cache,0.188911704312115,trend_only,No supported seasonality,0.0,0.0,False
+HTML,13191,Popular-page cache,0.12388774811772758,trend_only,No supported seasonality,0.0,0.0,False
+Machine learning,233488,Popular-page cache,0.7775496235455168,trend_only,No supported seasonality,0.0,0.0,False
+Operating system,22194,Popular-page cache,0.23134839151266257,trend_only,No supported seasonality,0.0,0.0,False
+Linux,6097297,Popular-page cache,0.6605065023956195,annual_smooth,Annual,0.023073754974827665,0.0003491750137891714,False
+Wi-Fi,63973,Popular-page cache,0.48323066392881586,trend_only,No supported seasonality,0.0,0.0,False
+Java (programming language),15881,Popular-page cache,0.2648870636550308,trend_only,No supported seasonality,0.0,0.0,False
+ATP rankings,13480983,Targeted calendar candidates,0.8288843258042436,weekly,Weekly,0.03634643646221836,0.04445705537059097,False
+WTA rankings,3157429,Targeted calendar candidates,0.4483230663928816,trend_only,No supported seasonality,0.0,0.0,False
+Official World Golf Ranking,1323466,Targeted calendar candidates,0.09103353867214237,weekly + within_month,Combined excluded,0.008735382098415012,0.02732931780000253,False
+World Rugby Rankings,5656862,Targeted calendar candidates,0.25804243668720056,weekly + annual_blocks,Combined excluded,0.05048034788182265,0.0614297538464903,False
+FIFA Men's World Ranking,719095,Targeted calendar candidates,0.2402464065708419,trend_only,No supported seasonality,0.0,0.0,False
+UEFA coefficient,1800094,Targeted calendar candidates,1.4264202600958247,weekly + annual_smooth,Combined excluded,0.17013844344006346,0.1968886333078712,False
+World Chess Championship,166667,Targeted calendar candidates,0.47638603696098564,trend_only,No supported seasonality,0.0,0.0,True
+FIDE rankings,13876896,Targeted calendar candidates,0.3894592744695414,annual_blocks,Annual,0.10488880658940403,0.0013302163570672043,False
+List of FIDE chess world number ones,25659037,Targeted calendar candidates,0.3483915126625599,within_month,Within-month,0.22152963497727085,0.22573073839958746,True
+List of chess grandmasters,16175585,Targeted calendar candidates,0.378507871321013,trend_only,No supported seasonality,0.0,0.0,False
+List of current UFC fighters,29487240,Targeted calendar candidates,9.47501711156742,weekly,Weekly,0.39931432808251,0.1919649059421813,True
+List of UFC events,28418256,Targeted calendar candidates,1.2799452429842573,weekly + annual_blocks,Combined excluded,0.11089820311877219,0.17006871528186385,False
+UFC rankings,55036039,Targeted calendar candidates,3.510609171800137,weekly + annual_blocks,Combined excluded,0.9036582160613014,1.1500945374924423,False
+List of UFC records,48958073,Targeted calendar candidates,1.2840520191649556,weekly + within_month,Combined excluded,0.6769404827410566,0.48614101179759417,False
+List of current champions in WWE,12767523,Targeted calendar candidates,1.9589322381930185,weekly + annual_smooth,Combined excluded,0.21095921358058467,0.3381005334957261,False
+List of WWE pay-per-view and livestreaming supercards,47146440,Targeted calendar candidates,1.7980835044490076,weekly,Weekly,0.1620696718670689,0.03947752675781091,False
+WWE Raw,440467,Targeted calendar candidates,0.5968514715947981,weekly,Weekly,0.07593894890988695,0.006826739284312433,False
+WWE SmackDown,342825,Targeted calendar candidates,0.5236139630390144,weekly,Weekly,0.016260817520559634,0.023613562050641912,False
+WWE NXT,26143597,Targeted calendar candidates,0.3702943189596167,annual_blocks,Annual,0.030240607447679313,0.02675855505036695,False
+AEW Dynamite,61309169,Targeted calendar candidates,0.3750855578370979,weekly,Weekly,0.17433656169635847,0.03196473360522045,False
+All Elite Wrestling,59178122,Targeted calendar candidates,0.9541409993155373,trend_only,No supported seasonality,0.0,0.0,False
+Premier League Player of the Month,8479303,Targeted calendar candidates,0.20944558521560575,weekly + within_month,Combined excluded,0.19025666584544126,0.25962747423055754,False
+Premier League Manager of the Month,557850,Targeted calendar candidates,0.16495550992470911,weekly + annual_smooth,Combined excluded,0.24643836608374625,0.14483013368406922,False
+Premier League Goal of the Month,53146910,Targeted calendar candidates,0.17864476386036962,weekly + within_month,Combined excluded,0.2182910086840839,0.18022077480859683,False
+EFL Championship Player of the Month,28478887,Targeted calendar candidates,0.0917180013689254,weekly + within_month + annual_smooth,Combined excluded,0.11108144948237655,0.09096494293505353,False
+EFL League One Player of the Month,34424105,Targeted calendar candidates,0.08829568788501027,weekly + within_month + annual_smooth,Combined excluded,0.0961942714275221,0.08099672356653992,False
+EFL League Two Player of the Month,35528994,Targeted calendar candidates,0.0971937029431896,weekly + within_month + annual_smooth,Combined excluded,0.11465486859683441,0.09598442581889899,False
+NBA Rookie of the Month Award,24939794,Targeted calendar candidates,0.05065023956194387,within_month,Within-month,0.012152952066584954,0.00012397626534121908,True
+La Liga Player of the Month,41408120,Targeted calendar candidates,0.18275154004106775,weekly,Weekly,0.031123910350545514,0.018085269613043353,False
+Serie A Player of the Month,69178054,Targeted calendar candidates,0.16358658453114305,weekly + within_month,Combined excluded,0.05828893796367479,0.024464029461491232,False
+UNFP Player of the Month,17911269,Targeted calendar candidates,0.0944558521560575,within_month + annual_blocks,Combined excluded,0.014562648706981152,0.027924859153736714,False
+List of Formula One Grands Prix,622129,Targeted calendar candidates,0.3271731690622861,weekly,Weekly,0.0803574823979879,0.12859690448059846,True
+List of Formula One drivers,697369,Targeted calendar candidates,0.3066392881587953,weekly,Weekly,0.032609671818261354,0.0012631936689961876,False
+List of Formula One World Drivers' Champions,3437295,Targeted calendar candidates,0.2683093771389459,weekly,Weekly,0.027729366563124636,0.037529127415176,False
+List of Formula One Grand Prix winners,6732460,Targeted calendar candidates,0.7898699520876112,weekly,Weekly,0.649948926887848,0.4798013999608015,True
+College Football Playoff,38482619,Targeted calendar candidates,0.5133470225872689,annual_blocks,Annual,0.1049088393265174,0.1933428891019482,False
+AP poll,2976437,Targeted calendar candidates,0.06091718001368925,annual_smooth,Annual,0.018106658506369916,0.006108298506961818,False
+Coaches Poll,6141295,Targeted calendar candidates,0.019164955509924708,annual_smooth,Annual,0.004896666772064559,0.007784940581572225,False
+UK singles chart,3349146,Targeted calendar candidates,0.36413415468856947,weekly,Weekly,0.11531453287200644,0.1416229159403115,True
+UK Albums Chart,2465857,Targeted calendar candidates,0.26351813826146475,weekly,Weekly,0.2533078611625531,0.24952304651074586,True
+Canadian Hot 100,11649034,Targeted calendar candidates,0.29568788501026694,weekly,Weekly,0.31955589660665845,0.3805979297745022,True
+ARIA Charts,3002226,Targeted calendar candidates,0.061601642710472276,weekly,Weekly,0.008168420738470836,0.08356896848426087,False
+Circle Chart,29047622,Targeted calendar candidates,0.039014373716632446,trend_only,No supported seasonality,0.0,0.0,False
+Circle Digital Chart,29740216,Targeted calendar candidates,0.24914442162902123,trend_only,No supported seasonality,0.0,0.0,False
+Oricon Singles Chart,40288701,Targeted calendar candidates,0.004106776180698152,trend_only,No supported seasonality,0.0,0.0,False
+Billboard Global 200,65313270,Targeted calendar candidates,0.4750171115674196,weekly,Weekly,0.2660788233204583,0.11191239513546825,True
+Hot Country Songs,2867196,Targeted calendar candidates,0.28473648186173856,weekly,Weekly,0.15389385863568938,0.2014895817484954,True
+Pop Airplay,25119562,Targeted calendar candidates,0.4757015742642026,weekly + annual_blocks,Combined excluded,0.03360152957841045,0.053180035607578224,False
+The EE Official Big Top 40 From Global,22911958,Targeted calendar candidates,0.3490759753593429,weekly,Weekly,0.15347153896655952,0.19549724372790006,True
+PlayStation Network,4423254,Targeted calendar candidates,0.19028062970568105,trend_only,No supported seasonality,0.0,0.0,False
+Xbox Game Pass,53337942,Targeted calendar candidates,0.1512662559890486,annual_smooth,Annual,0.0207561495268197,0.016900978877796347,True
+Humble Bundle,27311422,Targeted calendar candidates,0.07186858316221766,trend_only,No supported seasonality,0.0,0.0,False
+Xbox network,881586,Targeted calendar candidates,0.17522245037645448,trend_only,No supported seasonality,0.0,0.0,False
+Consumer price index in the United States,6688374,Targeted calendar candidates,0.04106776180698152,trend_only,No supported seasonality,0.0,0.0,False
+Consumer price index,217152,Targeted calendar candidates,0.05201916495550993,trend_only,No supported seasonality,0.0,0.0,False
+Unemployment in the United States,28688759,Targeted calendar candidates,0.07186858316221766,trend_only,No supported seasonality,0.0,0.0,False
+List of countries by foreign exchange reserves,1569780,Targeted calendar candidates,1.948665297741273,trend_only,No supported seasonality,0.0,0.0,False
+List of countries by GDP (nominal),380845,Targeted calendar candidates,0.5633127994524298,trend_only,No supported seasonality,0.0,0.0,False
+List of countries by inflation rate,20845935,Targeted calendar candidates,0.07392197125256673,trend_only,No supported seasonality,0.0,0.0,False
+List of countries by unemployment rate,2729714,Targeted calendar candidates,0.11772758384668036,trend_only,No supported seasonality,0.0,0.0,False
+Federal Open Market Committee,593155,Targeted calendar candidates,0.0458590006844627,trend_only,No supported seasonality,0.0,0.0,False
+Federal Reserve Board of Governors,1838417,Targeted calendar candidates,0.1759069130732375,trend_only,No supported seasonality,0.0,0.0,False
+Monthly Weather Review,4072234,Targeted calendar candidates,0.01163586584531143,trend_only,No supported seasonality,0.0,0.0,False
+List of ongoing armed conflicts,2346678,Targeted calendar candidates,2.8453114305270364,weekly,Weekly,0.08995382157361931,0.07442272507263326,False

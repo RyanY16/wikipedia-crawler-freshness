@@ -1,0 +1,43 @@
+article,page_id,source,pretest_edits_per_day,selected_model,pattern,gain_2024,gain_2025,daily_screen_pattern,recruitment_source
+Universe,31880,Expansion candidates,0.2785763175906913,within_month,Within-month,0.018256260270944735,0.04807526098775394,Within-month,Popular candidates
+Uranus,44475,Expansion candidates,0.2799452429842574,weekly,Weekly,0.006549051800860739,0.005431808942506722,Weekly,Popular candidates
+Earthquake,10106,Expansion candidates,0.12046543463381246,within_month,Within-month,0.011008641399640418,0.0005433148225081896,Within-month,Popular candidates
+Firefox,210892,Expansion candidates,0.5797399041752225,weekly,Weekly,0.016424109886443494,0.007851294162405598,Weekly,Popular candidates
+Baseball,3850,Expansion candidates,0.188911704312115,within_month,Within-month,0.008111770362588477,0.012025246425634961,Within-month,Popular candidates
+Go (programming language),25039021,Expansion candidates,0.25256673511293637,weekly,Weekly,0.013068149033694576,0.005036170132218354,Weekly,Popular candidates
+Mixed martial arts,228344,Expansion candidates,0.4462696783025325,weekly,Weekly,0.010795696128468535,0.002423894088335432,Weekly,Popular candidates
+Boxing,4243,Expansion candidates,0.37645448323066394,weekly + within_month,Combined excluded,0.0016926184855547421,0.02598722678434351,Within-month,Popular candidates
+Track and field,194904,Expansion candidates,0.23613963039014374,within_month,Within-month,0.006880813770668404,0.003298264788509031,Within-month,Popular candidates
+Kubernetes,43291963,Expansion candidates,0.24982888432580425,weekly,Weekly,0.00486306761080324,0.0067199355277919315,Weekly,Popular candidates
+Chemical element,5659,Expansion candidates,0.28952772073921973,within_month,Within-month,0.05694707062715576,0.12830759334144348,Within-month,Popular candidates
+Standard Model,47641,Expansion candidates,0.1273100616016427,within_month,Within-month,0.00416798114192396,0.00735189001489428,Within-month,Popular candidates
+Debian,8242,Expansion candidates,0.28199863107460643,within_month,Within-month,0.00393000857104886,0.012188141748871617,Within-month,Popular candidates
+Dark energy,19604228,Expansion candidates,0.29089664613278576,within_month,Within-month,0.008075929857397357,0.01406606711615166,Within-month,Popular candidates
+MTV Video Music Awards,295217,Expansion candidates,0.44763860369609854,within_month,Within-month,0.008147993479397542,0.03131855262931604,Within-month,Popular candidates
+Internet Protocol,15323,Expansion candidates,0.2464065708418891,within_month,Within-month,0.011725278543355921,0.0010490989035679688,Within-month,Popular candidates
+RNA,25758,Expansion candidates,0.11841204654346338,weekly,Weekly,0.0072580710768331835,0.004618846698052348,Weekly,Popular candidates
+Human genome,42888,Expansion candidates,0.21971252566735114,within_month,Within-month,0.005042831474468823,0.00840526920999668,Within-month,Popular candidates
+Guatemala,17238567,Expansion candidates,0.5044490075290896,weekly,Weekly,0.0011025917457003764,0.017863897636431147,Weekly,Countries in North America
+Bank of Israel,736051,Expansion candidates,0.0917180013689254,within_month,Within-month,0.030439894074166807,0.004038461628267237,Within-month,Central banks
+Minnesota United FC,9114759,Expansion candidates,0.3730321697467488,weekly,Weekly,0.009440755093547248,0.008817777814079997,Weekly,Major League Soccer teams
+Arizona Coyotes,73138,Expansion candidates,0.8761122518822724,weekly,Weekly,0.011679127888429619,0.000736595334929202,Weekly,National Hockey League teams
+Belarus,3457,Expansion candidates,0.3874058863791923,within_month,Within-month,0.015995547367309904,0.002784346937475868,Within-month,Countries in Europe
+Latin Airplay,42952476,Expansion candidates,0.4394250513347023,within_month,Within-month,0.008450147669213037,0.03421335520871849,Within-month,Billboard charts
+Blackpool F.C.,245357,Expansion candidates,0.6529774127310062,within_month,Within-month,0.020373400625598448,0.014260613632186558,Within-month,Premier League clubs
+FC Cincinnati,59038812,Expansion candidates,0.7070499657768652,weekly,Weekly,0.0119406275268239,0.03953055820320239,Weekly,Major League Soccer teams
+Grenada,17238662,Expansion candidates,0.3538672142368241,within_month,Within-month,0.007243483627412672,0.006685673426793715,Within-month,Countries in North America
+Bradford City A.F.C.,431144,Expansion candidates,0.5694729637234771,within_month,Within-month,0.0022443779569554234,0.014769032643638713,Within-month,Premier League clubs
+Niger,21373,Expansion candidates,0.3189596167008898,within_month,Within-month,0.02008705810415945,0.007141690921516286,Within-month,Countries in Africa
+El Salvador,9356,Expansion candidates,0.7775496235455168,within_month,Within-month,0.005518110343978311,0.009075531750876165,Within-month,Countries in North America
+Plymouth Argyle F.C.,23857,Expansion candidates,0.9842573579739904,weekly,Weekly,0.008304826590383563,0.0018141478730249183,Weekly,English Football League clubs
+Parliament of Montenegro,5264591,Expansion candidates,0.18138261464750172,weekly,Weekly,0.01186134626170443,0.005981419837449209,Weekly,Parliaments by country
+Toronto Maple Leafs,70155,Expansion candidates,0.3867214236824093,within_month,Within-month,0.004608375307712964,0.008855075286613445,Within-month,National Hockey League teams
+Ivory Coast,57744,Expansion candidates,0.46611909650924027,within_month,Within-month,0.006192568087303174,0.00617182430067964,Within-month,Countries in Africa
+Fulham F.C.,11228,Expansion candidates,0.6728268309377139,within_month,Within-month,0.0158894406605663,0.03481364518045005,Within-month,English Football League clubs
+Milwaukee Brewers,20152,Expansion candidates,0.2614647501711157,within_month,Within-month,0.017583131605988456,0.0019763782188007006,Within-month,Major League Baseball teams
+Panama,22997,Expansion candidates,0.2600958247775496,within_month,Within-month,0.0017730608170924977,0.009006600277465582,Within-month,Countries in South America
+Global Gender Gap Report,20299676,Expansion candidates,0.03559206023271732,within_month,Within-month,0.0037088793415767096,0.007670444158048129,Within-month,Economic indicators
+Malthusianism,1454728,Expansion candidates,0.15331964407939766,within_month,Within-month,0.0021465755426525734,0.007957205897273945,Within-month,Energy economics
+Ecuador,9334,Expansion candidates,0.6933607118412046,within_month,Within-month,0.02018356746311234,0.02327777395896935,Within-month,Countries in South America
+United States Department of Health and Human Services,58250,Expansion candidates,0.10609171800136892,within_month,Within-month,0.012429526141253588,0.0050134216025265466,Within-month,United States federal executive departments
+Darlington F.C.,451159,Expansion candidates,0.1971252566735113,within_month,Within-month,0.010091085864607385,0.00525611601947773,Within-month,English Football League clubs
